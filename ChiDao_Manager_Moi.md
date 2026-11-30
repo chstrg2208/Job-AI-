@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-11-23 07:32:00*
+*Cập nhật tự động lúc: 2026-11-30 07:31:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1739,6 +1739,27 @@
 >
 > 4. **Thông báo Commission mới từ CEO Phúc Trịnh (`The Best Rate Insurance` - 25/11/2026 `17:31–18:19 US`):**
 >    - CEO Phúc Trịnh gửi thông báo mới (`@Team FYI`) và xác nhận với Myhanh Tran mức hoa hồng là **`$25/month`**.
+
+---
+
+### 7️⃣6️⃣ ĐIỀU PHỐI ĐẠI DIỆN TRỰC GROUP AFTER HOURS AUT, KHUNG GIỜ SUPPORT & DEADLINE HOÀN TẤT HARBOR HEALTH (CHỈ ĐẠO PHONG NGUYỄN, WENDY VÕ, TÂM PHAN, CRISTY TRỊNH & CEO PHÚC TRỊNH - 29 - 30/11/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `Customer Service Team` & `Support Agent– Ms Quyen Le`:**
+>
+> 1. **Phân luồng Group `After Hours Authorization Help Desk` & Trực AUT ngoài giờ / cuối tuần (`CEO Phúc Trịnh`, `Phong Nguyễn`, `Wendy Võ`, `Tâm Phan`, `Cristy Trịnh` - 29–30/11/2026):**
+>    - **Bối cảnh phát sinh (`14:17–16:46 US`):** CEO Phúc Trịnh hỏi nhân sự trực ngoài giờ AUT do Agent nhắn vào không có người phản hồi; Phong Nguyễn ghi nhận tình trạng Agent gửi AUT vào group After Hours trong khung 6–9 hoặc ngày cuối tuần (khi Admin chưa làm việc, Support không có trong group nên không thấy tin nhắn, Manager nghỉ cuối tuần).
+>    - **Giữ nguyên tắc group After Hours (`Wendy Võ` `16:40–16:48 US`):** Group này **chỉ hoạt động ngoài giờ**. Trong giờ làm việc hành chính, Agent phải nhắn vào **Group Support** của mình (nếu trong giờ làm việc thì chỉ cần tag `@Team` để HR check và tìm người xử lý). Không add toàn bộ Support vào group After Hours để tránh loạn tin nhắn và Agent nhắn nhầm qua lại.
+>    - **Bắt buộc thông báo khung giờ làm việc cho Agent (`Wendy Võ` `16:48 US`):** Các team Support có trách nhiệm **thông báo rõ ràng cho Agent trong group của mình về khung giờ làm việc của các bộ phận hỗ trợ** (bao gồm cả lịch trực cuối tuần).
+>    - **Cơ chế đại diện trực mỗi Team (`Tâm Phan` `16:55 US` & `Phong Nguyễn` `16:56 US`):** Do các Manager không đồng ý add nhiều Support vào group After Hours, những Manager làm ngược giờ với Support phải **đề cử ra 01 bạn Support đại diện** được add vào group `After Hours` để bạn đó đại diện trực cho Team mình trong lúc vắng Manager (`Cristy Trịnh` `07:19 US` đã đăng ký vào group và phân công thay phiên trực 2 ngày T7, CN cho team mình).
+>
+> 2. **Deadline hoàn tất toàn bộ Deal Harbor Health & Điều kiện đủ khi Enroll (`Phong Nguyễn`, `Cristy Trịnh` & `CEO Phúc Trịnh` - 29/11/2026):**
+>    - **Deadline sống còn `30/11/2026` (`Phong Nguyễn` `12:03–12:04 US`):** Hiện còn **26 deals Harbor Health RTE** cần xử lý ngay trong ngày và **hơn 50 deals** đang nằm ở `Waiting for Document`, `Need To Quote`, `Need To Confirm`. Các Manager phải kiểm tra số lượng này và chỉ đạo Support liên hệ Agent/khách hàng xử lý ngay, chuyển stage `RTE` và **Enroll complete chậm nhất trong ngày 30/11/2026**.
+>    - **Điều kiện trả lại deal Harbor không đủ chuẩn (`Cristy Trịnh` `11:49 US` & `CEO Phúc Trịnh` `11:50 US`):** Trả lại deal nếu vi phạm 1 trong 3 điều kiện:
+>      1. Không có **ACA**, chưa **AUT**;
+>      2. Chưa có **Consent Form**, **Green Card (GC)**;
+>      3. Đang ở trạng thái pending, chưa move sang **`RTE`**.
+>
+> 3. **Hướng dẫn nghiệp vụ Medicare Part C/D (`Tâm Phan` - 29/11/2026 `16:20 US`):**
+>    - Khi Agent Quyên Lê hỏi về thư khách nhận được, Tâm Phan xác nhận: **Không cần fill nếu khách có Plan C / D và phần thuốc copay không quá nặng**.
 
 
 

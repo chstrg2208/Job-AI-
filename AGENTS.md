@@ -809,5 +809,26 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 ### 4. Cập nhật thông tin Commission mới từ CEO Phúc Trịnh (`The Best Rate Insurance`):
 * CEO Phúc Trịnh gửi thông báo mới cho team (`@Team FYI`) và xác nhận mức commission là **`$25/month`**.
 
+---
+
+## 🚨 XXXIV. ĐIỀU PHỐI TRỰC AUT NGOÀI GIỜ / CUỐI TUẦN & DEADLINE HARBOR HEALTH 30/11 (CHỈ ĐẠO PHONG NGUYỄN, WENDY VÕ, TÂM PHAN, CRISTY TRỊNH & CEO PHÚC TRỊNH 29–30/11/2026)
+
+### 1. Cơ chế trực Group `After Hours Authorization Help Desk` & Phân luồng AUT ngoài giờ / cuối tuần:
+* **Phạm vi hoạt động của Group After Hours (`Wendy Võ`):** Group `After Hours Authorization Help Desk` **CHỈ dành cho ngoài giờ hành chính**. Trong giờ hành chính (và ca làm việc có người trực), Agent bắt buộc nhắn yêu cầu vào **Group Support** của mình (có thể tag `@Team` để HR/Manager hỗ trợ tìm người xử lý nếu cần).
+* **Không add đại trà Support vào Group After Hours (`Wendy Võ` & `Tâm Phan`):** Để tránh loạn tin nhắn và Agent nhắn nhầm qua lại với Support, các Manager **không đồng ý add tất cả Support** vào group After Hours.
+* **Cơ chế đại diện trực mỗi Team (`Tâm Phan` & `Phong Nguyễn` chốt):** Các Manager làm ngược giờ với Support hoặc cuối tuần phải **đề cử 01 bạn Support đại diện của Team mình** add vào Group After Hours để trực tiếp nhận và xử lý/điều phối AUT cho Team mình khi vắng Manager (Cristy Trịnh đã đăng ký tham gia và phân công thay phiên cho 2 ngày T7, CN của team mình).
+* **Thông báo khung giờ làm việc cho Agent (`Wendy Võ`):** Team Support bắt buộc phải **thông báo rõ cho Agent trong group của mình về khung giờ làm việc** của các bộ phận hỗ trợ (kể cả cuối tuần) để Agent gửi đúng nơi, đúng lúc.
+
+### 2. Deadline hoàn tất toàn bộ Deal Harbor Health (30/11/2026) & Điều kiện đủ khi chuyển RTE (`Phong Nguyễn`, `Cristy Trịnh`, `CEO Phúc Trịnh`):
+* **Deadline bắt buộc (`Phong Nguyễn`):** Toàn bộ deal **Harbor Health** (bao gồm 26 deals đã ở `RTE` và hơn 50 deals đang ở `Waiting for Document`, `Need To Quote`, `Need To Confirm`) phải được các Manager kiểm tra và chỉ đạo Support liên hệ Agent/khách hàng xử lý gấp, chuyển `RTE` và **Enroll complete chậm nhất trong ngày 30/11/2026**.
+* **Điều kiện đủ để Enroll Harbor Health (`Cristy Trịnh` & `CEO Phúc Trịnh`):** Các deal thiếu 1 trong 3 điều kiện sau sẽ bị **trả lại deal**:
+  1. Đã có tài khoản **ACA** hoặc đã **AUT**;
+  2. Đã có **Consent Form** / **Thẻ xanh (GC)**;
+  3. Đã chuyển đúng sang stage **`RTE`** (không để ở trạng thái pending).
+
+### 3. Lưu ý nghiệp vụ khác (29–30/11/2026):
+* **Thư khách nhận khi đang có Medicare Part C/D (`Tâm Phan`):** Không cần fill nếu khách đã có **Plan C / D** và phần thuốc copay không quá nặng.
+
+
 
 
