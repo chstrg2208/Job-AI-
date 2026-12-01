@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-11-30 07:31:00*
+*Cập nhật tự động lúc: 2026-12-01 08:45:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1760,6 +1760,31 @@
 >
 > 3. **Hướng dẫn nghiệp vụ Medicare Part C/D (`Tâm Phan` - 29/11/2026 `16:20 US`):**
 >    - Khi Agent Quyên Lê hỏi về thư khách nhận được, Tâm Phan xác nhận: **Không cần fill nếu khách có Plan C / D và phần thuốc copay không quá nặng**.
+
+---
+
+### 7️⃣7️⃣ PHÂN LUỒNG CỔNG AQP/ALP/PT, TRỰC CUỐI TUẦN, CHẤN CHỈNH 1,200 CASES NTQ & BÁO CÁO HARBOR HEALTH (CHỈ ĐẠO WENDY VÕ, PHONG NGUYỄN, TÂM PHAN & CEO PHÚC TRỊNH - 30/11 - 01/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team` & `Customer Service Team`:**
+>
+> 1. **Phân luồng sử dụng 3 cổng AQP / ALP / PT (`Wendy Võ` - `Customer Service Team` 30/11 `22:39 US | 10:39 VN`):**
+>    - **Cổng `AQ` (`AQP`):** Admin sử dụng để dò lại toàn bộ các hồ sơ cần enroll **Harbor**.
+>    - **Cổng `AL` (`ALP`):** Dùng để xử lý **AUT ngoài giờ** cho Agent.
+>    - **Cổng `PT`:** Các bạn **Support cần dùng cổng** thì sử dụng **`PT`**.
+>
+> 2. **Kỷ luật trực cuối tuần (09:00 – 18:00) & Giữ nguyên tên Support trên Deal khi điều phối nhân sự (`Phong Nguyễn`, `Tâm Phan` & `Tân Đặng` - 30/11):**
+>    - **Nhận diện đúng Agent thuộc Team (`Phong Nguyễn` `11:51 US`):** Toàn bộ nhân sự trực cuối tuần khung **09:00 AM – 06:00 PM** bắt buộc phải **nhận diện được chính xác Agent nào thuộc Team mình** để xử lý; các Manager chịu trách nhiệm đảm bảo nhân viên trực đại diện Team mình nắm chắc điều này. *(Team Tân Đặng: Thứ 7 Lionel trực, Chủ Nhật Luna trực 9–6 với cú pháp `"Team Tan Dang can giup lam AUT"`).*
+>    - **Điều phối nhân sự tạm thời qua mùa bảo hiểm (`Tâm Phan` `10:35 & 11:11 US`):** Khi team có nhân sự nghỉ (ví dụ Team Tiger bổ sung Kean hỗ trợ gọi và chị Mary hỗ trợ data entry/ticket vào group Tri Chau), **không di chuyển tên Support của Deal trên CRM** để Manager kiểm soát; nhân sự hỗ trợ vào **Dashboard team có tên Support cũ** để xử lý ticket và data.
+>
+> 3. **Chấn chỉnh 1,200 cases tồn `Need to Quote (NTQ)` (`Saphia Phạm` `14:51 US` & `Phong Nguyễn` `14:41 US`):**
+>    - Báo cáo chi tiết ~1,200 cases đang nằm ở `Need to Quote` cho thấy nhiều sai lệch từ Support: **662 cases** không hề có thông tin quote trong deal; **249 cases** Agent đã ra plan nhưng vẫn để `Need to Quote` khiến Manager không thấy để enroll; **148 cases** note rõ cần Agent quote & báo khách (`need agent contact`) nhưng vẫn để `Need to Quote`; **33 cases** thiếu thông tin quote cần check lại.
+>    - Manager nhấp đúp (double-click) trực tiếp vào các con số trên báo cáo hệ thống để xem từng deal/note của Support, qua đó chỉ đạo Support làm chuẩn stage và giải tỏa kịp thời.
+>    - Ngoài ra, Saphia Phạm (`12:29 & 20:19 US`) cập nhật danh sách **Hà Tô 2027** (81 cases cần enroll, Hà Tô tự enroll 50 cases, 220 cases tị nạn mất, 122 cases agent theo chốt tiếp) và nhắc ai phụ trách chị Bảo Uyên vào báo cáo note chuyển enroll.
+>
+> 4. **Báo cáo tình hình Harbor Health & Điều kiện không thể Enroll AQP (`CEO Phúc Trịnh`, `Tâm Phan` & Các Manager - 30/11–01/12):**
+>    - **Điều kiện chốt (`Tâm Phan` `14:49 US`):** Các case dù có **ACA** nhưng **không có NPN AQP (hoặc NPN đã bị removed)** sẽ **không enroll được nếu không có AUT**; các case **không có ACA và không liên lạc được khách để AUT** cũng không đi hồ sơ kịp.
+>    - **Báo cáo lên CEO Phúc Trịnh (`00:56–09:06 US` 01/12):** Các team đã báo cáo kết quả Harbor Health: **Cristy Trinh** (đã enroll hết), **Helen Le** (150 enrolled, 7 chờ AUT), **Linda Nguyen** (120 done, còn 2 chưa AUT), **Tiger Truong** (46 done, còn 4 waiting do thiếu AUT/ACA), **Andy Vo** (12 enrolled), **Tan Dang** (còn 1 case chưa AUT - bị other party).
+
+
 
 
 

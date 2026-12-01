@@ -829,6 +829,32 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 ### 3. Lưu ý nghiệp vụ khác (29–30/11/2026):
 * **Thư khách nhận khi đang có Medicare Part C/D (`Tâm Phan`):** Không cần fill nếu khách đã có **Plan C / D** và phần thuốc copay không quá nặng.
 
+---
+
+## 🚨 XXXV. PHÂN LUỒNG CỔNG AQP/ALP/PT, TRỰC CUỐI TUẦN, CHẤN CHỈNH STAGE NTQ & ĐIỀU KIỆN HARBOR HEALTH (CHỈ ĐẠO WENDY VÕ, PHONG NGUYỄN, TÂM PHAN & CEO PHÚC TRỊNH 30/11–01/12/2026)
+
+### 1. Phân luồng sử dụng 3 cổng AQP / ALP / PT (`Wendy Võ` - `Customer Service Team` 30/11 `22:39 US`):
+* **Cổng `AQ` (`AQP`):** Dành riêng cho **Admin** dùng để dò lại toàn bộ các hồ sơ cần enroll Harbor.
+* **Cổng `AL` (`ALP`):** Dùng để làm **AUT ngoài giờ** cho Agent.
+* **Cổng `PT`:** Các bạn **Support cần dùng cổng** thì sử dụng **`PT`**.
+
+### 2. Kỷ luật trực cuối tuần (09:00 AM – 06:00 PM) & Điều phối thay thế nhân sự nghỉ (`Phong Nguyễn`, `Tâm Phan` & `Tân Đặng` 30/11):
+* **Nhận diện đúng Agent thuộc Team (`Phong Nguyễn` `11:51 US`):** Toàn bộ nhân sự trực cuối tuần trong khung giờ **09:00 – 18:00 (9-6)** bắt buộc phải **nhận diện được chính xác Agent nào thuộc Team mình** để xử lý; các Manager chịu trách nhiệm đảm bảo nhân viên trực đại diện của team nắm chắc danh sách này. *(Ví dụ Team Tân Đặng: Thứ 7 Lionel trực, Chủ Nhật Luna trực 9–6 với cú pháp `"Team Tan Dang can giup lam AUT"`).*
+* **Quy tắc giữ nguyên tên Support trên Deal khi điều động nhân sự tạm thời (`Tâm Phan` `10:35 & 11:11 US`):** Khi team có nhân sự nghỉ và điều phối người hỗ trợ tạm qua mùa bảo hiểm (ví dụ HR add Kean hỗ trợ gọi và Mary hỗ trợ data entry/ticket vào group Agent), **không di chuyển tên Support của Deal trên CRM** để Manager kiểm soát; người vào hỗ trợ dựa vào **Dashboard team có tên Support cũ** để xử lý ticket và data.
+
+### 3. Chấn chỉnh 1,200 cases tồn `Need to Quote (NTQ)` & Điều kiện Enroll Harbor Health (`Phong Nguyễn`, `Tâm Phan`, `Saphia Phạm` & `CEO Phúc Trịnh` 30/11–01/12):
+* **Rà soát & làm sạch Stage `Need to Quote` (`Saphia Phạm` `14:51 US` & `Phong Nguyễn` `14:41 US`):** Báo cáo phát hiện ~1,200 cases đang để tại `Need to Quote` bị sai/thiếu quy chuẩn (**662 cases** hoàn toàn không có thông tin quote trong deal; **249 cases** Agent đã ra plan nhưng Support vẫn để NTQ khiến Manager không thấy để enroll; **148 cases** cần Agent liên hệ/báo khách nhưng vẫn để NTQ; **33 cases** thiếu thông tin quote). Manager kiểm tra chi tiết từng deal bằng cách nhấp đúp trên báo cáo hệ thống để chấn chỉnh Support thao tác đúng stage, tránh ứ đọng.
+* **Điều kiện bắt buộc để Enroll Harbor Health dưới AQP (`Tâm Phan` `14:49 US` & Báo cáo lên `CEO Phúc Trịnh` 01/12):**
+  * Các case dù đã có tài khoản **ACA** nhưng **không có NPN AQP (hoặc NPN đã bị removed)** $\rightarrow$ **KHÔNG đi enroll được nếu chưa có AUT**.
+  * Các case **không có ACA và không liên lạc được khách để AUT** $\rightarrow$ **không thể đi hồ sơ kịp**.
+  * Manager phải báo cáo cụ thể từng case còn tồn của team mình lên **CEO Phúc Trịnh** và **Anh Phong** nắm rõ.
+* **Lưu ý kỹ thuật xử lý hồ sơ (`Tiger Trương` 30/11):**
+  * **2 Deal khai thuế riêng nhưng trùng 1 App HSP:** Giữ App hiện tại cho đúng chủ App; người còn lại chưa có App thì tạo tài khoản ACA riêng để đi New App 2027 rồi AUT.
+  * **Dental Uhone cũ:** Với deal Dental từ 10/2025, gọi lên Uhone kiểm tra xem plan còn active và có tự auto-renew cho 2027 không hay cần đi lại hồ sơ 2027.
+  * **Chứng từ Work Permit:** Kiểm tra thu thập đủ **cả mặt trước và mặt sau Work Permit (WP)**.
+
+
+
 
 
 
