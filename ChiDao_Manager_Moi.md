@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-01 08:45:00*
+*Cập nhật tự động lúc: 2026-12-02 09:35:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1783,6 +1783,34 @@
 > 4. **Báo cáo tình hình Harbor Health & Điều kiện không thể Enroll AQP (`CEO Phúc Trịnh`, `Tâm Phan` & Các Manager - 30/11–01/12):**
 >    - **Điều kiện chốt (`Tâm Phan` `14:49 US`):** Các case dù có **ACA** nhưng **không có NPN AQP (hoặc NPN đã bị removed)** sẽ **không enroll được nếu không có AUT**; các case **không có ACA và không liên lạc được khách để AUT** cũng không đi hồ sơ kịp.
 >    - **Báo cáo lên CEO Phúc Trịnh (`00:56–09:06 US` 01/12):** Các team đã báo cáo kết quả Harbor Health: **Cristy Trinh** (đã enroll hết), **Helen Le** (150 enrolled, 7 chờ AUT), **Linda Nguyen** (120 done, còn 2 chưa AUT), **Tiger Truong** (46 done, còn 4 waiting do thiếu AUT/ACA), **Andy Vo** (12 enrolled), **Tan Dang** (còn 1 case chưa AUT - bị other party).
+
+---
+
+### 7️⃣8️⃣ BẢO MẬT IP/VPN KHI TRUY CẬP CMS (98.44.147.89), FIX NEED UPLOAD, XỬ LÝ TỒN ĐỌNG OB2027 & CHÍNH THỨC TRIỂN KHAI GWSW (CHỈ ĐẠO PHONG NGUYỄN, OANH ĐINH IT, CEO PHÚC TRỊNH & HR - 01 - 02/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `group manager support+Wendy`, `The Best Rate Insurance` & các nhóm Agent Support:**
+>
+> 1. **Kỷ luật Bắt buộc dùng VPN/Cloud Server Công ty & Gửi Screenshot IP (`Phong Nguyễn` & `Oanh Đinh IT` - 01/12 `17:12–17:41 US`):**
+>    - **Cảnh báo từ MKP & Phong Nguyễn (`17:12–17:26 US`):** MKP vừa gửi email cảnh báo đến TBR và các NPN downline. Nếu có một nhân viên ở VN vì VPN chậm/bất tiện mà không vào VPN/VND Cloud Server nhưng vẫn truy cập CMS system, toàn bộ công ty có thể bị **compromise** và bị **CMS suspended license trong 10 năm**.
+>    - **Quy trình xác minh IP từ IT (`Oanh Đinh IT` `17:41 US`):** Support khi mượn cổng để vào Portal bắt buộc mở website **`https://browserleaks.com/ip`** và **chụp Screenshot gửi lên nhóm `Customer Service Team`** để chứng minh đang dùng đúng VPN Server / máy remote của công ty. IP chuẩn phải hiển thị là **`98.44.147.89`** (IP văn phòng Bellaire) — tuyệt đối không dùng CyberGhost hay AdGuard.
+>    - **Cảnh báo login nhiều ACA từ 1 IP công ty (`Andy Võ` & `Phong Nguyễn` `19:22–19:43 US`):** Andy Võ lưu ý việc dùng 1 IP công ty login vào nhiều tài khoản ACA khác nhau dễ bị hệ thống phát hiện; Phong Nguyễn xác nhận đây là vấn đề tiếp theo Ban Quản Lý phải giải quyết do hiện tại đang làm sai.
+>
+> 2. **Fix WorkSpace mục `NEED UPLOAD`, Đối soát >400 Deals Agent tự làm & 4 Deals `Can Not Contact AutoRenew` (`Phong Nguyễn`, `Cristy Trịnh` & `Oanh Đinh IT` - 01/12 `11:07–12:12 US`):**
+>    - **Lỗi `NEED UPLOAD` mặc định `"NO"` (`Cristy Trịnh` `11:07 US`):** Mục `NEED UPLOAD` vẫn đang mặc định `"NO"` dù có dấu `*`, dẫn đến nhiều deal Agent tự enroll CÓ upload nhưng **không được xuất ticket** (khách có nguy cơ mất subsidy). IT (`Oanh Đinh IT`) xác nhận đang sửa và hoàn tất trong ngày 02/12.
+>    - **Báo cáo số liệu đến hết 30/11/2026 (`Phong Nguyễn` `12:12 US`):** Công ty TBR đã enrolled **473 deals Harbor Health**, **761 deals Medicare 2027**, và **2,128 deals OB2027** (tổng thực tế cả Agent tự thực hiện là **2,548 deals OB2027**, gồm **4 deals Can Not Contact AutoRenew**). Phần chênh lệch **>400 deals** do Agent tự làm chưa kiểm soát được Upload Verify $\rightarrow$ Oanh Đinh IT phối hợp IDTek fix WorkSpace ASAP để Support & Manager xử lý **trước ngày 31/12/2026**.
+>    - **Xử lý 4 deals `Can Not Contact Auto Renew` (`Phong Nguyễn` giao `Tâm Phan`):** Tâm Phan kiểm tra lại 4 deals này xem hồ sơ có đủ điều kiện không; nếu không đủ thì **xử lý Cancel/Term luôn trước ngày 31/12/2026**.
+>
+> 3. **Chính thức triển khai Contract GWSW (Get Well Stay Well) (`CEO Phúc Trịnh` & `Lan Nguyễn` - 01/12 `15:43–21:58 US`):**
+>    - CEO Phúc Trịnh thông báo **contract với GWSW đã sẵn sàng**, tổ chức training toàn Agent lúc 7pm CT (`932811771`) và gửi GWSW Flyer. Áp dụng **toàn quốc 50 tiểu bang (nationwide)**.
+>    - **Quy chuẩn tư vấn (`Lan Nguyễn` `19:23 US`):** GWSW là **non-insurance subscription** (KHÔNG PHẢI bảo hiểm y tế), không thay thế ACA/Major Medical/Medicare Supplement, không có OOP Max, không nhận subsidy, không cover nằm viện/phẫu thuật/ER/ung thư. Quyền lợi: khám online (Urgent care $0, PCP từ $15), lab định kỳ $0 tại Quest, $150 monthly pharmacy credit, GLP-1 từ $299, hỗ trợ thương lượng hóa đơn.
+>
+> 4. **Phân công HR thay thế bạn Ivy & Lưu ý nghiệp vụ (`Mary Trương HR`, `Andy Võ`, `Cristy Trịnh`, `Tiger Trương` & `Mỹ Hạnh Trần` - 01/12):**
+>    - **Thay thế bạn Ivy nghỉ vì lý do sức khỏe (`Mary Trương` HR `20:31–20:36 US`):**
+>      * **Group Mr. Trí Châu:** Chị **Mary Trương** (Fill Data CRM & theo dõi đến `RTE`, chuyển Manager) + **Uyên Tina** (Call Task phát sinh theo hướng dẫn Tiger).
+>      * **Group Mr. Hào Hua (Cali):** Chị **Mary Trương** (Fill Data CRM & theo dõi đến `RTE`, chuyển Manager) + **Keane Dương** (Call Task phát sinh theo hướng dẫn Tiger).
+>    - **Quote BCBS IL giá thấp nhất (`Andy Võ` `14:07 US`):** Plan BCBS ở **IL**, Quote & Enroll ở **zip `60970`** sẽ có plan **BCBS PPO premium thấp nhất**.
+>    - **Quote Medicare qua HealthSherpa (`Cristy Trịnh` & `Kath Võ` `16:36–16:59 US`):** Có thể quote Medicare tại `https://medicare.healthsherpa.com/` (bắt buộc **login** mới quote được; Kath Võ đã tạo login cho cổng **PT**).
+>    - **Tách 2 hãng trong cùng gia đình & Lấy thẻ tạm (`Tiger Trương` & `Mỹ Hạnh Trần`):** Gia đình có thể **tách mua 2 hãng bảo hiểm khác nhau mà không cần khai thuế riêng** (tách group chung app). Khách cần thẻ gấp đầu tháng 1/2027: cuối tháng 12 hoặc đầu tháng 1 tạo account hãng để lấy **thẻ tạm** trong lúc chờ thẻ cứng (gửi sau tuần 2–3 tháng 1).
+
 
 
 

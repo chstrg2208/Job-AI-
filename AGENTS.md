@@ -853,6 +853,36 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
   * **Dental Uhone cũ:** Với deal Dental từ 10/2025, gọi lên Uhone kiểm tra xem plan còn active và có tự auto-renew cho 2027 không hay cần đi lại hồ sơ 2027.
   * **Chứng từ Work Permit:** Kiểm tra thu thập đủ **cả mặt trước và mặt sau Work Permit (WP)**.
 
+---
+
+## 🚨 XXXVI. BẢO MẬT IP/VPN KHI TRUY CẬP CMS, FIX WORKSPACE NEED UPLOAD, XỬ LÝ 4 DEAL AUTO-RENEW & RA MẮT GWSW (CHỈ ĐẠO PHONG NGUYỄN, OANH ĐINH IT, CEO PHÚC TRỊNH & HR 01–02/12/2026)
+
+### 1. Kỷ luật Bắt buộc dùng VPN/Cloud Server Công ty & Gửi Screenshot IP khi truy cập CMS (`Phong Nguyễn` & `Oanh Đinh IT` 01/12 `17:12–17:41 US`):
+* **Cảnh báo rủi ro đình chỉ License 10 năm (`Phong Nguyễn`):** MKP vừa gửi email cảnh báo tới TBR và các NPN downline. Nếu bất kỳ nhân viên nào ở VN không dùng VPN/VND Cloud Server mà vẫn truy cập vào hệ thống CMS từ VN, toàn bộ công ty có thể bị **compromise và bị CMS suspended license trong thời hạn 10 năm**.
+* **Thủ tục xác minh IP bắt buộc (`Oanh Đinh IT`):** Trước khi mượn cổng để truy cập Portal từ VN, Support bắt buộc vào **`https://browserleaks.com/ip`** và **chụp Screenshot gửi lên nhóm `Customer Service Team`** để chứng minh đang dùng đúng VPN Server / máy remote của công ty.
+  * **IP chuẩn duy nhất của văn phòng công ty (Bellaire):** **`98.44.147.89`** *(tuyệt đối không dùng CyberGhost, AdGuard hay VPN dịch vụ ngoài làm sai lệch IP)*.
+* **Cảnh báo bảo mật ACA Account (`Andy Võ` & `Phong Nguyễn` `19:22–19:43 US`):** Không được tự ý đăng nhập nhiều tài khoản ACA khác nhau của khách trên cùng 1 IP công ty (dễ bị hệ thống phát hiện vi phạm); Ban Quản Lý đang xử lý triệt để vấn đề này.
+
+### 2. Fix WorkSpace mục `NEED UPLOAD`, Đối soát 400+ Deals Agent tự Enroll & Xử lý 4 Deals `Can Not Contact AutoRenew` (`Phong Nguyễn`, `Cristy Trịnh` & `Oanh Đinh IT` 01/12 `11:07–12:12 US`):
+* **Lỗi `NEED UPLOAD` mặc định `"NO"` (`Cristy Trịnh`):** Dù có dấu `*`, mục `NEED UPLOAD` vẫn đang mặc định `"NO"`, khiến nhiều deal Agent tự enroll CÓ upload nhưng **không xuất ticket upload** (nguy cơ mất subsidy). IT (`Oanh Đinh IT`) xác nhận đang sửa gấp để hoàn tất.
+* **Số liệu Enroll đến hết 30/11/2026 (`Phong Nguyễn`):** Công ty đã enrolled **473 deals Harbor Health**, **761 deals Medicare 2027**, và **2,128 deals OB2027** (tổng thực tế gồm cả Agent tự làm là **2,548 deals OB2027**). Phần chênh lệch **hơn 400 deals** do Agent tự enroll chưa kiểm soát được Upload Verify $\rightarrow$ IT phối hợp IDTek fix WorkSpace ASAP để Team Support và Manager xử lý dứt điểm **trước ngày 31/12/2026**.
+* **Xử lý 4 deals `Can Not Contact Auto Renew` (`Phong Nguyễn` giao `Tâm Phan`):** Kiểm tra lại điều kiện của 4 deals này; nếu không đủ điều kiện thì **xử lý Cancel/Term luôn trước ngày 31/12/2026**.
+
+### 3. Chính thức triển khai Contract GWSW (Get Well Stay Well) (`CEO Phúc Trịnh` & `Lan Nguyễn` 01/12 `15:43–21:58 US`):
+* CEO Phúc Trịnh thông báo **hợp đồng với GWSW đã sẵn sàng** và tổ chức training cho toàn bộ Agent (áp dụng **toàn quốc 50 tiểu bang**).
+* **Lưu ý tư vấn chuẩn (`Lan Nguyễn`):** GWSW **KHÔNG PHẢI bảo hiểm y tế** (*non-insurance subscription*, không thay thế ACA/Major Medical/Medicare Supplement, không có OOP Max, không có tax credit, không cover nằm viện/phẫu thuật/ER/ung thư). Dùng hỗ trợ chăm sóc thường ngày (Virtual urgent care $0, primary care từ $15, lab định kỳ $0 tại Quest, $150 monthly pharmacy credit, GLP-1 từ $299) hoặc kết hợp cho khách chưa có SSN/đang chờ giấy tờ.
+
+### 4. Điều động nhân sự HR thay thế bạn Ivy & Mẹo kỹ thuật Quote/Enroll (`Mary Trương HR`, `Andy Võ`, `Cristy Trịnh` & `Tiger Trương` 01/12):
+* **Phân công thay thế bạn Ivy (`Mary Trương` HR `20:31–20:36 US`):** Bạn Ivy tạm ngưng công việc vì lý do sức khỏe. HR bố trí nhân sự hỗ trợ 2 group Agent:
+  * **Group Mr. Trí Châu:** Chị **Mary Trương** phụ trách Fill Data CRM & theo dõi đến **`RTE`** (sau đó chuyển Manager); **Uyên Tina** phụ trách Call Task phát sinh theo hướng dẫn của Tiger.
+  * **Group Mr. Hào Hua (Cali):** Chị **Mary Trương** phụ trách Fill Data CRM & theo dõi đến **`RTE`**; **Keane Dương** phụ trách Call Task phát sinh theo hướng dẫn của Tiger.
+* **Mẹo Quote BCBS Illinois (`Andy Võ` `14:07 US`):** Plan BCBS tại **IL**, Quote & Enroll ở **zip `60970`** sẽ ra gói **BCBS PPO premium thấp nhất**.
+* **Quote Medicare qua HealthSherpa (`Cristy Trịnh` & `Kath Võ` `16:36–16:40 US`):** Có thể quote Medicare tại **`https://medicare.healthsherpa.com/`** bằng cách **login tài khoản** (Kath Võ đã tạo login cho cổng **PT**; không quote bên ngoài như OB).
+* **Lưu ý nghiệp vụ OB (`Tiger Trương` & `Mỹ Hạnh Trần` `14:28–20:00 US`):**
+  * **Tách 2 hãng trong cùng gia đình:** Gia đình có thể **tách mua 2 hãng bảo hiểm khác nhau** (tách group chung application) mà **không cần khai thuế riêng**.
+  * **Khách cần thẻ gấp đầu tháng 1:** Thẻ cứng gửi sau tuần 2–3 tháng 1/2027; cuối tháng 12 thử tạo account hãng trước (nếu chưa được thì đầu tháng 1 tạo) để lấy **thẻ tạm** cho khách đi khám.
+
+
 
 
 
