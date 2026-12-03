@@ -1,10 +1,10 @@
-# 📌 BÁO CÁO TỔNG QUAN RINGCENTRAL (24H LIÊN TỤC) — 02/12/2026
+# 📌 BÁO CÁO TỔNG QUAN RINGCENTRAL (24H LIÊN TỤC) — 03/12/2026
 
 > 🕒 **Khung giờ quét 24h liên tục:**
-> - **Giờ Mỹ (CT):** `01/12/2026 10:33 → 02/12/2026 10:33 (Giờ Mỹ CT)`
-> - **Giờ Việt Nam:** `01/12/2026 22:33 → 02/12/2026 22:33 (Giờ VN)`
+> - **Giờ Mỹ (CT):** `02/12/2026 08:30 → 03/12/2026 08:30 (Giờ Mỹ CT)`
+> - **Giờ Việt Nam:** `02/12/2026 20:30 → 03/12/2026 20:30 (Giờ VN)`
 > - **Tổng số nhóm giám sát:** 19 nhóm (6 nhóm Quản lý/Chung + 13 nhóm Agent Support)
-> - **Tổng số tin nhắn mới trong 24h qua:** **322 tin nhắn**
+> - **Tổng số tin nhắn mới trong 24h qua:** **255 tin nhắn**
 
 ---
 
@@ -12,58 +12,50 @@
 
 | Nhóm | Người gửi | Giờ (US / VN) | Nội dung trọng tâm |
 | :--- | :--- | :---: | :--- |
-| **Manager Team** | Phong Nguyen | `11:07` / `23:07` | Cristy Trinh posted in @Team > Hiện tại cái mục NEED UPLOAD - VẪN ĐANG MẶC ĐỊNH LÀ "NO" - Dù có dấu * @Oanh Dinh IT @Bobby Ngo > bữa giờ agent họ tự enroll rất nhiều, và C nghĩ rất nhiều deal CÓ upload KHÔNG ĐƯỢC XUẤT TICKET > Mình cần fix cái này gấp nếu khôn... |
-| **Customer Service Team** | Kath Vo | `15:33` / `03:33` | @Tiger Truong done em |
-| **The Best Rate Insurance** | Lan Nguyen | `19:23` / `07:23` | @Jasmine Tang GWSW is not health insurance. It is a monthly membership (subscription) that gives you discounts and access to some services. The company says this directly in its own flyer: "GWSW is a non-insurance subscription. It does not replace insurance an... |
-| **Support Agent– Ms Quyen Le** | Quyen Le | `18:42` / `06:42` | @Tiger Truong check giúp Chị xong chưa Em |
-| **Support Agent – Mr Tri Tran (Quyen Le)** | Quyen Le | `11:54` / `23:54` | Case này rối quá nên bỏ luôn nhé @Sean Ngo và @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `12:34` / `00:34` | https://app.thebestrateins.com/service/crm/contact/detail/70cc8bcd-d561-40f3-85e0-5965a8bc0f17 cho anh ID member và thẻ tạm gấp nha |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `19:30` / `07:30` | @Tiger Truong đi ACA để có app rồi nói anh gửi AUT khách nha |
-| **Support Agent- Mr Tri Chau** | Mary Truong | `20:31` / `08:31` | **HR hỗ trợ Mùa 2027-** Dear Mr @Jay (Tri Chau) Ly *Bạn Ivy tạm ngưng công việc và rời khỏi group vì lý do sức khỏe, nên các nhân sự sau vào group hỗ trợ công việc cho Agent bao gồm :* +chị **Mary Truong** phụ trách Fill Data hồ sơ khách vào CRM & Theo dõi hồ ... |
-| **Support Agent – Mr Hao Hua (Cali)** | Mary Truong | `20:36` / `08:36` | **HR hỗ trợ Mùa 2027** Dear Mr @Hao Hua *Bạn Ivy tạm ngưng công việc và rời khỏi group vì lý do sức khỏe, nên các nhân sự sau vào group hỗ trợ công việc cho Agent bao gồm :* +chị **Mary Truong** phụ trách Fill Data hồ sơ khách vào CRM & Theo dõi hồ sơ khách đế... |
-| **Support Agent – Ms Quyen Thuy Do Nguyen (TX)** | Quyen Nguyen | `14:00` / `02:00` | @Tiger Truong @Sarah Thai e check dùm c cô khách 50t ở Washington DC có mua dc bh OB ko nha |
-| **Support Agent – Ms Quyen Thuy Do Nguyen (TX)** | Quyen Nguyen | `14:25` / `02:25` | @Tiger Truong @Sarah Thai |
-| **Support Agent – Ms Quyen Thuy Do Nguyen (TX)** | Myhanh Tran | `14:40` / `02:40` | Tiger oi em double check lại giúp chị là gia đình có thể tách nua 2 hãng bh khác nhau mà ko cần khai thuế riêng em nhé |
+| **Manager Team** | Kath Vo | `14:08` / `02:08` | @Team QR Code HealthSherpa AQP dành cho Manager và Admin Team sử dụng (theo như nội dung meeting sáng nay) |
+| **ACTION LOG Meeting & Notification - From HR Dept** | Karen Nguyen | `11:29` / `23:29` | 📢** THÔNG BÁO: QUY ĐỊNH SỬ DỤNG CỔNG HSP AQP** Dear @Team , Do tình hình kiểm soát nghiêm ngặt tại Mỹ hiện nay, nhằm đảm bảo an toàn tối đa cho License AQP của Công Ty, Công Ty thông báo áp dụng quy định mới như sau: 1. **Giới hạn quyền truy cập cổng HSP AQP:... |
+| **Customer Service Team** | Bobby Ngo | `16:37` / `04:37` | Hi @Team, Hiện tại CRM đang gặp vấn đề. Team IT đã ghi nhận và đang kiểm tra nguyên nhân. Mọi người vui lòng chờ thông báo tiếp theo khi hệ thống hoạt động ổn định trở lại. Cảm ơn mọi người. |
+| **Support Agent– Ms Quyen Le** | Quyen Le | `13:22` / `01:22` | @Tiger Truong xong 02 case này gửi proof cho khách an tâm nhé Em |
 
 ## 📌 2. CHỈ ĐẠO & THÔNG BÁO MỚI (MANAGER / HR / NIC / CS TEAM)
 
-- **[group manager support+Wendy] Cristy Trinh** (`16:40 US | 04:40 VN`): https://medicare.healthsherpa.com/ đây nè chị
-- **[group manager support+Wendy] Cristy Trinh** (`16:40 US | 04:40 VN`): chị @Kath Vo là mình phải login vô mới quote đc chứ đâu có quote ở ngoài như OB đc đâu đk chị
-- **[group manager support+Wendy] Kassie Duong** (`16:59 US | 04:59 VN`): em chưa thấy thông tin login PT save trong onepass, chị cho em để em quote thử với
-- **[Customer Service Team] Phong Nguyen** (`17:00 US | 05:00 VN`): @Team cac ban Support cho anh biet co tung nhin thay giao dien nay khi can muon cong khong?
-- **[The Best Rate Insurance] Andrew Loc Nguyen** (`11:40 US | 23:40 VN`): Hello ACE , Có feedbacks nào của khách mua USA health không? Cho xin. Cám ơn
-- **[The Best Rate Insurance] Phuc Trinh** (`15:43 US | 03:43 VN`): @Team good new, our contract with GWSW is ready. I will have training tonight about this program for all Agents. Please prepare to join
-- **[The Best Rate Insurance] Ha To** (`17:48 US | 05:48 VN`): Hi anh @Phuc Trinh What time do we have the training?
-- **[The Best Rate Insurance] Jasmine Tang** (`19:03 US | 07:03 VN`): GWSW lab is only referral from dr. or for preventive care too? what the copay or co-ins for it?
-- **[The Best Rate Insurance] Phuc Trinh** (`19:04 US | 07:04 VN`): @Ha To 7pm CT
-- **[The Best Rate Insurance] Lan Nguyen** (`19:14 US | 07:14 VN`): @Phuc Trinh
-- **[The Best Rate Insurance] Lan Nguyen** (`19:23 US | 07:23 VN`): @Jasmine Tang GWSW is not health insurance. It is a monthly membership (subscription) that gives you discounts and access to some services. The company says this directly in its own flyer: "GWSW is a non-insurance subscription. It does not replace insurance and is neither a major medical nor a Medicare Supplement plan." What it gives you: • Virtual...
-- **[The Best Rate Insurance] Chaunté Stanley** (`19:34 US | 07:34 VN`): I’m working with a client now that’s interested. She doesn’t have a Social Security card yet and she’s working on her citizenship.
-- **[The Best Rate Insurance] Phuc Trinh** (`20:05 US | 08:05 VN`): https://v.ringcentral.com/join/932811771?pw=c3f93f9818b042d3b69e4a9deb89d686
-- **[The Best Rate Insurance] Cristy Trinh** (`20:05 US | 08:05 VN`): Chị @Nha Nguyen chị join nha
-- **[The Best Rate Insurance] Phuc Trinh** (`20:09 US | 08:09 VN`): GWSW Flyer
-- **[The Best Rate Insurance] Lydia Enid Rosa** (`21:57 US | 09:57 VN`): This for Houston only
-- **[The Best Rate Insurance] Lydia Enid Rosa** (`21:57 US | 09:57 VN`): GWSW
-- **[The Best Rate Insurance] Lan Nguyen** (`21:58 US | 09:58 VN`): @Lydia Enid Rosa nationwide
-- **[The Best Rate Insurance] Lydia Enid Rosa** (`21:58 US | 09:58 VN`): Thank you
-- **[The Best Rate Insurance] Lan Nguyen** (`21:58 US | 09:58 VN`): @Lydia Enid Rosa 50 states
+- **[group manager support+Wendy] Andy Vo** (`11:24 US | 23:24 VN`): @Team Khi đi hồ sơ, mở thêm 1 tab HSP chờ, để có cần auth thì qua tab đó làm auth, có thể mở nhiều tab để làm auth cho nhiều người cùng lúc. Sau khi gửi link auth thì quay lại tab đi hồ sơ tiếp tục
+- **[group manager support+Wendy] Kath Vo** (`11:25 US | 23:25 VN`): mất NpN AQP là đóng cửa cty luôn nên mọi ng nên xem việc này là serious!!!
+- **[group manager support+Wendy] Cristy Trinh** (`17:08 US | 05:08 VN`): Anh chị có vô đc CRM không @Team
+- **[group manager support+Wendy] Quynh Ngoc Nguyen** (`17:08 US | 05:08 VN`): Bobby bao dang loi, IT dang theo doi do em
+- **[group manager support+Wendy] Cristy Trinh** (`17:09 US | 05:09 VN`): nó hư combo luôn
+- **[group manager support+Wendy] Cristy Trinh** (`17:13 US | 05:13 VN`): em confirm 1 xíu - anh Phúc nói bây giờ có thể view vô app 2026 add newborn đc - anh chị có thử chưa ạ
+- **[group manager support+Wendy] Tam Phan** (`17:46 US | 05:46 VN`): neu be do moi sinh - em co the add thu - chi chua di , di som bay gio , chu se het thang 12 la khong lam gi duoc nua
+- **[group manager support+Wendy] Cristy Trinh** (`18:08 US | 06:08 VN`): @Tam Phan em confirm, đi được nha anh chị ơi, add newborn, hệ thống tự backdate thì đc, còn mình chủ động làm thì em chưa có case nào hết nên em k rõ
+- **[group manager support+Wendy] Tam Phan** (`18:09 US | 06:09 VN`): chu dong la sao em , neu trong vong 60 ngay thi no tu ve ngay be sinh
+- **[group manager support+Wendy] Cristy Trinh** (`18:10 US | 06:10 VN`): là mấy case đòi add thêm ng vô rồi backdate tháng 12 á chị, em chưa có case nào nên em k biết có đc k
+- **[group manager support+Wendy] Cristy Trinh** (`18:10 US | 06:10 VN`): newborn thì em làm rồi, add được
+- **[group manager support+Wendy] Cristy Trinh** (`19:01 US | 07:01 VN`): @Team cho em hỏi, bang MA - quote giá - cái mục để mà mình bấm compare plan, xem plan details á, mình view chỗ nào để coi anh chị biết hông, năm trc em bấm preview plan thì nó cho em xem, còn giờ thì k có nữa giao diện nó vầy nè
+- **[group manager support+Wendy] Kath Vo** (`19:27 US | 07:27 VN`): bang này mình đâu có làm dc đâu em
+- **[group manager support+Wendy] Cristy Trinh** (`19:48 US | 07:48 VN`): @Kath Vo mình thu $150 nếu agent họ vẫn muốn đi đc k chị
+- **[group manager support+Wendy] Cristy Trinh** (`19:49 US | 07:49 VN`): ôi em quên mất, she nói năm ngoái có đi với mình nên em quên check, nhưng nếu no contract thì mình collect phí đc mà đk chị
+- **[ACTION LOG Meeting & Notification - From HR Dept] Karen Nguyen** (`11:29 US | 23:29 VN`): 📢** THÔNG BÁO: QUY ĐỊNH SỬ DỤNG CỔNG HSP AQP** Dear @Team , Do tình hình kiểm soát nghiêm ngặt tại Mỹ hiện nay, nhằm đảm bảo an toàn tối đa cho License AQP của Công Ty, Công Ty thông báo áp dụng quy định mới như sau: 1. **Giới hạn quyền truy cập cổng HSP AQP:** * Toàn bộ nhân viên và Agent đang làm việc bên ngoài nước Mỹ **ngừng sử dụng cổng HSP A...
+- **[Customer Service Team] Kath Vo** (`14:06 US | 02:06 VN`): @Team Cổng HealthSherpa ALP lấy code log in về số phone 281-872-6116 Cổng HealthSherpa PT lấy code về số phone 833-633-6868 Cổng HealthSherpa AQP sẽ giao về Manager và Admin team sử dụng Support team vào Clerk Chat để lấy code nhé. Thanks
+- **[Customer Service Team] Bobby Ngo** (`16:37 US | 04:37 VN`): Hi @Team, Hiện tại CRM đang gặp vấn đề. Team IT đã ghi nhận và đang kiểm tra nguyên nhân. Mọi người vui lòng chờ thông báo tiếp theo khi hệ thống hoạt động ổn định trở lại. Cảm ơn mọi người.
+- **[Customer Service Team] Phong Nguyen** (`19:00 US | 07:00 VN`): @Tam Phan@Team tat ca **Support **co deal Need Agent to Contact (1826 deals), can kiem tra lai dashboard cua minh de make sure la cac thong tin tu Agent da duoc** data va chuyen stage dung theo yeu cau cua Agent**. Dong thoi can **follow up thuong xuyen voi Agent nhung case chua co thong tin.** **Manager **can kiem tra thong tin cac deal nay trong ...
+- **[The Best Rate Insurance] Quang N Pham** (`17:51 US | 05:51 VN`): Hi , can someone explain why Antidot so affordable and are they good network for clients . What client need to be aware of since they had Ambeter and other networks before
 
 ## 📊 3. TÌNH HÌNH 13 NHÓM AGENT SUPPORT (5 TEAM)
 
 | Team Support | Tên Group Agent | Số tin nhắn (24h) | Hoạt động / Tin nhắn mới nhất |
 | :--- | :--- | :---: | :--- |
-| **SEAN NGO** | Support Agent– Ms Quyen Le | **30** | **Sean Ngo**: https://app.pandadoc.com/document/v2?token=a189ee678a1d686a91068a035850adf5df2254a9 em gui CF |
-| **SEAN NGO** | Support Agent – Mr Tri Tran (Quyen Le) | **54** | **Sean Ngo**: https://app.pandadoc.com/document/v2?token=ac78175961726f98b087ad79277e6461a7565ccb em gui CF Tien Dung Nguyen |
+| **SEAN NGO** | Support Agent– Ms Quyen Le | **61** | **Sean Ngo**: https://app.pandadoc.com/document/v2?token=e294353db519461f2e71443c02c390c5e89a46d6 em gui CF |
+| **SEAN NGO** | Support Agent – Mr Tri Tran (Quyen Le) | **34** | **Tri Tran**: @Quyen Le Plan 2027-H2A2-$30k |
 | **SEAN NGO** | MAIN SUPPORT | 0 | *(Không có tin nhắn mới)* |
-| **ANYA** | Support Agent – Mr Khanh Nguyen | **67** | **Tiger Truong**: <b>Assignee</b><br/> (was Sarah Thai) |
+| **ANYA** | Support Agent – Mr Khanh Nguyen | **18** | **Tiger Truong**: Anh xin khách ảnh SSN giúp em nha HSP nó chặn k cho đi |
 | **ANYA** | Khanh Nguyen Team (Internal) | 0 | *(Không có tin nhắn mới)* |
-| **IVY** | Support Agent- Mr Tri Chau | **6** | **Mary Truong**: **HR hỗ trợ Mùa 2027-** Dear Mr @Jay (Tri Chau) Ly *Bạn Ivy tạm ngưng công việc và rời khỏi group vì lý do sức khỏe, nên... |
-| **IVY** | Support Agent – Mr Hao Hua (Cali) | **3** | **Hao Hua**: @Mary Truong dạ em đã update thẻ credit của khách. Chị make 1st payment/set up Autopay và giúp em assign PCP cho 3 membe... |
-| **SARAH(TX)** | Support Agent – Ms Quyen Thuy Do Nguyen (TX) | **15** | **Quyen Nguyen**: US Citizen thì submit giấy dzợ @Sarah Thai với lại |
+| **IVY** | Support Agent- Mr Tri Chau | 0 | *(Không có tin nhắn mới)* |
+| **IVY** | Support Agent – Mr Hao Hua (Cali) | **4** | **Hao Hua**: @Mary Truong dạ để em xin thử debit xem khách chịu đưa hông. Oscar em nhớ là họ nhận Debit hoặc Bank account thôi ạ |
+| **SARAH(TX)** | Support Agent – Ms Quyen Thuy Do Nguyen (TX) | **3** | **Quyen Nguyen**: C để trong attachment @Sarah Thai |
 | **SARAH(TX)** | Support Agent – Mr Long Hoang Nguyen (TX) | 0 | *(Không có tin nhắn mới)* |
-| **SARAH** | Support Agent – Ms Lan Nguyen (GA) | **9** | **Sarah Thai**: Dạ đúng rồi chị |
+| **SARAH** | Support Agent – Ms Lan Nguyen (GA) | **3** | **Tiger Truong**: Em gửi chị quote plan kaiser và anthem nha chị @Lan Nguyen (GA) |
 | **SARAH** | Support Agent – Ms Loan T Bui (MS) | 0 | *(Không có tin nhắn mới)* |
-| **SARAH** | Support Agent – Ms Loan Thi Phi Pham (GA) | 0 | *(Không có tin nhắn mới)* |
+| **SARAH** | Support Agent – Ms Loan Thi Phi Pham (GA) | **3** | **Tiger Truong**: @Loan Thi Phi Pham Chị có muốn em quote khách này giúp chị k ạ. Bữa chị em mình on phone mà seach thuốc nó k cover cho c... |
 | **SARAH** | Support Agent – Mr Hau Pham (NC) | 0 | *(Không có tin nhắn mới)* |
 
 ---
@@ -72,246 +64,249 @@
 
 ### 📂 MANAGEMENT & GENERAL TEAMS
 
-#### 💬 Manager Team (16 tin nhắn)
-- `[11:07 US | 23:07 VN]` **Phong Nguyen**: Cristy Trinh posted in @Team > Hiện tại cái mục NEED UPLOAD - VẪN ĐANG MẶC ĐỊNH LÀ "NO" - Dù có dấu * @Oanh Dinh IT @Bobby Ngo > bữa giờ agent họ tự enroll rất nhiều, và C nghĩ rất nhiều deal CÓ upload KHÔNG ĐƯỢC XUẤT TICKET > Mình cần fix cái này gấp nếu không sẽ k thể kiểm soát đc, khách sẽ mất sub vì ticket upload k dc xử lý
-- `[11:07 US | 23:07 VN]` **Phong Nguyen**: @Oanh Dinh IT vu nay da fix xong chua?
-- `[11:09 US | 23:09 VN]` **Oanh Dinh IT**: Oanh Dinh IT posted in @Team > Dạ IT vẫn đang sửa c ơi, đến ngày mai IT sẽ xong phần này ạ
-- `[11:09 US | 23:09 VN]` **Oanh Dinh IT**: Da IT van dang sua, het ngay mai se xong a
-- `[12:12 US | 00:12 VN]` **Phong Nguyen**: @Team** Den het ngay 11/30/2026 chung ta da enrolled duoc 473 deals Harbor Health** Cong ty TBR da Enrolled duoc **761 deal Medicare 2027 va 2128 deals OB2027.** Tuy nhien so luong thuc te tong cong deal OB2027 da duoc Enrolled bao gom luon ca **Agent thuc hien** la **2548 deal bao gom ca 4 deal Can not Contact AutoRenew. So luong chenh lech do Agent thuc hien la hon 400 deals chung ta khong kiem soat duoc van de co Upload Verify hay khong. Day la van de can **@Oanh Dinh IT xac dinh duoc voi IDTek de fix WorkSpace ASAP de Team Support va cac Manager co the xu ly truoc ngay 12/31/2026. @Tam Phan** kiem tra lai 4 deal Can Not Contact Auto Renew** xem ho so co du dieu kien khong, neu khong du thi xu ly cancel/Term luon truoc ngay 12/31/2026.
-- `[13:58 US | 01:58 VN]` **Accounting Dept**: Khách Helen Nguyễn muốn confirm là hsbh đã xong vì sáng nay lại nhận tin nhắn. Agent Thảo Nguyễn. Ai phụ trách gọi lại cho khách để khách yên tâm
-- `[13:59 US | 01:59 VN]` **Tam Phan**: @Quynh Ngoc Nguyen Em cho support goi lai khach cua Thao nha em
-- `[14:00 US | 02:00 VN]` **Quynh Ngoc Nguyen**: da
-- `[17:12 US | 05:12 VN]` **Phong Nguyen**: @Team de dam bao rang tat ca nhan vien o Vietnam tuan thu nguyen tac su dung VND cloud Server cua cong ty cung cap de truy cap vao CMS system, khong the xay ra su co vuot rao ngoai y muon, IT dua ra giai phap Support can chup Screen Shot chung minh minh dang dung VND cloud Server, Day la thu tuc de duoc cung cap cong cua cong ty truy cap vao CMS sytem tu Vietnam, mat khoang 30 second de chup screen shot va gui qua Ring Central. Cac Manager neu y kien ve viec nay de Admin va IT ap dung!
-- `[17:17 US | 05:17 VN]` **Cristy Trinh**: @Phong Nguyen cái này là sao anh? em cũng có thấy đâu, mình login là dùng tab ẩn danh hết mà và phải mở vpn lên mới làm đc
-- `[17:24 US | 05:24 VN]` **Phong Nguyen**: @Cristy Trinh Neu co mot nhan vien nao o VN vi su dung VPN khong tien, cham, nen **khong vao VPN , van access vao CMS sytem ma chung ta khong biet, thi toan bo cong ty bi compromize va bi CMS suspended licence bat cu luc nao, va thoi han la 10 nam!!!???** **Khi bi bat roi thi co xu ly NV vi pham co nao thi cong ty cung da bi thiet hai!**
-- `[17:26 US | 05:26 VN]` **Phong Nguyen**: MKP vua gui email den TBR va cac NPN downline ve thong bao nay sang nay
-- `[17:33 US | 05:33 VN]` **Cristy Trinh**: @Phong Nguyen cái hình anh gửi em cũng k có thấy á. e cũng k biết lấy cái hình anh gửi ở chỗ nào, dù em làm toàn tab ẩn danh và VPN hết á mà nếu muốn vô các web HSP hay web Mỹ đều phải có VPN mới vô đc, mở bth nó k cho, nên dù muốn gì thì cũng phải xài VPN
-- `[17:41 US | 05:41 VN]` **Oanh Dinh IT**: Dạ @Team , nay anh Phong có nói với team IT tìm cách nào để kiểm soát các bạn có đang dùng VPN server hay máy remote của công ty de truy cap portal hay không. IT đã nghĩ ra cách là yêu cầu các bạn support khi mượn cổng để vào portal thì cần vào website: https://browserleaks.com/ip rồi gửi screenshot lên nhóm Customer service, để chứng minh mình đang dùng đúng, nếu dúng đúng tất cả sẽ có chung 1 IP address 98.44.147.89 là cái IP ở văn phòng công ty trên Bellaire, vì thỉnh thoảng Bobby có thấy 1 vài bạn vẫn dùng Cyberghost hay Adguard, thì nó sẽ hiển thị số IP khác của dịch vụ ạ
-- `[19:22 US | 07:22 VN]` **Andy Vo**: @Phong Nguyen Về việc agent không được vào ACA account của khách. Việc sử dụng VPN cty để vào ACA sẽ bị phát hiện vì 1 IP cty login vào nhiều ACA account
-- `[19:43 US | 07:43 VN]` **Phong Nguyen**: @Andy Vo va @Team day la van de tiep theo hien nay chung ta dang can phai giai quyet, vi dang lam sai!
+#### 💬 Manager Team (5 tin nhắn)
+- `[11:17 US | 23:17 VN]` **Saphia Pham**: DEAR ANH @Phong Nguyen @Andy Vo bên ha to em đã cjo jolie vào rà việc , jolie sẽ lo phần rà renew để kịp enroll. Các việc gọi hãng anh phân người phụ jolie giúp em đến khi kiểm soát được việc bên hato nha
+- `[14:08 US | 02:08 VN]` **Kath Vo**: @Team QR Code HealthSherpa AQP dành cho Manager và Admin Team sử dụng (theo như nội dung meeting sáng nay)
+- `[15:11 US | 03:11 VN]` **Andy Vo**: @Kath Vo chị thêm login và QR code của CMS cho manager tự intergrate luôn khỏi phải tìm admin
+- `[18:06 US | 06:06 VN]` **Kath Vo**: Intergrate cần thông qua admin để kiểm soát đc tần suất intergrate, theo dõi cập nhật mới của system, và giữ cho cổng không bị lỗi. Nên việc integrate 3 cổng của công ty vẫn do team admin và Senior Manager quản lý.
+- `[18:37 US | 06:37 VN]` **Phong Nguyen**: @Team van de danh sach cac ho so da duoc **CMS neu ten dich danh o hang Wellpoint/Anthem U65 se bi mat SUBSIDY neu khong update Immigation Status van con chua duoc xu ly triet de.** Tat ca cac ho so nay phai duoc ***Manager nhac nho Agent*** la __**neu bi cat SUB la chung ta khong chiu trach nhiem.**__
 
-#### 💬 group manager support+Wendy (7 tin nhắn)
-- `[14:07 US | 02:07 VN]` **Andy Vo**: Plan BCBS ở IL, Quote & enroll ở zip 60970 sẽ được plan BCBS PPO premium thấp nhất.
-- `[16:36 US | 04:36 VN]` **Cristy Trinh**: @Team ơi cho em hỏi medicare giờ quote đc qua HSP hả mọi ng ơi?
-- `[16:38 US | 04:38 VN]` **Cristy Trinh**: có thiệt nha :D
-- `[16:39 US | 04:39 VN]` **Kath Vo**: dc em, chị có tạo log in cho PT
-- `[16:40 US | 04:40 VN]` **Cristy Trinh**: https://medicare.healthsherpa.com/ đây nè chị
-- `[16:40 US | 04:40 VN]` **Cristy Trinh**: chị @Kath Vo là mình phải login vô mới quote đc chứ đâu có quote ở ngoài như OB đc đâu đk chị
-- `[16:59 US | 04:59 VN]` **Kassie Duong**: em chưa thấy thông tin login PT save trong onepass, chị cho em để em quote thử với
+#### 💬 group manager support+Wendy (22 tin nhắn)
+- `[10:58 US | 22:58 VN]` **Cristy Trinh**: chị @Tam Phan mấy bạn k dc dùng cổng thì sao aut đc chị
+- `[11:01 US | 23:01 VN]` **Tiger Truong**: @Cristy Trinh Ảnh đang muốn manager xử lý AUT AQP á chị. Này đang đi hồ sơ mà bị nhờ nhắc nhức đầu
+- `[11:01 US | 23:01 VN]` **Cristy Trinh**: k làm đc đâu, đang enroll mà 3-4 ng nhờ aut thì sao làm đc
+- `[11:02 US | 23:02 VN]` **Tiger Truong**: Em cũng nghĩ k làm nổi bữa mượn cổng mấy bạn nhờ AUT thôi cũng rối
+- `[11:12 US | 23:12 VN]` **Tam Phan**: Gio khong lam vay , 1 luc nao do mat luon AQP thi khoi lam duoc gi het, va cong ty se bi anh huong nang ne hon
+- `[11:14 US | 23:14 VN]` **Tiger Truong**: Dạ vậy giờ support cần AUT là nhắn cho người giữ cổng. Còn nếu k ai giữ cổng thì nhắn trực tiếp cho manager đúng k chị
+- `[11:16 US | 23:16 VN]` **Tam Phan**: Cua Team nao Team do lam em , Manager se muon cong thay vi support . Chu don ve nguoi dang giu cong se khong duoc
+- `[11:24 US | 23:24 VN]` **Andy Vo**: @Team Khi đi hồ sơ, mở thêm 1 tab HSP chờ, để có cần auth thì qua tab đó làm auth, có thể mở nhiều tab để làm auth cho nhiều người cùng lúc. Sau khi gửi link auth thì quay lại tab đi hồ sơ tiếp tục
+- `[11:25 US | 23:25 VN]` **Kath Vo**: mất NpN AQP là đóng cửa cty luôn nên mọi ng nên xem việc này là serious!!!
+- `[17:08 US | 05:08 VN]` **Cristy Trinh**: Anh chị có vô đc CRM không @Team
+- `[17:08 US | 05:08 VN]` **Quynh Ngoc Nguyen**: Bobby bao dang loi, IT dang theo doi do em
+- `[17:09 US | 05:09 VN]` **Cristy Trinh**: nó hư combo luôn
+- `[17:13 US | 05:13 VN]` **Cristy Trinh**: em confirm 1 xíu - anh Phúc nói bây giờ có thể view vô app 2026 add newborn đc - anh chị có thử chưa ạ
+- `[17:46 US | 05:46 VN]` **Tam Phan**: neu be do moi sinh - em co the add thu - chi chua di , di som bay gio , chu se het thang 12 la khong lam gi duoc nua
+- `[18:08 US | 06:08 VN]` **Cristy Trinh**: @Tam Phan em confirm, đi được nha anh chị ơi, add newborn, hệ thống tự backdate thì đc, còn mình chủ động làm thì em chưa có case nào hết nên em k rõ
+- `[18:09 US | 06:09 VN]` **Tam Phan**: chu dong la sao em , neu trong vong 60 ngay thi no tu ve ngay be sinh
+- `[18:10 US | 06:10 VN]` **Cristy Trinh**: là mấy case đòi add thêm ng vô rồi backdate tháng 12 á chị, em chưa có case nào nên em k biết có đc k
+- `[18:10 US | 06:10 VN]` **Cristy Trinh**: newborn thì em làm rồi, add được
+- `[19:01 US | 07:01 VN]` **Cristy Trinh**: @Team cho em hỏi, bang MA - quote giá - cái mục để mà mình bấm compare plan, xem plan details á, mình view chỗ nào để coi anh chị biết hông, năm trc em bấm preview plan thì nó cho em xem, còn giờ thì k có nữa giao diện nó vầy nè
+- `[19:27 US | 07:27 VN]` **Kath Vo**: bang này mình đâu có làm dc đâu em
+- `[19:48 US | 07:48 VN]` **Cristy Trinh**: @Kath Vo mình thu $150 nếu agent họ vẫn muốn đi đc k chị
+- `[19:49 US | 07:49 VN]` **Cristy Trinh**: ôi em quên mất, she nói năm ngoái có đi với mình nên em quên check, nhưng nếu no contract thì mình collect phí đc mà đk chị
 
-- *ACTION LOG Meeting & Notification - From HR Dept*: Không có tin nhắn mới trong 24h qua.
+#### 💬 ACTION LOG Meeting & Notification - From HR Dept (1 tin nhắn)
+- `[11:29 US | 23:29 VN]` **Karen Nguyen**: 📢** THÔNG BÁO: QUY ĐỊNH SỬ DỤNG CỔNG HSP AQP** Dear @Team , Do tình hình kiểm soát nghiêm ngặt tại Mỹ hiện nay, nhằm đảm bảo an toàn tối đa cho License AQP của Công Ty, Công Ty thông báo áp dụng quy định mới như sau: 1. **Giới hạn quyền truy cập cổng HSP AQP:** * Toàn bộ nhân viên và Agent đang làm việc bên ngoài nước Mỹ **ngừng sử dụng cổng HSP AQP.** * Quyền truy cập chỉ giới hạn cho cấp **Manager và đội Admin hỗ trợ ngoài giờ ***(Chị *@Kath Vo *sẽ thu hồi và khóa thông tin đăng nhập, chỉ chia sẻ cho các cá nhân thuộc diện được phép).* 2. **Quy định đối với bộ phận Support:** * Được phép tiếp tục sử dụng các cổng HSP khác của công ty (ALP, PT,...) và các cổng của Agent. * **Bắt buộc tuân thủ:** Luôn bật **VPN và sử dụng trình duyệt ẩn danh (Incognito) **trong suốt quá trình thao tác để đảm bảo an toàn hệ thống. ⚠️ **Lưu ý: **Đây là quy định bắt buộc. Mọi trường hợp cố tình vi phạm khi bị phát hiện sẽ phải chịu hình thức kỷ luật và xử phạt nghiêm khắc từ công ty. Rất mong toàn thể mọi người nâng cao ý thức, phối hợp và nghiêm túc thực hiện để đảm bảo an toàn vận hành chung. Cảm ơn mọi người.
+
 - *Not In Carrier + Commission*: Không có tin nhắn mới trong 24h qua.
-#### 💬 Customer Service Team (99 tin nhắn)
-- `[15:31 US | 03:31 VN]` **Kath Vo**: @Zach Nguyen 602635
-- `[15:31 US | 03:31 VN]` **Tiger Truong**: chị @Kath Vo gia hạn ALP giúp em nha
-- `[15:33 US | 03:33 VN]` **Kath Vo**: @Tiger Truong done em
-- `[15:49 US | 03:49 VN]` **Crisna Pham**: done chuyen chi @Lucy Tran sau do la chi @Kassie Duong
-- `[15:54 US | 03:54 VN]` **Lucy Tran**: Em mượn AQP
-- `[15:56 US | 03:56 VN]` **Quynh Ngoc Nguyen**: chuyen PT cho @Zach Nguyen
-- `[15:57 US | 03:57 VN]` **Zach Nguyen**: Em dùng PT
-- `[16:04 US | 04:04 VN]` **Bella Bui**: @Kath Vo Cho em xin code BCBS TX ạ
-- `[16:04 US | 04:04 VN]` **Kath Vo**: @Bella Bui 81834723
-- `[16:12 US | 04:12 VN]` **Tiger Truong**: Move ALP @Bella Bui
-- `[16:12 US | 04:12 VN]` **Bella Bui**: Em mượn ALP
-- `[16:13 US | 04:13 VN]` **Lucy Tran**: @Lucy Tran wrote: > Em mượn AQP Done logged out AQP chuyển @Kassie Duong
-- `[16:22 US | 04:22 VN]` **Zach Nguyen**: Em van dung PT di ho so
-- `[16:29 US | 04:29 VN]` **Lucy Tran**: Dạ cho eemxin code PA
-- `[16:30 US | 04:30 VN]` **Kath Vo**: @Lucy Tran 756359
-- `[16:41 US | 04:41 VN]` **Victoria Nguyen**: em done Hoa Dao
-- `[16:42 US | 04:42 VN]` **Quynh Ngoc Nguyen**: Q dung Hoa Dao
-- `[16:45 US | 04:45 VN]` **Victoria Nguyen**: em muon Hoa Dao
-- `[16:47 US | 04:47 VN]` **Quynh Ngoc Nguyen**: @Victoria Nguyen chi dang dung HD
-- `[16:49 US | 04:49 VN]` **Victoria Nguyen**: chị vào lại giúp em ạ
-- `[16:53 US | 04:53 VN]` **Kassie Duong**: done AQP
-- `[16:56 US | 04:56 VN]` **Evian Tang**: Em muon AQP
-- `[16:59 US | 04:59 VN]` **Evian Tang**: Done AQP
-- `[17:00 US | 05:00 VN]` **Phong Nguyen**: @Team cac ban Support cho anh biet co tung nhin thay giao dien nay khi can muon cong khong?
-- `[17:01 US | 05:01 VN]` **Tara Phu**: dạ em chưa
-- `[17:02 US | 05:02 VN]` **Victoria Nguyen**: em ko ạ
-- `[17:02 US | 05:02 VN]` **Hera Vo**: @Phong Nguyen Dạ, em chưa thấy ạ
-- `[17:03 US | 05:03 VN]` **Evian Tang**: @Phong Nguyen Dạ em ko thấy giao diện vậy bao giờ
-- `[17:03 US | 05:03 VN]` **Kevin Huynh**: @Phong Nguyen dạ em không thấy ạ
-- `[17:04 US | 05:04 VN]` **Merce Tran**: @Phong Nguyen dạ không anh
-- `[17:05 US | 05:05 VN]` **Jena Le**: @Phong Nguyen dạ chưa anh
-- `[17:08 US | 05:08 VN]` **Maya Le**: dạ chưa ạ
-- `[17:08 US | 05:08 VN]` **Bella Bui**: @Phong Nguyen Dạ em ko ạ
-- `[17:09 US | 05:09 VN]` **Bella Bui**: Done ALP
-- `[17:10 US | 05:10 VN]` **William Nguyen**: Em không thấy ah
-- `[17:12 US | 05:12 VN]` **Lionel Nguyen**: da ko anh
-- `[17:15 US | 05:15 VN]` **Kassie Duong**: e dùng AQP
-- `[17:19 US | 05:19 VN]` **Evian Tang**: Em dùng ALp
-- `[17:20 US | 05:20 VN]` **Cristy Trinh**: C dùng cổng Hoa Dao
-- `[17:30 US | 05:30 VN]` **Evian Tang**: Done ALP
-- `[17:35 US | 05:35 VN]` **Kassie Duong**: done AQP
-- `[17:36 US | 05:36 VN]` **Belfort Truong**: Em muon AQP
-- `[17:44 US | 05:44 VN]` **Belfort Truong**: Done chuyển @Victoria Nguyen
-- `[17:44 US | 05:44 VN]` **Victoria Nguyen**: em muon AQP
-- `[17:47 US | 05:47 VN]` **Miranda Pham**: @Kath Vo cho em xin code CHC aj
-- `[17:49 US | 05:49 VN]` **Kath Vo**: @Miranda Pham 432212
-- `[17:55 US | 05:55 VN]` **Uyên Tina**: chi @Kath Vo cho em xin code Presidio nha
-- `[17:55 US | 05:55 VN]` **Kath Vo**: @Uyên Tina 396521
-- `[18:08 US | 06:08 VN]` **Phuc Trinh**: @Victoria Nguyen em xong AQP chua de anh dung AUT
-- `[18:10 US | 06:10 VN]` **Anya Nguyen**: Dạ em xin code BCBS với ạ chị @Kath Vo
-- `[18:11 US | 06:11 VN]` **Victoria Nguyen**: @Phuc Trinh dạ anh dùng đi ạ
-- `[18:12 US | 06:12 VN]` **Kath Vo**: @Anya Nguyen 53135618
-- `[18:13 US | 06:13 VN]` **Phuc Trinh**: done AQP
-- `[18:13 US | 06:13 VN]` **Jessie Tran**: e muon AQP
-- `[18:20 US | 06:20 VN]` **Zach Nguyen**: Em van dung PT di ho so a
-- `[18:21 US | 06:21 VN]` **Jessie Tran**: done AQP, chuểyn cổng @Sarah Thai
-- `[18:21 US | 06:21 VN]` **Sarah Thai**: Em muon AQP
-- `[18:32 US | 06:32 VN]` **Cristy Trinh**: Done Hoa Dao
-- `[18:34 US | 06:34 VN]` **Sarah Thai**: Done, Logged out AQP
-- `[18:41 US | 06:41 VN]` **Zach Nguyen**: Em chuyển PT @Kassie Duong
-- `[18:44 US | 06:44 VN]` **Sarah Thai**: Em mượn lại AQP
-- `[18:45 US | 06:45 VN]` **Zach Nguyen**: @Kath Vo em xin code BCBS a
-- `[18:45 US | 06:45 VN]` **Zach Nguyen**: @Kath Vo em xin code CHC luon nha chi
-- `[18:45 US | 06:45 VN]` **Kath Vo**: @Zach Nguyen CHC 153603
-- `[18:46 US | 06:46 VN]` **Kath Vo**: 54786865
-- `[18:46 US | 06:46 VN]` **Zach Nguyen**: thanks chi
-- `[18:51 US | 06:51 VN]` **Sarah Thai**: Done, logged out
-- `[18:51 US | 06:51 VN]` **Sean Ngo**: em muon AQP
-- `[18:56 US | 06:56 VN]` **Sean Ngo**: em done AQP
-- `[19:13 US | 07:13 VN]` **Kassie Duong**: em done PT, chuyen anh Phuc
-- `[19:53 US | 07:53 VN]` **Danny Pham**: danny dùng AQ
-- `[20:43 US | 08:43 VN]` **Danny Pham**: chuyển @Jessica Nguyen
-- `[20:57 US | 08:57 VN]` **Jessica Nguyen**: done AQP
-- `[21:02 US | 09:02 VN]` **Crisna Pham**: Em muon aqp
-- `[21:28 US | 09:28 VN]` **Danny Pham**: @Crisna Pham xong cổng cho a mượn e
-- `[21:51 US | 09:51 VN]` **Crisna Pham**: done chuyen @Danny Pham
-- `[21:51 US | 09:51 VN]` **Danny Pham**: thanks e. Danny dùng AQ
-- `[09:27 US | 21:27 VN]` **Zoe Nguyen**: em muon AQP, anh @Danny Pham integrate giup em voi a
-- `[09:31 US | 21:31 VN]` **Danny Pham**: @Bobby Ngo done integrate
-- `[09:47 US | 21:47 VN]` **Zoe Nguyen**: done, em chuyen cho anh @Tan Dang
-- `[09:47 US | 21:47 VN]` **Tan Dang**: anh muon AQP
-- `[09:50 US | 21:50 VN]` **Tan Dang**: @Danny Pham inter AQP giup anh
-- `[09:51 US | 21:51 VN]` **Tan Dang**: @Team
-- `[09:52 US | 21:52 VN]` **Danny Pham**: @Tan Dang done a
-- `[09:52 US | 21:52 VN]` **Tan Dang**: @Danny Pham thanks
-- `[10:06 US | 22:06 VN]` **Miranda Pham**: cho em xin Co với ạ @Danny Pham
-- `[10:07 US | 22:07 VN]` **Danny Pham**: @Miranda Pham 515964
-- `[10:08 US | 22:08 VN]` **Mary Truong**: chi dùng AQP 10 phút
-- `[10:12 US | 22:12 VN]` **Mary Truong**: Chị Trả AQP
-- `[10:12 US | 22:12 VN]` **Tan Dang**: @Mary Truong em dang
-- `[10:13 US | 22:13 VN]` **Tan Dang**: @Miranda Pham anh dang dung AQP
-- `[10:17 US | 22:17 VN]` **Emma Tran**: @Team em dung HSP PT
-- `[10:18 US | 22:18 VN]` **Miranda Pham**: @Tan Dang dạ em chưa vào, anh dùng tiep di ạ
-- `[10:20 US | 22:20 VN]` **Urban Vo**: Dạ anh Danny cho em xin code BCBS với nha, em cám ơn anh @Danny Pham
-- `[10:20 US | 22:20 VN]` **Danny Pham**: @Urban Vo 13132051
-- `[10:21 US | 22:21 VN]` **Emma Tran**: em done PT- chuyen chị @Mary Truong
-- `[10:28 US | 22:28 VN]` **Mary Truong**: HI @Kath Vo cho chị xin code HSP PT di em
-- `[10:31 US | 22:31 VN]` **Zach Nguyen**: @Mary Truong chi dung xong cho em muon PT nha
-- `[10:33 US | 22:33 VN]` **Zach Nguyen**: @Danny Pham anh inter giup cong Nhi Tran nha
+#### 💬 Customer Service Team (100 tin nhắn)
+- `[13:39 US | 01:39 VN]` **Kath Vo**: 631660
+- `[13:45 US | 01:45 VN]` **Bella Bui**: Done - Chuyển @Lionel Nguyen
+- `[13:46 US | 01:46 VN]` **Lucy Tran**: @Lucy Tran wrote: > Em mượn PT Done logged out PT
+- `[13:46 US | 01:46 VN]` **Kath Vo**: chi muon PT
+- `[13:50 US | 01:50 VN]` **Kath Vo**: Done PT
+- `[13:50 US | 01:50 VN]` **Kath Vo**: Xong chua em? Chi muon 5' thoi :)
+- `[13:51 US | 01:51 VN]` **Andy Vo**: @Kath Vo em xong rồi chị
+- `[13:51 US | 01:51 VN]` **Kath Vo**: chi muon AQP
+- `[13:53 US | 01:53 VN]` **Tara Phu**: em muon PT
+- `[13:54 US | 01:54 VN]` **Tara Phu**: em xin code ạ
+- `[13:56 US | 01:56 VN]` **Kath Vo**: Done AQP
+- `[13:56 US | 01:56 VN]` **Kath Vo**: em muon PT 2', em doi chi chut
+- `[13:57 US | 01:57 VN]` **Tara Phu**: dạ khách em xong rồi, chị lấy đi ạ
+- `[14:05 US | 02:05 VN]` **Tan Dang**: anh muon AQP
+- `[14:06 US | 02:06 VN]` **Kath Vo**: @Team Cổng HealthSherpa ALP lấy code log in về số phone 281-872-6116 Cổng HealthSherpa PT lấy code về số phone 833-633-6868 Cổng HealthSherpa AQP sẽ giao về Manager và Admin team sử dụng Support team vào Clerk Chat để lấy code nhé. Thanks
+- `[14:09 US | 02:09 VN]` **Helen Le**: H dùng PT
+- `[14:11 US | 02:11 VN]` **Tam Phan**: Anh Tan khi nao xong AQP cho em muon @Tan Dang
+- `[14:12 US | 02:12 VN]` **Lionel Nguyen**: done ALP chuyen @Lisa Le
+- `[14:13 US | 02:13 VN]` **Lisa Le**: Em muon ALP
+- `[14:25 US | 02:25 VN]` **Lisa Le**: Em done ALP, logged out
+- `[14:47 US | 02:47 VN]` **Helen Le**: done
+- `[15:06 US | 03:06 VN]` **Zoe Nguyen**: em xin code CHC a chi @Kath Vo
+- `[15:08 US | 03:08 VN]` **Kath Vo**: @Zoe Nguyen 803947
+- `[15:18 US | 03:18 VN]` **Tan Dang**: done AQP
+- `[15:19 US | 03:19 VN]` **Tan Dang**: anh muon AQP
+- `[15:19 US | 03:19 VN]` **Tan Dang**: done AQP
+- `[15:23 US | 03:23 VN]` **Tan Dang**: anh muon AQP
+- `[15:28 US | 03:28 VN]` **Zoe Nguyen**: em xin code Jefferson a chi @Kath Vo
+- `[15:29 US | 03:29 VN]` **Kattie Nguyen**: e muon ALP ạ
+- `[15:29 US | 03:29 VN]` **Kath Vo**: @Zoe Nguyen 956387
+- `[15:31 US | 03:31 VN]` **Kattie Nguyen**: dạ c @Kath Vo integrate giúp e ALP ạ
+- `[15:33 US | 03:33 VN]` **Kath Vo**: done em
+- `[15:57 US | 03:57 VN]` **Tan Dang**: done AQP chuyen @Helen Le
+- `[15:58 US | 03:58 VN]` **Kassie Duong**: em dung PT
+- `[15:58 US | 03:58 VN]` **Helen Le**: H dùng AQP
+- `[15:59 US | 03:59 VN]` **Kassie Duong**: chi @Kath Vo intergrate PT dum em voi
+- `[16:01 US | 04:01 VN]` **Kath Vo**: done
+- `[16:04 US | 04:04 VN]` **Kattie Nguyen**: @Kattie Nguyen wrote: > e muon ALP ạ e done ALP ạ
+- `[16:14 US | 04:14 VN]` **Kassie Duong**: em done PT
+- `[16:19 US | 04:19 VN]` **Emma Tran**: em muon PT
+- `[16:23 US | 04:23 VN]` **Zoe Nguyen**: em xin code UT nha chi @Kath Vo
+- `[16:24 US | 04:24 VN]` **Kath Vo**: @Zoe Nguyen 288021
+- `[16:32 US | 04:32 VN]` **Maya Le**: Dạ em mượn ALP ạ
+- `[16:36 US | 04:36 VN]` **Maya Le**: dạ nhờ chị @Kath Vo integrate ALP giúp em với
+- `[16:37 US | 04:37 VN]` **Tam Phan**: @Oanh Dinh IT CRM dang bi loi do em ,
+- `[16:37 US | 04:37 VN]` **Bobby Ngo**: Hi @Team, Hiện tại CRM đang gặp vấn đề. Team IT đã ghi nhận và đang kiểm tra nguyên nhân. Mọi người vui lòng chờ thông báo tiếp theo khi hệ thống hoạt động ổn định trở lại. Cảm ơn mọi người.
+- `[16:38 US | 04:38 VN]` **Kath Vo**: done
+- `[16:45 US | 04:45 VN]` **Helen Le**: done
+- `[16:52 US | 04:52 VN]` **Kassie Duong**: em muon AQP
+- `[17:00 US | 05:00 VN]` **Jena Le**: Dạ chị @Kath Vo cho em xin code nha, e cảm ơn
+- `[17:03 US | 05:03 VN]` **Emma Tran**: em done PT
+- `[17:03 US | 05:03 VN]` **Kath Vo**: @Jena Le 858827
+- `[17:14 US | 05:14 VN]` **Oanh Dinh IT**: @Team Phan mem CRM hoat dong lai roi, team vo lai di a
+- `[17:25 US | 05:25 VN]` **Luna Dang**: Em xin code verda ạ
+- `[17:26 US | 05:26 VN]` **Kath Vo**: @Luna Dang 000292
+- `[17:28 US | 05:28 VN]` **Kassie Duong**: done AQP
+- `[17:29 US | 05:29 VN]` **Quynh Ngoc Nguyen**: Q dung AQP
+- `[17:33 US | 05:33 VN]` **Uyên Tina**: em dung PT
+- `[17:34 US | 05:34 VN]` **Uyên Tina**: chi @Kath Vo ơi, intergrate PT giùm e nha
+- `[17:36 US | 05:36 VN]` **Kath Vo**: @Uyên Tina done
+- `[18:06 US | 06:06 VN]` **Maya Le**: Em done ALP ạ
+- `[18:12 US | 06:12 VN]` **Kassie Duong**: em muon ALP
+- `[18:25 US | 06:25 VN]` **Quynh Ngoc Nguyen**: done
+- `[18:36 US | 06:36 VN]` **Kassie Duong**: done ALP
+- `[18:39 US | 06:39 VN]` **Uyên Tina**: Done
+- `[18:41 US | 06:41 VN]` **Uyên Tina**: E dùng lại PT
+- `[18:41 US | 06:41 VN]` **Quynh Ngoc Nguyen**: Q dung Aqp
+- `[18:43 US | 06:43 VN]` **Uyên Tina**: chi @Kath Vo ơi, lại bị bắt integrate nữa ạ
+- `[18:45 US | 06:45 VN]` **Kath Vo**: done em
+- `[18:46 US | 06:46 VN]` **Uyên Tina**: da e cam on c
+- `[18:56 US | 06:56 VN]` **Uyên Tina**: done PT
+- `[19:00 US | 07:00 VN]` **Phong Nguyen**: @Tam Phan@Team tat ca **Support **co deal Need Agent to Contact (1826 deals), can kiem tra lai dashboard cua minh de make sure la cac thong tin tu Agent da duoc** data va chuyen stage dung theo yeu cau cua Agent**. Dong thoi can **follow up thuong xuyen voi Agent nhung case chua co thong tin.** **Manager **can kiem tra thong tin cac deal nay trong cac Group Support Agent de make sure moi viec dien ra dung theo Qui Trinh. Neu nhan vien nao co tinh tri tre cong viec , khong xu ly thong tin dung trong mua cao diem ,se bi xu ly ky luat nang theo qui dinh lam viec trong mua cao diem cua cong ty.
+- `[19:18 US | 07:18 VN]` **Quynh Ngoc Nguyen**: done
+- `[19:24 US | 07:24 VN]` **Bella Bui**: em mượn PT
+- `[19:25 US | 07:25 VN]` **Bella Bui**: Chị @Kath Vo ơi, integrate PT giúp em
+- `[19:28 US | 07:28 VN]` **Kath Vo**: @Bella Bui done em
+- `[19:28 US | 07:28 VN]` **Rachel Ly**: em mượn AQ
+- `[19:41 US | 07:41 VN]` **Rachel Ly**: done
+- `[19:41 US | 07:41 VN]` **Helen Le**: H dùng AQP
+- `[19:42 US | 07:42 VN]` **Horus Nguyen**: em xin code Anthem voi ah @Kath Vo
+- `[19:42 US | 07:42 VN]` **Rachel Ly**: @Horus Nguyen 134387
+- `[20:11 US | 08:11 VN]` **Bella Bui**: Done PT
+- `[20:11 US | 08:11 VN]` **Danny Pham**: Danny dung PT
+- `[20:20 US | 08:20 VN]` **Helen Le**: done
+- `[20:25 US | 08:25 VN]` **Danny Pham**: Danny dùng AQ. trả PT
+- `[20:49 US | 08:49 VN]` **Zach Nguyen**: Em dùng PT
+- `[20:51 US | 08:51 VN]` **Miranda Pham**: e muon ALP
+- `[20:54 US | 08:54 VN]` **Miranda Pham**: @Danny Pham intergrate ALP giup em voi a
+- `[20:56 US | 08:56 VN]` **Danny Pham**: @Miranda Pham done e
+- `[21:18 US | 09:18 VN]` **Miranda Pham**: em done
+- `[21:48 US | 09:48 VN]` **Miranda Pham**: e muon alp
+- `[22:05 US | 10:05 VN]` **Miranda Pham**: em done
+- `[22:32 US | 10:32 VN]` **Zach Nguyen**: Em van dung PT di ho so a
+- `[23:10 US | 11:10 VN]` **Zach Nguyen**: done PT
+- `[07:27 US | 19:27 VN]` **Vanessa Nguyen**: em muon AQP
+- `[07:34 US | 19:34 VN]` **Vanessa Nguyen**: done
+- `[07:45 US | 19:45 VN]` **Sean Ngo**: em muon ALP
+- `[07:46 US | 19:46 VN]` **Sean Ngo**: @Kath Vo integate ALP giup em nhe a
+- `[07:49 US | 19:49 VN]` **Vanessa Nguyen**: @Sean Ngo done
+- `[08:15 US | 20:15 VN]` **Sean Ngo**: em done ALP
 
-#### 💬 The Best Rate Insurance (16 tin nhắn)
-- `[11:40 US | 23:40 VN]` **Andrew Loc Nguyen**: Hello ACE , Có feedbacks nào của khách mua USA health không? Cho xin. Cám ơn
-- `[15:43 US | 03:43 VN]` **Phuc Trinh**: @Team good new, our contract with GWSW is ready. I will have training tonight about this program for all Agents. Please prepare to join
-- `[17:48 US | 05:48 VN]` **Ha To**: Hi anh @Phuc Trinh What time do we have the training?
-- `[19:03 US | 07:03 VN]` **Jasmine Tang**: GWSW lab is only referral from dr. or for preventive care too? what the copay or co-ins for it?
-- `[19:04 US | 07:04 VN]` **Phuc Trinh**: @Ha To 7pm CT
-- `[19:14 US | 07:14 VN]` **Lan Nguyen**: @Phuc Trinh
-- `[19:23 US | 07:23 VN]` **Lan Nguyen**: @Jasmine Tang GWSW is not health insurance. It is a monthly membership (subscription) that gives you discounts and access to some services. The company says this directly in its own flyer: "GWSW is a non-insurance subscription. It does not replace insurance and is neither a major medical nor a Medicare Supplement plan." What it gives you: • Virtual doctor visits (urgent care $0, primary care from $15) • $0 routine lab tests at Quest (some tests are excluded) • Prescription discounts and a $150 monthly pharmacy credit • GLP-1 medicines (semaglutide, tirzepatide) starting at $299 • Help comparing prices and negotiating medical bills What it does NOT do: • It does not pay for hospital stays, surgery, emergency room visits, or cancer treatment • There is no out-of-pocket maximum to protect you from a large bill • It does not count as ACA (Obamacare) coverage, so you get no tax credit (subsidy) for it • It does not replace Medicare or a Medicare Supplement Simple way to say it: GWSW can lower the cost of small, everyday care. Health insurance protects you from big, expensive medical bills. GWSW works best together with insurance, not instead of it.
-- `[19:34 US | 07:34 VN]` **Chaunté Stanley**: I’m working with a client now that’s interested. She doesn’t have a Social Security card yet and she’s working on her citizenship.
-- `[20:05 US | 08:05 VN]` **Phuc Trinh**: https://v.ringcentral.com/join/932811771?pw=c3f93f9818b042d3b69e4a9deb89d686
-- `[20:05 US | 08:05 VN]` **Cristy Trinh**: Chị @Nha Nguyen chị join nha
-- `[20:09 US | 08:09 VN]` **Phuc Trinh**: GWSW Flyer
-- `[21:57 US | 09:57 VN]` **Lydia Enid Rosa**: This for Houston only
-- `[21:57 US | 09:57 VN]` **Lydia Enid Rosa**: GWSW
-- `[21:58 US | 09:58 VN]` **Lan Nguyen**: @Lydia Enid Rosa nationwide
-- `[21:58 US | 09:58 VN]` **Lydia Enid Rosa**: Thank you
-- `[21:58 US | 09:58 VN]` **Lan Nguyen**: @Lydia Enid Rosa 50 states
+#### 💬 The Best Rate Insurance (1 tin nhắn)
+- `[17:51 US | 05:51 VN]` **Quang N Pham**: Hi , can someone explain why Antidot so affordable and are they good network for clients . What client need to be aware of since they had Ambeter and other networks before
 
 
 ---
 
 ### 📂 AGENT - SEAN NGO
 
-#### 💬 Support Agent– Ms Quyen Le (30 tin nhắn)
-- `[10:42 US | 22:42 VN]` **Sean Ngo**: @Quyen Le khach chua co mail nha chi
-- `[10:52 US | 22:52 VN]` **Quyen Le**: auth done rồi Em @Sean Ngo
-- `[10:56 US | 22:56 VN]` **Quyen Le**: qdang0398@gmail.com @Sean Ngo
-- `[11:14 US | 23:14 VN]` **Tri Tran**: @Quyen Le Plan 2027-H2A1-$22k
-- `[11:24 US | 23:24 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=0ae6fc7deb0a59ce0e8e87dc4dc9c1fe6bd2ab62 em gui CF
-- `[11:44 US | 23:44 VN]` **Tri Tran**: @Quyen Le Plan 2027-H3A3-$65k
-- `[14:59 US | 02:59 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Rosy Pham)
-- `[16:15 US | 04:15 VN]` **Quyen Le**: send authorize NPN Quyen phone: 832 441 4543
-- `[16:27 US | 04:27 VN]` **Quyen Le**: case này process nhé @Sean Ngo
-- `[17:18 US | 05:18 VN]` **Quyen Le**: @Sean Ngo process case này Harbor nhé Em Khách done autho 2026 và 2027 under NPN Quyen
-- `[17:24 US | 05:24 VN]` **Quyen Le**: authorize 2027
-- `[18:23 US | 06:23 VN]` **Tiger Truong**: Để em check send AUT cho chị
-- `[18:29 US | 06:29 VN]` **Tiger Truong**: Done nha chị
-- `[18:42 US | 06:42 VN]` **Quyen Le**: @Tiger Truong check giúp Chị xong chưa Em
-- `[18:49 US | 06:49 VN]` **Tiger Truong**: vẫn chưa chị đã gửi lại cho khách rồi nha chị
-- `[18:52 US | 06:52 VN]` **Quyen Le**: @Sean Ngo process case này nhé Em
-- `[18:54 US | 06:54 VN]` **Quyen Le**: @Sean Ngo check vì sao autho được mà phone không đúng hả Em
-- `[18:56 US | 06:56 VN]` **Sean Ngo**: Done roi nha chi
-- `[21:30 US | 09:30 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=b5d48365ca8f375d8cfc9d422c59e0a69895dec6 Em gui CF
-- `[21:43 US | 09:43 VN]` **Sean Ngo**: [https://app.pandadoc.com/document/v2?token=e0b434bf6985f72ac50512128179dd7749daa401](https://app.pandadoc.com/document/v2?token=89fca84bd65510811dcfd5f84ea5f8e74d987d27) em gui CF
-- `[22:06 US | 10:06 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=1b70c3309300531488792107f3583a5a16222dfa em gui Cf
-- `[22:42 US | 10:42 VN]` **Quyen Le**: DONE autho 2026 và 2027 NPN Quyen Case này process luôn nhé @Sean Ngo
-- `[22:50 US | 10:50 VN]` **Quyen Le**: check case này submit chưa nhé @Sean Ngo
-- `[23:14 US | 11:14 VN]` **Quyen Le**: done consent nhé @Sean Ngo
-- `[23:36 US | 11:36 VN]` **Quyen Le**: appointment Tuesday 8 Dec2026
-- `[23:52 US | 11:52 VN]` **Quyen Le**: done authorize 2026, 2027 under NPN Tri
-- `[00:36 US | 12:36 VN]` **Quyen Le**: done authorize 2026 và 2027 NPN Tri
-- `[08:13 US | 20:13 VN]` **Sean Ngo**: @Quyen Le em chua thay di ho so
+#### 💬 Support Agent– Ms Quyen Le (61 tin nhắn)
 - `[09:47 US | 21:47 VN]` **Sean Ngo**: @Quyen Le Confirm giup em H2A2 hay H2A1 chi Quote H2A2 nhung ten Quote H2A1 a chi
 - `[09:54 US | 21:54 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=a189ee678a1d686a91068a035850adf5df2254a9 em gui CF
+- `[12:41 US | 00:41 VN]` **Quyen Le**: Khách don consent nhé @Sean Ngo
+- `[13:00 US | 01:00 VN]` **Quyen Le**: apppointment Tuesday 8Dec2026 --> authorize
+- `[13:22 US | 01:22 VN]` **Quyen Le**: @Tiger Truong xong 02 case này gửi proof cho khách an tâm nhé Em
+- `[13:36 US | 01:36 VN]` **Quyen Le**: @Sean Ngo wrote: > @Quyen Le Confirm giup em H2A2 hay H2A1 chi Quote H2A2 nhung ten Quote H2A1 a chi final 2027 : H2A2 @Sean Ngo
+- `[14:05 US | 02:05 VN]` **Tiger Truong**: em vẫn đang sài cổng đi hồ sơ nha chị
+- `[19:40 US | 07:40 VN]` **Quyen Le**: final health plan 2027 : SCAN
+- `[19:41 US | 07:41 VN]` **Quyen Le**: @Sean Ngo process gửi SOA nhé Em
+- `[20:08 US | 08:08 VN]` **Quyen Le**: process case này nhé @Sean Ngo
+- `[21:23 US | 09:23 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[21:25 US | 09:25 VN]` **Quyen Le**: done consent nhé @Sean Ngo
+- `[21:43 US | 09:43 VN]` **Quyen Le**: Case này process nhé @Sean Ngo --> 2027: không thích Minh Mai đổi PCP
+- `[21:44 US | 09:44 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
+- `[21:46 US | 09:46 VN]` **Quyen Le**: Case này process nhe @Sean Ngo , Harbor
+- `[22:08 US | 10:08 VN]` **Quyen Le**: khách done consent nhé @Sean Ngo
+- `[23:04 US | 11:04 VN]` **Quyen Le**: Update 2027: - Aug2026, new Address: 3530 dryer dry park springs TX 77373 Phone Oanh : +1 (503) 421-5315
+- `[23:49 US | 11:49 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Rosy Pham)
+- `[23:49 US | 11:49 VN]` **Quyen Le**: - 2027 : H1A1 new address: 2932 windchase blvd Houston tx 77082
+- `[23:52 US | 11:52 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Rosy Pham)
+- `[00:04 US | 12:04 VN]` **Quyen Le**: send plan to Cliet
+- `[00:05 US | 12:05 VN]` **Quyen Le**: sent plan to Client
+- `[00:12 US | 12:12 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
+- `[00:14 US | 12:14 VN]` **Phuc Trinh**: Enrolled
+- `[00:15 US | 12:15 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[00:17 US | 12:17 VN]` **Quyen Le**: 2027 update: - 2026 khách mua nhà: 4214 Wind Swell Lane houston tx 77053 - phone: Chinh: 346 348 8606
+- `[00:26 US | 12:26 VN]` **Quyen Le**: Done Authorize Anh Pham
+- `[00:37 US | 12:37 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Cristy Trinh, Sean Ngo)
+- `[00:47 US | 12:47 VN]` **Quyen Le**: Khách done authorize 2026 va 2027 NPN Quyen
+- `[01:00 US | 13:00 VN]` **Phuc Trinh**: Enrolled Medicare Duc Pham
+- `[01:58 US | 13:58 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[02:13 US | 14:13 VN]` **Quyen Le**: Done Authorize 2026 và 2027 NPN Quyen
+- `[02:14 US | 14:14 VN]` **Quyen Le**: gửi plan to Client
+- `[02:32 US | 14:32 VN]` **Quyen Le**: 2027 : đang xin new address
+- `[02:36 US | 14:36 VN]` **Quyen Le**: case này process Harbor nhé @Sean Ngo
+- `[02:42 US | 14:42 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
+- `[02:49 US | 14:49 VN]` **Quyen Le**: check income and address
+- `[06:33 US | 18:33 VN]` **Sean Ngo**: @Quyen Le Khach moi vao chi co gang collect MAil luon chi nhe, de em khong bo qua tranh missed nhe chi
+- `[06:33 US | 18:33 VN]` **Sean Ngo**: @Quyen Le Khach Author chua chi nhi
+- `[06:38 US | 18:38 VN]` **Sean Ngo**: Author nhe chi
+- `[06:39 US | 18:39 VN]` **Sean Ngo**: Em xin Mail nhe chi @Quyen Le
+- `[06:43 US | 18:43 VN]` **Sean Ngo**: @Quyen Le Author nhe chi
+- `[06:47 US | 18:47 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=36063119dbc950ab645a4bfd79ebbc37286e906b em gui CF
+- `[07:06 US | 19:06 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=753126fffa3eedd654c269fb3c6122427b2bac19 em gui CF
+- `[07:12 US | 19:12 VN]` **Sean Ngo**: em gui Author roi nha chi @Quyen Le
+- `[07:13 US | 19:13 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=5297b2745989bd19801a55dd6aaf93218b713708 em gui CF
+- `[07:17 US | 19:17 VN]` **Sean Ngo**: Chua Author chi nhe em gui roi nha
+- `[07:25 US | 19:25 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=a4c4c1dcecaf013d237b4e7ec4638e1c224840b1 em gui Cf
+- `[07:29 US | 19:29 VN]` **Sean Ngo**: em gui Author nhe chi
+- `[07:35 US | 19:35 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=11b2c42a41c004e31751dae0848578dc14b3b39c em gui CF
+- `[07:36 US | 19:36 VN]` **Sean Ngo**: em gui Author nhe chi
+- `[07:42 US | 19:42 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=7267f36894bccc1ce680a712487910436493f774 em gui CF
+- `[07:44 US | 19:44 VN]` **Sean Ngo**: em xin Mail cua Ngoc Anh Nguyen nhe chi
+- `[07:52 US | 19:52 VN]` **Sean Ngo**: em gui link Author Xuan Truong
+- `[07:53 US | 19:53 VN]` **Sean Ngo**: em gui Link author Ngoc Anh Nguyen
+- `[07:55 US | 19:55 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=c82f8be1b36fb63d3092215239ace6e9f8263748 em gui Consent Xuan Truong
+- `[07:55 US | 19:55 VN]` **Sean Ngo**: Need Mail Ngoc Anh Nguyen de gui CF
+- `[07:59 US | 19:59 VN]` **Sean Ngo**: <b>Assignee</b><br/> (was Rosy Pham)
+- `[08:07 US | 20:07 VN]` **Sean Ngo**: @Quyen Le Author giup em nha
+- `[08:09 US | 20:09 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=c17a632281c450809eeab3b92f781eb05dd53216 em gui CF
+- `[08:15 US | 20:15 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=e294353db519461f2e71443c02c390c5e89a46d6 em gui CF
 
-#### 💬 Support Agent – Mr Tri Tran (Quyen Le) (54 tin nhắn)
-- `[10:58 US | 22:58 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=4c16ecb6c110d289a90745f82d65f3cf99348aaf em gui CF
-- `[10:59 US | 22:59 VN]` **Sean Ngo**: @Quyen Le em van dang doi mail nhe chi
-- `[11:16 US | 23:16 VN]` **Sean Ngo**: Monday 12/17 8AM den truoc 10 mang theo the BH - sean
-- `[11:21 US | 23:21 VN]` **Quyen Le**: Chị check khách lai cho sure nhé
-- `[11:24 US | 23:24 VN]` **Sean Ngo**: Case nay can Mail nhe chi @Quyen Le
-- `[11:25 US | 23:25 VN]` **Sean Ngo**: Push may case tren nay em xu ly luon cho do missed nhe chi
-- `[11:52 US | 23:52 VN]` **Quyen Le**: Cristran031@gmail.com @Sean Ngo
-- `[11:53 US | 23:53 VN]` **Quyen Le**: Phucananhongphuc@gmail.com @Sean Ngo
-- `[11:54 US | 23:54 VN]` **Quyen Le**: Case này rối quá nên bỏ luôn nhé @Sean Ngo và @Tiger Truong
-- `[11:57 US | 23:57 VN]` **Quyen Le**: Khách done consent @Sean Ngo
-- `[12:03 US | 00:03 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Rosy Pham)
-- `[12:10 US | 00:10 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=8895732e82b36c540562b4a81e066bd94f3840f9 em gui Cf
-- `[12:10 US | 00:10 VN]` **Tiger Truong**: @Sean Ngo nhớ lost deal nha
-- `[12:11 US | 00:11 VN]` **Sean Ngo**: Case nay done AUT chua chi
-- `[12:18 US | 00:18 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=477780654699e3e4eed79d69f872d85d403926e4 em gui Cf
-- `[12:27 US | 00:27 VN]` **Tri Tran**: @Quyen Le Plan 2027-H1A1-$23k
-- `[13:11 US | 01:11 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Cristy Trinh, Sean Ngo)
-- `[13:50 US | 01:50 VN]` **Quyen Le**: @Sean Ngo
-- `[13:50 US | 01:50 VN]` **Quyen Le**: Diemquynhh163@gmail.com
-- `[13:51 US | 01:51 VN]` **Sean Ngo**: Con mail hung Cuong nua chi nhe
-- `[13:52 US | 01:52 VN]` **Quyen Le**: Update address 2027: 02 hồ sơ 30216 Bradmore Rd, Warren, MI 48092
-- `[13:57 US | 01:57 VN]` **Sean Ngo**: [https://app.pandadoc.com/document/v2?token=b77d86241ea77c8f7f446b39429a3fd5632938dc](https://app.pandadoc.com/document/v2?token=b77d86241ea77c8f7f446b39429a3fd5632938dc) em gui CF Quynh
-- `[14:29 US | 02:29 VN]` **Quyen Le**: 2027: khách research và thích plan này
-- `[14:37 US | 02:37 VN]` **Tri Tran**: @Sean Ngo Quoc Nguyen-Plan 2027-Monthly $671.15-H5A2-$90k Khách chọn $671.15/Monthly. Em process cho Quoc Nguyen & Vikkie Vo nhe
-- `[14:55 US | 02:55 VN]` **Tri Tran**: @Sean Ngo Hiep dang xem, chua tra loi
-- `[14:57 US | 02:57 VN]` **Sean Ngo**: vay case nay van dang pending nhe anh @Tri Tran
-- `[15:12 US | 03:12 VN]` **Quyen Le**: income 2027: 50k
-- `[15:13 US | 03:13 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Rosy Pham)
-- `[16:08 US | 04:08 VN]` **Quyen Le**: 01Dec2027, message Client
-- `[16:09 US | 04:09 VN]` **Quyen Le**: Done Authorize under Tri
-- `[16:55 US | 04:55 VN]` **Tri Tran**: @Quyen Le Plan 2027-H1A1-$40k
-- `[16:57 US | 04:57 VN]` **Quyen Le**: case này process nhé @Sean Ngo Chị hẹn khách tối nay authorize Done authorize 02 hồ sơ 2026 và 2027 under NPN Tri bằng phone +1 (346) 219-8034
-- `[17:18 US | 05:18 VN]` **Tri Tran**: @Quyen Le Plan 2027-H3A1-$32k
-- `[17:21 US | 05:21 VN]` **Quyen Le**: sent plan Client
-- `[17:33 US | 05:33 VN]` **Tri Tran**: @Quyen Le PHUONG UYEN DU-Plan 2027-H1A1-$23k
-- `[17:33 US | 05:33 VN]` **Tri Tran**: @Quyen Le THUY MAI LUU-Plan 2027-H1A1-$20k
-- `[17:49 US | 05:49 VN]` **Tri Tran**: @Quyen Le @Sean Ngo Renew Plan $0.00 cho khach Tị Nạn
-- `[17:52 US | 05:52 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Cristy Trinh)
-- `[18:34 US | 06:34 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
-- `[18:34 US | 06:34 VN]` **Tri Tran**: @Quyen Le Plan 2027-H2A2-$26k
-- `[20:38 US | 08:38 VN]` **Tri Tran**: @Quyen Le Plan 2027-H1A1-$23k
-- `[20:49 US | 08:49 VN]` **Tri Tran**: @Sean Ngo Renew plan $0.00 cho khách Tị Nạn.
-- `[21:09 US | 09:09 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Cristy Trinh, Rosy Pham)
-- `[21:44 US | 09:44 VN]` **Quyen Le**: <b>Assignee</b><br/> (was Rosy Pham)
-- `[21:45 US | 09:45 VN]` **Quyen Le**: Chờ 7Dec2026, Anh xã về sẽ authorize
-- `[21:57 US | 09:57 VN]` **Tri Tran**: @Quyen Le Plan 2027-H1A1-$32k
-- `[22:21 US | 10:21 VN]` **Quyen Le**: 01Dec2026. Khách submit ACA của khách chi phí $309.08 Ambetter [__**Choice Bronze HSA**__](https://www.healthsherpa.com/marketplace/plan/29418TX0140111?zip_code=78602&fip_code=48021&state=TX&applicants[][age]=50&applicants[][parent_caretaker]=true&applicants[][relationship]=spouse&applicants[][gender]=female&applicants[][catastrophic_eligible]=false&applicants[][federal_aptc_eligible]=true&applicants[][age]=13&applicants[][parent_caretaker]=false&applicants[][relationship]=dependent&applicants[][gender]=female&applicants[][catastrophic_eligible]=true&applicants[][federal_aptc_eligible]=true&dependents_count=1&household_size=3&household_income=105000&apply_for_subsidy=true&is_default_scenario=false&custom_usage[usage]=custom&custom_usage[doctor_visits]=0&custom_usage[er_visits]=0&custom_usage[hospital_visits]=0&custom_usage[labs]=0&custom_usage[prescriptions]=0&custom_usage[specialist_visits]=0&off_ex=false&year=2027&fpl_ratio=3.84&prior_year_fpl_ratio=3.84&csr_type=none&subsidy=730.00&networks[]=EPO&metal_levels[]=Expanded%20Bronze&issuer_hios_ids[]=29418&providers[]=1033665344t&sort=moop_asc&hsa=true&easy_pricing=false&page=1&per_page=10&all_benefits=false&add_attributes=false&compare[]=29418TX0140086&compare[]=29418TX0140102&compare[]=29418TX0140111&shopping_scenario=finding_plan&health_subsidy_used=0&dental_search=false&v2=true&is_hra_flow=false&backPath=/marketplace/health) ---> nhờ khách submit giúp mình và gửi kết quả
-- `[22:34 US | 10:34 VN]` **Quyen Le**: 2027 update: income : 23k MAZHAR ELAMIR 192 Harrison Ave, Jersey City, NJ 07304
-- `[22:41 US | 10:41 VN]` **Quyen Le**: Case này submit luôn nhé @Sean Ngo
-- `[22:51 US | 10:51 VN]` **Quyen Le**: @Sean Ngo input data nhé EM
-- `[22:56 US | 10:56 VN]` **Quyen Le**: Update PCP 2027: Chau medical group
-- `[23:59 US | 11:59 VN]` **Quyen Le**: update phone Minh: 832 525 2864
+#### 💬 Support Agent – Mr Tri Tran (Quyen Le) (34 tin nhắn)
 - `[10:07 US | 22:07 VN]` **Sean Ngo**: @Quyen Le Case nay em xin them Mail cua Thanh Haong chi nhe
 - `[10:11 US | 22:11 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=ac78175961726f98b087ad79277e6461a7565ccb em gui CF Tien Dung Nguyen
+- `[10:39 US | 22:39 VN]` **Sean Ngo**: H3A2 Income 21492 Plan Ambetter Choice Bronze HSA Premium 309.58 da made 1st PM
+- `[10:46 US | 22:46 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=eef33409a37e4f6149426396dfbcb6fa41d00a6a em gui CF
+- `[10:53 US | 22:53 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=aef2f57873169e85f45088c5fb0055d4438e2352 em gui CF
+- `[10:54 US | 22:54 VN]` **Sean Ngo**: <b>Assignee</b><br/> (was Rosy Pham)
+- `[11:04 US | 23:04 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=becf93c4136bccee16e31872bcf2e17689b12e74 em gui Cf
+- `[11:16 US | 23:16 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=77a372a4b4b48441534244a3f8305f732040e85a em gui CF
+- `[11:17 US | 23:17 VN]` **Sean Ngo**: .
+- `[11:24 US | 23:24 VN]` **Sean Ngo**: @Quyen Le Case nay di cho ai vay chi
+- `[12:26 US | 00:26 VN]` **Sean Ngo**: @Quyen Le bao khach Author nhe chi em gui link ra roi nha
+- `[12:26 US | 00:26 VN]` **Sean Ngo**: @Quyen Le** **bao khach Author nhe chi em gui link ra roi nha
+- `[12:27 US | 00:27 VN]` **Sean Ngo**: @Quyen Le Bao Khach Author nhe chi em gui link roi nhe
+- `[13:43 US | 01:43 VN]` **Quyen Le**: ***Elder Phuong Tran và Sophia Tran Elder : H3A2*** @Sean Ngo
+- `[19:49 US | 07:49 VN]` **Quyen Le**: Anh Dung xong consent nhé @Sean Ngo email thanh hoang: Bennguyen15120@gmail.com
+- `[19:50 US | 07:50 VN]` **Quyen Le**: Done Consent nhé @Sean Ngo check authorize giúp Chị
+- `[20:14 US | 08:14 VN]` **Quyen Le**: Khách được qualify Medicaid nên cancel OB nhé @Sean Ngo
+- `[20:43 US | 08:43 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[20:44 US | 08:44 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[20:51 US | 08:51 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
+- `[20:55 US | 08:55 VN]` **Quyen Le**: khách done authorize 2027 NPN Tri Tran
+- `[22:53 US | 10:53 VN]` **Quyen Le**: case này process nhé @Sean Ngo
+- `[22:54 US | 10:54 VN]` **Quyen Le**: Case này process nhé @Sean Ngo
+- `[23:09 US | 11:09 VN]` **Tri Tran**: @Quyen Le khach nay co lam Plan 2027?
+- `[23:15 US | 11:15 VN]` **Quyen Le**: 02 Dec2026, sent message to Client
+- `[23:21 US | 11:21 VN]` **Tri Tran**: @Sean Ngo @Quyen Le Renew plan $0.00 cho khách Ti Nạn
+- `[23:24 US | 11:24 VN]` **Tri Tran**: @Sean Ngo @Quyen Le Renew plan $0.00 cho khach Tị Nạn
+- `[00:24 US | 12:24 VN]` **Tri Tran**: @Quyen Le Plan 2027-H2A2-$25k
+- `[00:45 US | 12:45 VN]` **Quyen Le**: case này còn thiếu gì không Em @Sean Ngo
+- `[01:10 US | 13:10 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Cristy Trinh, Rosy Pham)
+- `[01:14 US | 13:14 VN]` **Tri Tran**: @Sean Ngo @Quyen Le Renew Plan $0.00-Work Permit
+- `[01:19 US | 13:19 VN]` **Tri Tran**: @Quyen Le check lai voi khách có cần Plan 2027?
+- `[02:27 US | 14:27 VN]` **Tri Tran**: <b>Assignee</b><br/> (was Cristy Trinh, Sean Ngo)
+- `[03:00 US | 15:00 VN]` **Tri Tran**: @Quyen Le Plan 2027-H2A2-$30k
 
 - *MAIN SUPPORT*: Không có tin nhắn mới trong 24h qua.
 
@@ -319,74 +314,25 @@
 
 ### 📂 AGENT - ANYA
 
-#### 💬 Support Agent – Mr Khanh Nguyen (67 tin nhắn)
-- `[10:44 US | 22:44 VN]` **Sarah Thai**: 12/01: Call assign dr.STEVEN X NGUYEN - Done, conf - ref: 21890163/ rep: Adrian/SR
-- `[11:42 US | 23:42 VN]` **Khanh Nguyen**: @Sarah Thai em goi khách này reset aca pw nha
-- `[11:43 US | 23:43 VN]` **Khanh Nguyen**: người này là spouse của ngoc phuong
-- `[12:03 US | 00:03 VN]` **Khanh Nguyen**: order number đây @Anya Nguyen
-- `[12:04 US | 00:04 VN]` **Sarah Thai**: Dạ em call khách rồi ạ, khách khoong nhớ 3 câu hỏi bảo mật để reset lại pw. Khách vừa gửi em email mới, để em thử tạo có được không nhé anh
-- `[12:32 US | 00:32 VN]` **Anya Nguyen**: 12.01 called CVS (210) 479-8173 trên system họ show Basaglar là $15, Novalog cũng $15, they're both for one month supplies. no ref - AN
-- `[12:34 US | 00:34 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/contact/detail/70cc8bcd-d561-40f3-85e0-5965a8bc0f17 cho anh ID member và thẻ tạm gấp nha
-- `[12:36 US | 00:36 VN]` **Anya Nguyen**: @Khanh Nguyen dạ memID number OSC75770915-01
-- `[12:37 US | 00:37 VN]` **Anya Nguyen**: dạ e gửi thẻ tạm
-- `[13:00 US | 01:00 VN]` **Khanh Nguyen**: em hỏi lý do vì sao gửi tiền để đóng là $27.50 em, anh có gửi hình. Khách cần giải đáp thắc mắc đó trước khi tới pick up thuốc
-- `[13:04 US | 01:04 VN]` **Khanh Nguyen**: $28.50
-- `[13:09 US | 01:09 VN]` **Khanh Nguyen**: sao rồi em đã ACA mới được chưa
-- `[13:10 US | 01:10 VN]` **Sarah Thai**: Dạ nhắn khách nhờ khách verify rồi ạ
-- `[13:10 US | 01:10 VN]` **Sarah Thai**: Khách verify xong em chuyển trường ạ
-- `[13:15 US | 01:15 VN]` **Sarah Thai**: Dạ em upload hồ sơ, đang đợi verify ạ
-- `[13:47 US | 01:47 VN]` **Anya Nguyen**: dạ trên portal ko show plan cho 2027 ạ
-- `[13:47 US | 01:47 VN]` **Khanh Nguyen**: oke
-- `[13:48 US | 01:48 VN]` **Khanh Nguyen**: @Anya Nguyen cố gắng clearify vấn đề này giúp khách nha, khách zí quá
-- `[13:50 US | 01:50 VN]` **Anya Nguyen**: dạ em đang call ạ nãy giờ em chờ line
-- `[13:51 US | 01:51 VN]` **Khanh Nguyen**: có gì nhắn anh để anh
-- `[14:02 US | 02:02 VN]` **Anya Nguyen**: dạ giá khi khách order tháng trước hơn $28 là cho 34 ngày nhưng trên hệ thống hiện tại show có bh cover nên khách trả cho 30 ngày $15 đồng giá khi khách mua Novalog cho 30 ngày
-- `[14:03 US | 02:03 VN]` **Khanh Nguyen**: vậy bây giờ khi ra pick up thuốc mình chỉ cần trả $15 cho mỗi loiaj thuôc đk em
-- `[14:03 US | 02:03 VN]` **Khanh Nguyen**: make sure giúp anh
-- `[14:06 US | 02:06 VN]` **Anya Nguyen**: dạ bên nhà thuốc họ cũng có nói giá trên mạng cũng có thể khác khi mua tại quầy vì có thể họ sẽ add thêm coupon họ sẽ tính giá điều chỉnh linh hoạt cho 30 ngày theo như bh cover và họ nói cứ make sure thì khi mua tại quầy confirm lại là bh sẽ cover 15 cho 30 ngày
-- `[14:07 US | 02:07 VN]` **Khanh Nguyen**: oke, em gọi giải thích kỹ để khách nắm nha
-- `[14:07 US | 02:07 VN]` **Khanh Nguyen**: xin tên người Phamarcist đó, để khách ra có gì hỏi người đó làm việc luôn cho tiện
-- `[14:09 US | 02:09 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/fe2076d4-c587-4251-9508-40891f964336 cho anh link CF khách này
-- `[14:09 US | 02:09 VN]` **Anya Nguyen**: dạ họ ko cho tên để e gọi hỏi lại rồi em gọi báo khách luôn ạ
-- `[14:10 US | 02:10 VN]` **Anya Nguyen**: https://app.pandadoc.com/document/v2?token=2c324a5e72286aff112d3b1fbb7f5432763fb069 dạ link cf ạ
-- `[14:13 US | 02:13 VN]` **Khanh Nguyen**: RTE em nha
-- `[14:18 US | 02:18 VN]` **Anya Nguyen**: dạ em đã up CF lên crm chuyển RTE rồi ạ
-- `[14:48 US | 02:48 VN]` **Anya Nguyen**: dạ em đã gọi lại confirm với nhà thuốc tên của phamarcist Sammy, she nói theo plan bh của khách chỉ cần trả $15 cho 30 ngày với Basaglar same với Novalog $15 cho 30 ngày, e đã gọi báo lại khách rồi ạ
-- `[14:49 US | 02:49 VN]` **Khanh Nguyen**: Cảm ơn @Anya Nguyen
-- `[14:56 US | 02:56 VN]` **Anya Nguyen**: Dạ cô gọi em nhờ check dùm cô 2 thẻ cô nhận được về nhà là thẻ gì
-- `[14:57 US | 02:57 VN]` **Khanh Nguyen**: Ucard là thẻ để cô đi chợ mua đồ mỗi tháng
-- `[14:58 US | 02:58 VN]` **Khanh Nguyen**: để Humana (Part D) anh cũng không hiểu tại sao lại gửi cho cô vì Part C của cô đã có Part D thuốc rồi, em gọi Humana hỏi tại sao có nha,
-- `[15:40 US | 03:40 VN]` **Anya Nguyen**: dạ em gọi hãng Humana trước đó cô có từng đăng ký dự kiến ngày 01/01/2026 nhưng đã ko còn hiệu lực, thẻ đã được auto gửi đi khi plan confirmed, hãng nói cứ disregard vì plan đã cancel rồi. ref: 1000696606921
-- `[15:41 US | 03:41 VN]` **Khanh Nguyen**: trao đổi với cô rồi đóng task nha @Anya Nguyen
-- `[15:44 US | 03:44 VN]` **Anya Nguyen**: dạ em gọi lại cô rồi ạ
-- `[15:50 US | 03:50 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/4ef9b4a3-9844-4d49-8f82-f6d580927d6e Cf giúp anh @Anya Nguyen
-- `[15:55 US | 03:55 VN]` **Anya Nguyen**: https://app.pandadoc.com/document/v2?token=6639d20765fdf694ac1efff653b6d9e01f5802e5 dạ em đã gửi CF qua số phone, email khách rồi ạ
-- `[16:01 US | 04:01 VN]` **Khanh Nguyen**: RTE em nha
-- `[16:05 US | 04:05 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/0cdece53-2a18-4743-98c7-bdbe0fa396cdv Lam Nguyen đã AUT chuyển RTE @Anya Nguyen nha
-- `[16:06 US | 04:06 VN]` **Anya Nguyen**: dạ anh
-- `[18:33 US | 06:33 VN]` **Sarah Thai**: https://app.thebestrateins.com/service/crm/deal/detail/59004805-a4c1-4027-a072-8678abd9fdb0 Dạ anh ơi, case này không đi ACA được, anh hẹn khách AUT giúp em nhé anh, em call khách không trả lời ạ.
-- `[18:48 US | 06:48 VN]` **Khanh Nguyen**: khách này anh cũng bó tay hẹn hoài luôn
-- `[18:48 US | 06:48 VN]` **Khanh Nguyen**: nếu không được đi ACa lấy npn anh luôn
-- `[19:12 US | 07:12 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/8ac0ff09-38f0-47c7-819d-43a1d6513992 cho anh CF khách Lien Nguyen
-- `[19:12 US | 07:12 VN]` **Khanh Nguyen**: @Sarah Thai
-- `[19:12 US | 07:12 VN]` **Khanh Nguyen**: @Anya Nguyen
-- `[19:12 US | 07:12 VN]` **Khanh Nguyen**: @Sarah Thai
-- `[19:14 US | 07:14 VN]` **Sarah Thai**: https://app.pandadoc.com/document/v2?token=9308755414fde41f6c23cb2cf3b024b3c6068190 Dạ em gửi anh
-- `[19:15 US | 07:15 VN]` **Anya Nguyen**: dạ khách ký CF rồi ạ em đã up lên crm chuyển stage enrolled
-- `[19:16 US | 07:16 VN]` **Khanh Nguyen**: oh sorry @Anya Nguyen không note nên anh không biết :grin:
-- `[19:17 US | 07:17 VN]` **Khanh Nguyen**: khách verify rồi, em coi ok chưa nha
-- `[19:17 US | 07:17 VN]` **Anya Nguyen**: dạ em lộn khách chưa ký CF ạ em đã gửi ra rồi https://app.pandadoc.com/document/v2?token=92982b629dd2b9ee3c645469990f210f77d888f8
-- `[19:18 US | 07:18 VN]` **Khanh Nguyen**: đề anh nhắn khách
-- `[19:18 US | 07:18 VN]` **Anya Nguyen**: dạ em text qua tin nhắn cho khách rồi, em thấy khách view nhưng chưa ký ạ
-- `[19:29 US | 07:29 VN]` **Anya Nguyen**: dạ verified rồi ạ
-- `[19:30 US | 07:30 VN]` **Khanh Nguyen**: @Tiger Truong đi ACA để có app rồi nói anh gửi AUT khách nha
-- `[19:51 US | 07:51 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/07aa4ee1-2a1a-42dd-be6f-5f7650078721 Van Oi Le, gửi giúp anh CF Anh Pham @Anya Nguyen
-- `[19:59 US | 07:59 VN]` **Anya Nguyen**: dạ em đã gửi link CF qua số phone, email của khách rồi ạhttps://app.pandadoc.com/document/v2?token=e04c43f2936e128a57e0b41f851e96c04900bad0
-- `[20:13 US | 08:13 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/2d1bf44d-9750-46f2-b0bd-24838c60c027 ba Trinh Nguyen, gửi CF giúp anh @Sarah Thai
-- `[23:27 US | 11:27 VN]` **Khanh Nguyen**: Ther tamj 12/2026 giusp anh @Sarah Thai
+#### 💬 Support Agent – Mr Khanh Nguyen (18 tin nhắn)
 - `[10:29 US | 22:29 VN]` **Sarah Thai**: Dạ em gửi anh Thẻ tạm của khách
 - `[10:30 US | 22:30 VN]` **Sarah Thai**: Dạ em đã turnoff auto renew 2027 ạ
 - `[10:31 US | 22:31 VN]` **Tiger Truong**: <b>Assignee</b><br/> (was Sarah Thai)
+- `[10:37 US | 22:37 VN]` **Sarah Thai**: Dạ em đã turn off auto renew 2027 ạ
+- `[10:48 US | 22:48 VN]` **Tiger Truong**: có đang sài cổng k anh
+- `[10:48 US | 22:48 VN]` **Tiger Truong**: em vào check 1 case
+- `[11:02 US | 23:02 VN]` **Sarah Thai**: [https://app.pandadoc.com/document/v2?token=af56c170a73a483a36a88b13761204dc44148c23](https://app.pandadoc.com/document/v2?token=af56c170a73a483a36a88b13761204dc44148c23) Dạ em gửi CF qua email cho khách rồi ạ
+- `[11:08 US | 23:08 VN]` **Tiger Truong**: @Khanh Nguyen Đi xong rồi nha anh app 2027 8664233775
+- `[11:22 US | 23:22 VN]` **Sarah Thai**: Khách ký CF, em upload lên CRM rồi ạ
+- `[11:32 US | 23:32 VN]` **Anya Nguyen**: 12.02 called to request a refund for Thai An Nhien Nguyen $350.90 will take within three business days before customer can receive it back into bank account, ref: 41288130 - AN
+- `[12:09 US | 00:09 VN]` **Khanh Nguyen**: Case medicare Kimanh Nguyen, goih hãng hỏi vì sao khách không đi Walmart được giúp anh
+- `[12:34 US | 00:34 VN]` **Anya Nguyen**: @Khanh Nguyen dạ em call Scan (855)844-7226 họ nói vì thẻ Scan họ sent cho khách là thẻ đối tác với CVS, ko thể sử dụng để mua sắm ở bất kỳ nơi nào khác ngoài CVS. ref: CAS344180Q5T1D6
+- `[18:32 US | 06:32 VN]` **Anya Nguyen**: dạ anh nhắn khách giúp em thẻ khách nay em đã pay 3 lần rồi ko được ạ
+- `[18:33 US | 06:33 VN]` **Khanh Nguyen**: ok em
+- `[18:41 US | 06:41 VN]` **Khanh Nguyen**: cho anh full payment history
+- `[18:42 US | 06:42 VN]` **Anya Nguyen**: dạ full payment history ạ
+- `[18:49 US | 06:49 VN]` **Khanh Nguyen**: @Sarah Thai em gọi cancel -autopay plan cũ khách đang đi 2026 giúp anh
+- `[07:01 US | 19:01 VN]` **Tiger Truong**: Anh xin khách ảnh SSN giúp em nha HSP nó chặn k cho đi
 
 - *Khanh Nguyen Team (Internal)*: Không có tin nhắn mới trong 24h qua.
 
@@ -394,40 +340,22 @@
 
 ### 📂 AGENT - IVY
 
-#### 💬 Support Agent- Mr Tri Chau (6 tin nhắn)
-- `[14:41 US | 02:41 VN]` **Jay (Tri Chau) Ly**: @Tam Phan Vậy case cô này 2027 ok chị ha? Em vào account của cô thì vẫn thấy Application 2027 denied
-- `[14:44 US | 02:44 VN]` **Tam Phan**: hien tai chi thay plan van dang active va renew cho 2027 , co le system ho chua cap nhat qua account
-- `[14:56 US | 02:56 VN]` **Jay (Tri Chau) Ly**: Thank you chị
-- `[15:00 US | 03:00 VN]` **Jay (Tri Chau) Ly**: @Tam Phan Case của cô này hiện tại MCO Medicaid là UHC rồi đó chị, vô UHC S6 được chưa chị?
-- `[15:11 US | 03:11 VN]` **Tam Phan**: De chi check lai nha
-- `[20:31 US | 08:31 VN]` **Mary Truong**: **HR hỗ trợ Mùa 2027-** Dear Mr @Jay (Tri Chau) Ly *Bạn Ivy tạm ngưng công việc và rời khỏi group vì lý do sức khỏe, nên các nhân sự sau vào group hỗ trợ công việc cho Agent bao gồm :* +chị **Mary Truong** phụ trách Fill Data hồ sơ khách vào CRM & Theo dõi hồ sơ khách đến trạng thái **Ready To Enroll**, sau đó chuyển về Manager xử lý + **Uyên Tina **phụ trách Call các Task phát sinh trong ngày theo hướng dẫn của Tiger +Các công việc phát sinh của Mùa bán hàng, Agent vui lòng tạo Task trong Group chung này Xin Cảm ơn .
-
-#### 💬 Support Agent – Mr Hao Hua (Cali) (3 tin nhắn)
-- `[20:36 US | 08:36 VN]` **Mary Truong**: **HR hỗ trợ Mùa 2027** Dear Mr @Hao Hua *Bạn Ivy tạm ngưng công việc và rời khỏi group vì lý do sức khỏe, nên các nhân sự sau vào group hỗ trợ công việc cho Agent bao gồm :* +chị **Mary Truong** phụ trách Fill Data hồ sơ khách vào CRM & Theo dõi hồ sơ khách đến trạng thái **Ready To Enroll**, sau đó chuyển về Manager xử lý +**Keane Duong **phụ trách Call các Task phát sinh trong ngày theo hướng dẫn của Tiger +Các công việc phát sinh của Mùa bán hàng, Agent vui lòng tạo Task trong Group chung này. Xin Cảm ơn.
-- `[20:44 US | 08:44 VN]` **Hao Hua**: Em nhận info. Thank you chị
-- `[23:09 US | 11:09 VN]` **Hao Hua**: @Mary Truong dạ em đã update thẻ credit của khách. Chị make 1st payment/set up Autopay và giúp em assign PCP cho 3 members luôn nhé chị. Thanks chị.
+- *Support Agent- Mr Tri Chau*: Không có tin nhắn mới trong 24h qua.
+#### 💬 Support Agent – Mr Hao Hua (Cali) (4 tin nhắn)
+- `[10:56 US | 22:56 VN]` **Mary Truong**: @Hao Hua thể ko trả được em ơi @Hao Hua
+- `[13:12 US | 01:12 VN]` **Hao Hua**: Oscar phải trả bằng Debit hả chị? Do thẻ này là Credit ạ.
+- `[13:21 US | 01:21 VN]` **Mary Truong**: @Hao Hua oh chắc vậy để lần sau trả thử lại coi
+- `[13:22 US | 01:22 VN]` **Hao Hua**: @Mary Truong dạ để em xin thử debit xem khách chịu đưa hông. Oscar em nhớ là họ nhận Debit hoặc Bank account thôi ạ
 
 
 ---
 
 ### 📂 AGENT - SARAH(TX)
 
-#### 💬 Support Agent – Ms Quyen Thuy Do Nguyen (TX) (15 tin nhắn)
-- `[12:51 US | 00:51 VN]` **Quyen Nguyen**: thanks e
-- `[14:00 US | 02:00 VN]` **Quyen Nguyen**: @Tiger Truong @Sarah Thai e check dùm c cô khách 50t ở Washington DC có mua dc bh OB ko nha
-- `[14:00 US | 02:00 VN]` **Quyen Nguyen**: Thanks e
-- `[14:25 US | 02:25 VN]` **Quyen Nguyen**: e ơi. khách chọn plan này. e enroll giúp c nhé
-- `[14:25 US | 02:25 VN]` **Quyen Nguyen**: @Tiger Truong @Sarah Thai
-- `[14:26 US | 02:26 VN]` **Tiger Truong**: để em check thử chị nhé
-- `[14:26 US | 02:26 VN]` **Tiger Truong**: @Sarah Thai kiểm tra ổn hết chưa chuyển rte
-- `[14:35 US | 02:35 VN]` **Tiger Truong**: Apply được chị trước mắt em cần thông tin để quote cho khách nhé chị Hoặc chị có thể thử vào https://www.wahealthplanfinder.org/HBEWeb/Annon_ViewIndividualPlans?request_locale=en Link này để quote cho khách ở WA(Nhớ check contract AQP có hãng nào nha chị)
-- `[14:40 US | 02:40 VN]` **Myhanh Tran**: Tiger oi em double check lại giúp chị là gia đình có thể tách nua 2 hãng bh khác nhau mà ko cần khai thuế riêng em nhé
-- `[14:52 US | 02:52 VN]` **Tiger Truong**: @Myhanh Tran Dạ được chị tách gr chung app Có khách nào chị Quyên càn tách gr ạ?
-- `[18:21 US | 06:21 VN]` **Sarah Thai**: Dạ chị ơi, chị cho em xin thông tin khách để em chuyển ready to enroll nhé chị - DL , SSN (của tất cả thành viên apply) , thẻ xanh or us citizent
-- `[18:43 US | 06:43 VN]` **Quyen Nguyen**: Là vừa cần DL, SSN vừa us citizen hả e @Sarah Thai
-- `[18:44 US | 06:44 VN]` **Sarah Thai**: Dạ chị.
-- `[20:00 US | 08:00 VN]` **Myhanh Tran**: Thuong lan dau tien mua phải submit vào hoặc bị verify , nên bắt buoc gửi vào mới müa duoc, khi verified duoc thi nam sau sẽ ko cần nữa , nếu khách hỏi em giải thích cho khách hieu nhe @Quyen Nguyen
-- `[20:43 US | 08:43 VN]` **Quyen Nguyen**: US Citizen thì submit giấy dzợ @Sarah Thai với lại
+#### 💬 Support Agent – Ms Quyen Thuy Do Nguyen (TX) (3 tin nhắn)
+- `[11:54 US | 23:54 VN]` **Sarah Thai**: Dạ giấy xác nhận cư trú/nhập cư gồm: Hộ chiếu Mỹ/Giấy khai sinh/Bằng quốc tịch (nếu là công dân Mỹ), ảnh 2 mặt Thẻ xanh/dấu I-551 (nếu là thường trú nhân), thẻ EAD (nếu có giấy phép lao động), Visa kèm I-94/I-20/DS-2019, hoặc I-94/I-797/giấy tờ tị nạn tùy diện.
+- `[13:32 US | 01:32 VN]` **Tiger Truong**: Em gui chi quote H2A2 income 40k plan gia thap nhat la 92.86 nha chi
+- `[20:03 US | 08:03 VN]` **Quyen Nguyen**: C để trong attachment @Sarah Thai
 
 - *Support Agent – Mr Long Hoang Nguyen (TX)*: Không có tin nhắn mới trong 24h qua.
 
@@ -435,17 +363,15 @@
 
 ### 📂 AGENT - SARAH
 
-#### 💬 Support Agent – Ms Lan Nguyen (GA) (9 tin nhắn)
-- `[12:25 US | 00:25 VN]` **Lan Nguyen (GA)**: Giờ Texas hả em.
-- `[12:25 US | 00:25 VN]` **Lan Nguyen (GA)**: Ok 👌🏼
-- `[14:00 US | 02:00 VN]` **Lan Nguyen (GA)**: An Le +1 (470) 886-0901
-- `[14:02 US | 02:02 VN]` **Lan Nguyen (GA)**: Hi Team, Minh Thì Kim Nguyen Thi Hai Vuong Lan Thi Kim Nguyen Khi nào khách nhận được thẻ bảo hiểm vậy em ?
-- `[14:04 US | 02:04 VN]` **Sarah Thai**: @Lan Nguyen (GA) Dạ sau khoảng tuần 2-3 của tháng 1/2027 nhé chị, sau khi plan active ạ.
-- `[14:07 US | 02:07 VN]` **Lan Nguyen (GA)**: Oh vậy là trễ quá em hả. Nếu giả sử khách bị sick cần đi khám bác sĩ tháng 1 mà chưa nhận được thẻ thì sao em? Có cách gì không?
-- `[14:28 US | 02:28 VN]` **Tiger Truong**: @Lan Nguyen (GA) Cuối tháng 12 mình có thể try tạo account trước được chị. Nếu k tạo account được thì đầu tháng 1 tạo thì sẽ có thẻ tạm để khách đi nha
-- `[18:30 US | 06:30 VN]` **Lan Nguyen (GA)**: 3 me con vậy là đầy đủ giấy tờ. Không còn thiếu gì nữa đúng không em. Chỉ còn lấy thông tin để payment ?
-- `[18:32 US | 06:32 VN]` **Sarah Thai**: Dạ đúng rồi chị
+#### 💬 Support Agent – Ms Lan Nguyen (GA) (3 tin nhắn)
+- `[14:55 US | 02:55 VN]` **Lan Nguyen (GA)**: Hi Team, Quote dùm c case này nha. Thanks 💙 Obama H1A1 LAN THOAI CHAU DELEG Email : dethhy@icloud.com -Phone : 770 906 3601 -DOB : 12/19/1980 -Estimate Income : 18K -Family Doctor name: N/A - address: 510 Summer PL , Nocross, Ga 30071.
+- `[15:31 US | 03:31 VN]` **Lan Nguyen (GA)**: Hello Sarah Payment info Cho H3A3 Ngoc Phuong Huynh Bank of America
+- `[16:09 US | 04:09 VN]` **Tiger Truong**: Em gửi chị quote plan kaiser và anthem nha chị @Lan Nguyen (GA)
 
 - *Support Agent – Ms Loan T Bui (MS)*: Không có tin nhắn mới trong 24h qua.
-- *Support Agent – Ms Loan Thi Phi Pham (GA)*: Không có tin nhắn mới trong 24h qua.
+#### 💬 Support Agent – Ms Loan Thi Phi Pham (GA) (3 tin nhắn)
+- `[13:49 US | 01:49 VN]` **Sarah Thai**: Dạ chị cho em xin địa chỉ của khách nhé chị.
+- `[13:49 US | 01:49 VN]` **Sarah Thai**: Chị cho em xin thêm các thông tin của khách để em tạo contact ạ
+- `[13:59 US | 01:59 VN]` **Tiger Truong**: @Loan Thi Phi Pham Chị có muốn em quote khách này giúp chị k ạ. Bữa chị em mình on phone mà seach thuốc nó k cover cho con gái chị á. Hay chị muốn tự quote ạ
+
 - *Support Agent – Mr Hau Pham (NC)*: Không có tin nhắn mới trong 24h qua.

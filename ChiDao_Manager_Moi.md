@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-02 09:35:00*
+*Cập nhật tự động lúc: 2026-12-03 07:32:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1810,6 +1810,34 @@
 >    - **Quote BCBS IL giá thấp nhất (`Andy Võ` `14:07 US`):** Plan BCBS ở **IL**, Quote & Enroll ở **zip `60970`** sẽ có plan **BCBS PPO premium thấp nhất**.
 >    - **Quote Medicare qua HealthSherpa (`Cristy Trịnh` & `Kath Võ` `16:36–16:59 US`):** Có thể quote Medicare tại `https://medicare.healthsherpa.com/` (bắt buộc **login** mới quote được; Kath Võ đã tạo login cho cổng **PT**).
 >    - **Tách 2 hãng trong cùng gia đình & Lấy thẻ tạm (`Tiger Trương` & `Mỹ Hạnh Trần`):** Gia đình có thể **tách mua 2 hãng bảo hiểm khác nhau mà không cần khai thuế riêng** (tách group chung app). Khách cần thẻ gấp đầu tháng 1/2027: cuối tháng 12 hoặc đầu tháng 1 tạo account hãng để lấy **thẻ tạm** trong lúc chờ thẻ cứng (gửi sau tuần 2–3 tháng 1).
+
+---
+
+### 7️⃣9️⃣ QUY ĐỊNH KHẨN CẤP CỔNG HSP AQP (CHỈ MANAGER/ADMIN), BẮT BUỘC VPN + INCOGNITO, CẢNH BÁO WELLPOINT/ANTHEM U65 & CHẤN CHỈNH 1,826 DEALS `NEED AGENT TO CONTACT` (CHỈ ĐẠO HR, KATH VÕ, TÂM PHAN, PHONG NGUYỄN & CEO PHÚC TRỊNH - 02 - 03/12/2026):
+> 📌 **Tổng hợp từ nhóm `ACTION LOG Meeting & Notification - From HR Dept`, `Manager Team`, `group manager support+Wendy`, `Customer Service Team` & các nhóm Agent Support:**
+>
+> 1. **Thông báo HR & Quy định sử dụng cổng HealthSherpa AQP, Số phone lấy code ALP/PT & VPN + Incognito (`Karen Nguyen HR`, `Kath Võ`, `Tâm Phan` & `Andy Võ` - 02/12 `11:16–18:06 US`):**
+>    - **Giới hạn quyền truy cập cổng HSP AQP (`Karen Nguyen HR` `11:29 US` & `Kath Võ` `11:25 US`):** Nhằm đảm bảo an toàn tối đa cho License AQP (*"mất NPN AQP là đóng cửa cty luôn"*), **toàn bộ nhân viên và Agent đang làm việc bên ngoài nước Mỹ NGỪNG sử dụng cổng HSP AQP**.
+>    - **Phân quyền AQP & QR Code AQP (`Karen Nguyen HR` & `Kath Võ` `14:06–14:08 US`):** Quyền truy cập cổng và **QR Code HealthSherpa AQP** chỉ giới hạn cho **cấp Manager và đội Admin hỗ trợ ngoài giờ** (`Kath Võ` thu hồi và khóa thông tin đăng nhập, chỉ chia sẻ cho cá nhân thuộc diện được phép).
+>    - **Quản lý Integrate 3 cổng (`Kath Võ` `18:06 US`):** Việc **integrate 3 cổng công ty (AQP, ALP, PT)** vẫn do **team Admin và Senior Manager** quản lý (không giao đại trà cho Manager tự integrate) để kiểm soát tần suất, theo dõi cập nhật hệ thống và giữ cổng không bị lỗi.
+>    - **Số phone nhận code login cổng HSP (`Kath Võ` `14:06 US`):**
+>      * Cổng **HealthSherpa ALP:** Lấy code login về số phone **`281-872-6116`** (Support vào **Clerk Chat** lấy code).
+>      * Cổng **HealthSherpa PT:** Lấy code login về số phone **`833-633-6868`** (Support vào **Clerk Chat** lấy code).
+>    - **Quy trình làm AUT cho AQP & Mẹo mở nhiều tab (`Tâm Phan` `11:16 US` & `Andy Võ` `11:24 US`):** Của Team nào Team đó xử lý; **Manager trực tiếp mượn cổng AQP làm AUT thay cho Support** (không dồn về 1 người giữ cổng). Khi đi hồ sơ, **mở thêm 1 hoặc nhiều tab HSP chờ** để xử lý AUT song song cho nhiều khách, gửi link auth xong quay lại tab đi hồ sơ tiếp tục.
+>    - **Kỷ luật bắt buộc cho Support (`Karen Nguyen HR` `11:29 US`):** Support tiếp tục dùng các cổng HSP khác của công ty (ALP, PT,...) và cổng Agent, nhưng **BẮT BUỘC luôn bật VPN VÀ sử dụng trình duyệt ẩn danh (Incognito)** trong suốt quá trình thao tác. Mọi trường hợp cố tình vi phạm sẽ chịu **kỷ luật và xử phạt nghiêm khắc**.
+>
+> 2. **Cảnh báo mất Subsidy hồ sơ Wellpoint / Anthem U65 & Chấn chỉnh 1,826 Deals `Need Agent to Contact` (`Phong Nguyễn` - 02/12 `18:37–19:00 US`):**
+>    - **Danh sách Wellpoint / Anthem U65 bị CMS nêu tên (`Phong Nguyễn` `18:37 US`):** Vấn đề các hồ sơ đã được **CMS nêu tên đích danh ở hãng Wellpoint / Anthem U65** sẽ **bị mất Subsidy nếu không update Immigration Status** hiện vẫn chưa được xử lý triệt để. Tất cả hồ sơ này phải được **Manager nhắc nhở Agent** rằng **nếu bị cắt Subsidy thì Công ty không chịu trách nhiệm**.
+>    - **Tổng kiểm tra 1,826 deals `Need Agent to Contact` (`Phong Nguyễn` `19:00 US`):** Tất cả **Support** có deal `Need Agent to Contact` (hiện có **1,826 deals**) phải kiểm tra lại Dashboard để đảm bảo thông tin từ Agent đã được **nhập data và chuyển stage đúng theo yêu cầu của Agent**, đồng thời **follow up thường xuyên với Agent** những case chưa có thông tin. **Manager** kiểm tra thông tin các deal này trong các Group Support Agent để đảm bảo đúng quy trình; nhân sự cố tình trì trệ hoặc xử lý sai trong mùa cao điểm sẽ bị **xử lý kỷ luật nặng**.
+>
+> 3. **Nghiệp vụ Add Newborn 2026, Tiểu bang MA, Điều phối nhóm Hà Tô & Lưu ý Hãng (`CEO Phúc Trịnh`, `Tâm Phan`, `Cristy Trịnh`, `Kath Võ`, `Saphia Phạm`, `Hào Hua` & `Anya Nguyễn` - 02/12):**
+>    - **Add Newborn vào Application 2026 (`CEO Phúc Trịnh`, `Cristy Trịnh` & `Tâm Phan` `17:13–18:10 US`):** Hiện đã có thể view vào **Application 2026 để add Newborn**; nếu bé mới sinh **trong vòng 60 ngày**, hệ thống **tự động backdate về ngày bé sinh** (nên xử lý sớm trong tháng 12 trước khi hết tháng 12 không làm được nữa).
+>    - **Tiểu bang Massachusetts (MA) (`Kath Võ` `19:27 US`):** Xác nhận bang MA là bang công ty **không làm được / không có contract**.
+>    - **Điều phối rà soát nhóm Hà Tô (`Saphia Phạm` `11:17 US`):** Giao **Jolie** vào rà việc renew bên nhóm **Hà Tô** để kịp enroll; anh Phong & Andy phân người phụ Jolie gọi hãng khi cần.
+>    - **Lưu ý thực chiến từ Support Agent (`Hào Hua`, `Mary Trương`, `Anya Nguyễn`):**
+>      * **Thanh toán Oscar (`Hào Hua` & `Mary Trương`):** Oscar chỉ nhận **thẻ Debit hoặc Bank Account** (không nhận thẻ Credit).
+>      * **Thẻ đối tác SCAN (`Anya Nguyễn` - `12:34 US`, Ref `CAS344180Q5T1D6`):** Thẻ SCAN gửi cho khách đối tác với **CVS** thì **chỉ dùng mua sắm được tại CVS**, không sử dụng được tại Walmart hay nơi khác.
+>    - **Ghi nhận kỹ thuật CRM (`Bobby Ngô` & `Oanh Đinh IT` `16:37–17:14 US`):** CRM gặp sự cố ngắn lúc `16:37 US` (lỗi combo) và đã được IT khắc phục hoạt động ổn định lại lúc `17:14 US`.
 
 
 
