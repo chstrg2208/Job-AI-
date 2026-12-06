@@ -910,6 +910,27 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
   * **Oscar ACA (`Hào Hua` & `Mary Trương`):** Chỉ nhận thanh toán qua **Debit Card hoặc Bank Account** (không nhận thẻ Credit).
   * **Thẻ đối tác SCAN (`Anya Nguyễn` - Ref `CAS344180Q5T1D6`):** Thẻ SCAN liên kết **CVS** chỉ dùng mua sắm được tại **CVS** (không sử dụng được tại Walmart hay hệ thống khác).
 
+---
+
+## 🚨 XXXVIII. KỶ LUẬT CẬP NHẬT TRẠNG THÁI TASK (10/30/50/80%) & DEADLINE NIC THÁNG 12/2026 (CHỈ ĐẠO CEO PHÚC TRỊNH, WENDY VÕ & ADMIN NIC 05–06/12/2026)
+
+### 1. Kỷ luật cập nhật trạng thái Task trong các Group Support (`CEO Phúc Trịnh` - `Customer Service Team` 05/12 `17:46 US | 05:46 VN`):
+* **Yêu cầu bắt buộc:** Toàn bộ đội ngũ **Support** phải kiểm tra lại toàn bộ task của mình trong các Group Support và **chuyển về các trạng thái `10%, 30%, 50%, 80%`** theo hướng dẫn trong cuộc họp (tuyệt đối không để trống trạng thái task).
+* **Lý do & Trách nhiệm:** Nếu không note trạng thái task thì không thể kiểm soát được việc check task hàng ngày trong trách nhiệm của mình, dẫn đến **miss task** và ảnh hưởng trực tiếp đến khách hàng. Support cần dành **1 buổi** để chỉnh lại toàn bộ task và duy trì kiểm soát tốt về sau.
+* **Deadline hoàn tất chỉnh sửa toàn bộ task:** **Thứ 4 tuần sau (`09/12/2026`)**.
+
+### 2. Lịch kiểm soát NIC Medicare & Obamacare Tháng 12/2026 (`Rachel Ly` - `Not In Carrier + Commission` 05/12 `08:20–08:29 US`):
+* **Dashboard kiểm soát:** Đã có báo cáo **NIC Medicare 12/2026** và **NIC Obamacare 12/2026** trên [Dashboard report](https://app.thebestrateins.com/service/general/dashboard?dashboardId=e4e0a164-1ae6-40c5-429a-08def3eec8a4). *(Report nào có deadline là đã ready để xử lý; report chưa có deadline sẽ cập nhật sau)*.
+* **Các mốc Deadline bắt buộc cho Support & Manager:**
+  1. **`Need Manager check SSS`** (Medicare & Obamacare): Deadline **Thứ 2, `07/12/2026`**.
+  2. **`Need Update PMI`** (Medicare & Obamacare): Deadline **Thứ 4, `09/12/2026`**.
+  3. **`Need Manager review`** & **`Need check duplicate deal`**: Chờ cập nhật deadline.
+* **Lưu ý các hãng No Book Medicare (chưa có portal / chưa xuất được Book):** **Astiva, CHC, BCBS (FL/TX)**. Mọi thắc mắc liên hệ Admin **Rachel Ly**.
+
+### 3. Lưu ý Payment cho hồ sơ `enrolled 01/01/27 - no upload` (`Wendy Võ` - 05/12 `21:59 US`):
+* Đối với các hồ sơ **`enrolled 01/01/27 - no upload`**, nếu thông tin thanh toán (payment) bị sai thì Team không thể xử lý thanh toán được $\rightarrow$ Agent/Support phải kiểm tra và cập nhật lại thông tin thanh toán chuẩn xác ngay để tránh trễ hạn thanh toán.
+
+
 
 
 

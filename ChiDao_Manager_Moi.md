@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-03 07:32:00*
+*Cập nhật tự động lúc: 2026-12-06 08:33:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1838,6 +1838,28 @@
 >      * **Thanh toán Oscar (`Hào Hua` & `Mary Trương`):** Oscar chỉ nhận **thẻ Debit hoặc Bank Account** (không nhận thẻ Credit).
 >      * **Thẻ đối tác SCAN (`Anya Nguyễn` - `12:34 US`, Ref `CAS344180Q5T1D6`):** Thẻ SCAN gửi cho khách đối tác với **CVS** thì **chỉ dùng mua sắm được tại CVS**, không sử dụng được tại Walmart hay nơi khác.
 >    - **Ghi nhận kỹ thuật CRM (`Bobby Ngô` & `Oanh Đinh IT` `16:37–17:14 US`):** CRM gặp sự cố ngắn lúc `16:37 US` (lỗi combo) và đã được IT khắc phục hoạt động ổn định lại lúc `17:14 US`.
+
+---
+
+### 8️⃣0️⃣ KỶ LUẬT CẬP NHẬT TRẠNG THÁI TASK (10/30/50/80%), DEADLINE NIC THÁNG 12/2026 & LƯU Ý PAYMENT NO UPLOAD (CHỈ ĐẠO CEO PHÚC TRỊNH, WENDY VÕ & ADMIN NIC - 05 - 06/12/2026):
+> 📌 **Tổng hợp từ nhóm `Customer Service Team`, `Not In Carrier + Commission` & `Support Agent – Mr Khanh Nguyen`:**
+>
+> 1. **Kỷ luật cập nhật trạng thái Task `10%, 30%, 50%, 80%` (`CEO Phúc Trịnh` - `Customer Service Team` 05/12 `17:46 US | 05:46 VN`):**
+>    - **Thực trạng:** Hiện vẫn còn rất nhiều task trong các Group Support bị để trống trạng thái.
+>    - **Chỉ đạo bắt buộc:** Toàn bộ đội ngũ **Support** phải kiểm tra lại toàn bộ task của mình trong các Group Support và **chuyển về đúng trạng thái `10%, 30%, 50%, 80%`** như hướng dẫn trong cuộc họp để kiểm soát việc check task hàng ngày, tránh **miss task** gây ảnh hưởng đến khách hàng.
+>    - **Hành động & Deadline:** Mỗi Support phải dành **1 buổi** chỉnh lại tất cả task của mình và duy trì kiểm soát chặt về sau. **Deadline hoàn tất cập nhật toàn bộ task: Thứ 4 tuần sau (`09/12/2026`)**.
+>
+> 2. **Triển khai & Deadline NIC Medicare / Obamacare Tháng 12/2026 (`Rachel Ly` - `Not In Carrier + Commission` 05/12 `08:20–08:29 US`):**
+>    - Báo cáo **NIC Medicare 12/2026** và **NIC Obamacare 12/2026** đã sẵn sàng trên [Dashboard report](https://app.thebestrateins.com/service/general/dashboard?dashboardId=e4e0a164-1ae6-40c5-429a-08def3eec8a4) (*Report nào có deadline là đã ready xử lý*).
+>    - **Các mốc Deadline bắt buộc:**
+>      * **`Need Manager check SSS`** (Medicare & Obamacare): Deadline **Thứ 2, `07/12/2026`**.
+>      * **`Need Update PMI`** (Medicare & Obamacare): Deadline **Thứ 4, `09/12/2026`**.
+>      * **`Need Manager review`** & **`Need check duplicate deal`**: Deadline cập nhật sau.
+>    - **Hãng No Book Medicare (không có portal hoặc chưa xuất được Book):** **Astiva, CHC, BCBS (FL/TX)**. Thắc mắc gửi Admin hỗ trợ **Rachel Ly**.
+>
+> 3. **Kiểm tra thông tin Payment hồ sơ `enrolled 01/01/27 - no upload` (`Wendy Võ` - 05/12 `21:59 US`):**
+>    - Nhắc Agent/Support với các deal **`enrolled 01/01/27 - no upload`** bị **sai thông tin payment** sẽ không thể làm thanh toán được $\rightarrow$ Bắt buộc kiểm tra và cập nhật lại thông tin thanh toán đúng để Team xử lý.
+
 
 
 
