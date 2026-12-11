@@ -139,10 +139,10 @@
     "semantic_hash": "00249eb61b3964970dea7db2a513a78e"
   },
   "AGENTS.md": {
-    "mtime": 1794506124.1519144,
-    "seen": 1794742493.5343604,
-    "ast_hash": "53bf47a43e3cd282d61edb2f6e4e6466",
-    "semantic_hash": "53bf47a43e3cd282d61edb2f6e4e6466"
+    "mtime": 1796567583.0355532,
+    "seen": 1797014180.2321682,
+    "ast_hash": "fd51f51fefbb970c25db60c25891a73c",
+    "semantic_hash": "fd51f51fefbb970c25db60c25891a73c"
   },
   "Bang_Chuan_Ngheo_FPL_2026.md": {
     "mtime": 1790345849.181775,
@@ -163,10 +163,10 @@
     "semantic_hash": "426cd364f6c804147907c7db9824d308"
   },
   "ChiDao_Manager_Moi.md": {
-    "mtime": 1794506153.7018173,
-    "seen": 1794742493.5353606,
-    "ast_hash": "6595c8426bdd3e0452165fd4a8e4bd69",
-    "semantic_hash": "6595c8426bdd3e0452165fd4a8e4bd69"
+    "mtime": 1796567583.0652359,
+    "seen": 1797014180.2321682,
+    "ast_hash": "ea2091d11efc0ac9ecc1bee02c3d9124",
+    "semantic_hash": "ea2091d11efc0ac9ecc1bee02c3d9124"
   },
   "Medicare_2027_Nhung_Diem_Moi_Quan_Trong.md": {
     "mtime": 1791742121.3877378,
@@ -247,10 +247,10 @@
     "semantic_hash": "ff652f1d5160328c0d68fc31c7e2a03e"
   },
   "RingCentral_Daily_Digest.md": {
-    "mtime": 1794144646.7417884,
-    "seen": 1794742493.5363603,
-    "ast_hash": "ce0373d34f5586b9c307f0d87a4e193e",
-    "semantic_hash": "ce0373d34f5586b9c307f0d87a4e193e"
+    "mtime": 1796567539.843716,
+    "seen": 1797014180.2321682,
+    "ast_hash": "d69fad732b40c4181521d1842a05befb",
+    "semantic_hash": "d69fad732b40c4181521d1842a05befb"
   },
   "THONG_BAO_VA_HUONG_DAN_NHAN_VIEN.txt": {
     "mtime": 1789795165.3132234,
@@ -918,16 +918,190 @@
     "ast_hash": "6855c3c4198a7aa986f94320d04d60b9",
     "semantic_hash": "6855c3c4198a7aa986f94320d04d60b9"
   },
+  "Video/RingCentral_Video_meeting_2026-11-13_23-04-39.mp4": {
+    "mtime": 1794740860.529318,
+    "seen": 1794742493.5450225,
+    "ast_hash": "84d132376e07ec5433313023f11d7349",
+    "semantic_hash": "84d132376e07ec5433313023f11d7349"
+  },
+  "tbr-hsp-renew-extension/crm-grabber.js": {
+    "mtime": 1795368370.5213847,
+    "seen": 1797014180.2321682,
+    "ast_hash": "3790316eb1862f88f9d4be0df4321f3f",
+    "semantic_hash": "3790316eb1862f88f9d4be0df4321f3f"
+  },
+  "tbr-hsp-renew-extension/dom-helpers.js": {
+    "mtime": 1795371011.3969622,
+    "seen": 1797014180.2321682,
+    "ast_hash": "2b85c24477b6b1c36e2c8148d52c03fb",
+    "semantic_hash": "2b85c24477b6b1c36e2c8148d52c03fb"
+  },
+  "tbr-hsp-renew-extension/hsp-runner.js": {
+    "mtime": 1795371132.7712293,
+    "seen": 1797014180.2321682,
+    "ast_hash": "9698b4814c170e4df830561199fc3c24",
+    "semantic_hash": "9698b4814c170e4df830561199fc3c24"
+  },
+  "tbr-hsp-renew-extension/manifest.json": {
+    "mtime": 1795368092.425553,
+    "seen": 1797014180.2321682,
+    "ast_hash": "aeeb2dcf30470ba1aa9da2463dd3a1fc",
+    "semantic_hash": "aeeb2dcf30470ba1aa9da2463dd3a1fc"
+  },
+  "tbr-hsp-renew-extension/parser.js": {
+    "mtime": 1795369166.9605143,
+    "seen": 1797014180.2321682,
+    "ast_hash": "4d9b399b72824bb85f9a40f5b079b5b1",
+    "semantic_hash": "4d9b399b72824bb85f9a40f5b079b5b1"
+  },
+  "tbr-hsp-renew-extension/popup.js": {
+    "mtime": 1795368373.9150946,
+    "seen": 1797014180.2321682,
+    "ast_hash": "92adb4fb1bd892f236c171b6f31e63ff",
+    "semantic_hash": "92adb4fb1bd892f236c171b6f31e63ff"
+  },
+  "tbr-hsp-renew-extension/tests/test_all.js": {
+    "mtime": 1795371143.8469207,
+    "seen": 1797014180.2321682,
+    "ast_hash": "5a002278b1b29a18981473ec53f49e7c",
+    "semantic_hash": "5a002278b1b29a18981473ec53f49e7c"
+  },
+  "Bien_Ban_Hop_19_11_2026_OEP_2027.md": {
+    "mtime": 1795184618.4638188,
+    "seen": 1797014180.2321682,
+    "ast_hash": "dbbc89b50526c0578283bc065d4c4cc9",
+    "semantic_hash": "dbbc89b50526c0578283bc065d4c4cc9"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-16.md": {
+    "mtime": 1794835901.234932,
+    "seen": 1797014180.2321682,
+    "ast_hash": "02132eb3084a424e327a17d745c4751b",
+    "semantic_hash": "02132eb3084a424e327a17d745c4751b"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-19.md": {
+    "mtime": 1795095036.7612743,
+    "seen": 1797014180.2321682,
+    "ast_hash": "d9ab236484a05366c31117d5f36216d4",
+    "semantic_hash": "d9ab236484a05366c31117d5f36216d4"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-23.md": {
+    "mtime": 1795440662.6760516,
+    "seen": 1797014180.2321682,
+    "ast_hash": "cfcff9d9ea3a63fb280bc85015266c1e",
+    "semantic_hash": "cfcff9d9ea3a63fb280bc85015266c1e"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-24.md": {
+    "mtime": 1795460846.469036,
+    "seen": 1797014180.2321682,
+    "ast_hash": "00a6d22f932cd6ef6d69eb82cff8b257",
+    "semantic_hash": "00a6d22f932cd6ef6d69eb82cff8b257"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-26.md": {
+    "mtime": 1795699831.8158388,
+    "seen": 1797014180.2321682,
+    "ast_hash": "fb3871229e968527a6a02ccf72daf7f0",
+    "semantic_hash": "fb3871229e968527a6a02ccf72daf7f0"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-11-30.md": {
+    "mtime": 1796045436.4527776,
+    "seen": 1797014180.2321682,
+    "ast_hash": "5066cd2b070efb90dfbe613f6fd2ed2a",
+    "semantic_hash": "5066cd2b070efb90dfbe613f6fd2ed2a"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-12-01.md": {
+    "mtime": 1796136076.4768717,
+    "seen": 1797014180.2321682,
+    "ast_hash": "79288372e0b9c53373fb7ea8b61d9549",
+    "semantic_hash": "79288372e0b9c53373fb7ea8b61d9549"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-12-02.md": {
+    "mtime": 1796225644.9301343,
+    "seen": 1797014180.2321682,
+    "ast_hash": "8fce250a597f2a68aa7dd0080ba85578",
+    "semantic_hash": "8fce250a597f2a68aa7dd0080ba85578"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-12-03.md": {
+    "mtime": 1796304639.333321,
+    "seen": 1797014180.2321682,
+    "ast_hash": "41d08996ca4752264bc7f746dcccdc4c",
+    "semantic_hash": "41d08996ca4752264bc7f746dcccdc4c"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-12-06.md": {
+    "mtime": 1796567539.843716,
+    "seen": 1797014180.2321682,
+    "ast_hash": "d69fad732b40c4181521d1842a05befb",
+    "semantic_hash": "d69fad732b40c4181521d1842a05befb"
+  },
+  "THONG_BAO_CACH_SEARCH_MEDICAID_QMB_DSNP_CHI_TAM.md": {
+    "mtime": 1794759495.8600204,
+    "seen": 1797014180.2321682,
+    "ast_hash": "5437b9a8a194639fc8661c9aa9819ba0",
+    "semantic_hash": "5437b9a8a194639fc8661c9aa9819ba0"
+  },
+  "graphify-out/converted/need change email_e868b4b1.md": {
+    "mtime": 1797013403.3111153,
+    "seen": 1797014180.2321682,
+    "ast_hash": "16b19f491664258dfa431fc62594ea22",
+    "semantic_hash": "16b19f491664258dfa431fc62594ea22"
+  },
+  "tbr-hsp-renew-extension/HUONG_DAN_CAI_DAT.md": {
+    "mtime": 1795368375.328276,
+    "seen": 1797014180.2321682,
+    "ast_hash": "96a91131a5763df6b97584005f2bf2ee",
+    "semantic_hash": "96a91131a5763df6b97584005f2bf2ee"
+  },
+  "tbr-hsp-renew-extension/popup.html": {
+    "mtime": 1795368372.3170962,
+    "seen": 1797014180.2321682,
+    "ast_hash": "651009f084c80b13113bf34d2bf3f346",
+    "semantic_hash": "651009f084c80b13113bf34d2bf3f346"
+  },
+  "graphify-out/converted/GWSW_Training_Video_Lan_Nguyen_transcript.md": {
+    "mtime": 1797013588.2266521,
+    "seen": 1797014180.2321682,
+    "ast_hash": "f16598196150b86fd079e0e9e84ac0c1",
+    "semantic_hash": "f16598196150b86fd079e0e9e84ac0c1"
+  },
+  "H\u1ee3p \u0111\u1ed3ng lao \u0111\u1ed9ng/Hop Dong Lao Dong 01-2026-HDLD-TBR - Truong Chi Trung.pdf": {
+    "mtime": 1795086041.8850026,
+    "seen": 1797014180.2321682,
+    "ast_hash": "7551807b5127f8bbc95da055207001ca",
+    "semantic_hash": "7551807b5127f8bbc95da055207001ca"
+  },
+  "tbr-hsp-renew-extension/icons/icon128.png": {
+    "mtime": 1789736331.8610613,
+    "seen": 1797014180.2321682,
+    "ast_hash": "dbc9b30135559d302cd8b77ac7cc9ef6",
+    "semantic_hash": "dbc9b30135559d302cd8b77ac7cc9ef6"
+  },
+  "tbr-hsp-renew-extension/icons/icon16.png": {
+    "mtime": 1789736331.8565524,
+    "seen": 1797014180.2321682,
+    "ast_hash": "fcc8de2b4da7170b46c2d6496250be72",
+    "semantic_hash": "fcc8de2b4da7170b46c2d6496250be72"
+  },
+  "tbr-hsp-renew-extension/icons/icon48.png": {
+    "mtime": 1789736331.8590567,
+    "seen": 1797014180.2321682,
+    "ast_hash": "6855c3c4198a7aa986f94320d04d60b9",
+    "semantic_hash": "6855c3c4198a7aa986f94320d04d60b9"
+  },
   "B\u1ea3n ghi m\u1edbi.m4a": {
     "mtime": 1794329998.6633615,
     "seen": 1794742493.544018,
     "ast_hash": "6347737d86bcd4f6ba86f2f7d022e853",
     "semantic_hash": "6347737d86bcd4f6ba86f2f7d022e853"
   },
-  "Video/RingCentral_Video_meeting_2026-11-13_23-04-39.mp4": {
-    "mtime": 1794740860.529318,
-    "seen": 1794742493.5450225,
-    "ast_hash": "84d132376e07ec5433313023f11d7349",
-    "semantic_hash": "84d132376e07ec5433313023f11d7349"
+  "copy_ad798b6f-0cae-4d1d-b551-324992c6dce0 (1).mov": {
+    "mtime": 1797007176.6096952,
+    "seen": 1797014180.2331681,
+    "ast_hash": "d46091f4febf3387d0708035a0860f4d",
+    "semantic_hash": "d46091f4febf3387d0708035a0860f4d"
+  },
+  "meeting 11.19.2026.m4a": {
+    "mtime": 1795106260.2277677,
+    "seen": 1797014180.2331681,
+    "ast_hash": "8797584817238384e94e31fe4b8cf50c",
+    "semantic_hash": "8797584817238384e94e31fe4b8cf50c"
   }
 }

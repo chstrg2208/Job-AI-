@@ -29,3 +29,6 @@ __pycache__/
 
 
 tbr-plan-finder-deploy/
+
+# Large local video binaries (>100MB GitHub limit)
+*.mov
