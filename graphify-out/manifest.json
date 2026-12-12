@@ -139,10 +139,10 @@
     "semantic_hash": "00249eb61b3964970dea7db2a513a78e"
   },
   "AGENTS.md": {
-    "mtime": 1796567583.0355532,
-    "seen": 1797014180.2321682,
-    "ast_hash": "fd51f51fefbb970c25db60c25891a73c",
-    "semantic_hash": "fd51f51fefbb970c25db60c25891a73c"
+    "mtime": 1797037280.0472436,
+    "seen": 1797037422.7791638,
+    "ast_hash": "1795d8e444ab794c6bca06e73d3525d5",
+    "semantic_hash": "1795d8e444ab794c6bca06e73d3525d5"
   },
   "Bang_Chuan_Ngheo_FPL_2026.md": {
     "mtime": 1790345849.181775,
@@ -1056,12 +1056,6 @@
     "ast_hash": "651009f084c80b13113bf34d2bf3f346",
     "semantic_hash": "651009f084c80b13113bf34d2bf3f346"
   },
-  "graphify-out/converted/GWSW_Training_Video_Lan_Nguyen_transcript.md": {
-    "mtime": 1797013588.2266521,
-    "seen": 1797014180.2321682,
-    "ast_hash": "f16598196150b86fd079e0e9e84ac0c1",
-    "semantic_hash": "f16598196150b86fd079e0e9e84ac0c1"
-  },
   "H\u1ee3p \u0111\u1ed3ng lao \u0111\u1ed9ng/Hop Dong Lao Dong 01-2026-HDLD-TBR - Truong Chi Trung.pdf": {
     "mtime": 1795086041.8850026,
     "seen": 1797014180.2321682,
@@ -1086,22 +1080,22 @@
     "ast_hash": "6855c3c4198a7aa986f94320d04d60b9",
     "semantic_hash": "6855c3c4198a7aa986f94320d04d60b9"
   },
-  "B\u1ea3n ghi m\u1edbi.m4a": {
-    "mtime": 1794329998.6633615,
-    "seen": 1794742493.544018,
-    "ast_hash": "6347737d86bcd4f6ba86f2f7d022e853",
-    "semantic_hash": "6347737d86bcd4f6ba86f2f7d022e853"
-  },
-  "copy_ad798b6f-0cae-4d1d-b551-324992c6dce0 (1).mov": {
-    "mtime": 1797007176.6096952,
-    "seen": 1797014180.2331681,
-    "ast_hash": "d46091f4febf3387d0708035a0860f4d",
-    "semantic_hash": "d46091f4febf3387d0708035a0860f4d"
-  },
   "meeting 11.19.2026.m4a": {
     "mtime": 1795106260.2277677,
     "seen": 1797014180.2331681,
     "ast_hash": "8797584817238384e94e31fe4b8cf50c",
     "semantic_hash": "8797584817238384e94e31fe4b8cf50c"
+  },
+  "Quy Tr\u00ecnh/RingCentral_Summaries/Daily_Summary_2026-12-11.md": {
+    "mtime": 1797037280.1693187,
+    "seen": 1797037422.7791638,
+    "ast_hash": "7a6719a5e9599e3ec4910aba8486c31a",
+    "semantic_hash": "7a6719a5e9599e3ec4910aba8486c31a"
+  },
+  "B\u1ea3n ghi m\u1edbi.m4a": {
+    "mtime": 1794329998.6633615,
+    "seen": 1794742493.544018,
+    "ast_hash": "6347737d86bcd4f6ba86f2f7d022e853",
+    "semantic_hash": "6347737d86bcd4f6ba86f2f7d022e853"
   }
 }

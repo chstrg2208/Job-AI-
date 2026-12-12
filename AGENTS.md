@@ -930,6 +930,40 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 ### 3. Lưu ý Payment cho hồ sơ `enrolled 01/01/27 - no upload` (`Wendy Võ` - 05/12 `21:59 US`):
 * Đối với các hồ sơ **`enrolled 01/01/27 - no upload`**, nếu thông tin thanh toán (payment) bị sai thì Team không thể xử lý thanh toán được $\rightarrow$ Agent/Support phải kiểm tra và cập nhật lại thông tin thanh toán chuẩn xác ngay để tránh trễ hạn thanh toán.
 
+---
+
+## 🚨 XXXIX. QUY ĐỊNH GỌI MKP/HÃNG, CẤM XIN ACA ACCOUNT, BÀN GIAO NGHỈ VIỆC & CHIẾN DỊCH CHỐT MÙA 12/2026 (CHỈ ĐẠO 06–11/12/2026)
+
+### 1. Quy định Chính thức Gọi Marketplace & Hãng Bảo hiểm (`HR Keane Duong`, `Phong Nguyễn`, `Kath Võ` - 10–11/12/2026):
+* **Tư cách gọi điện (File `QUY ĐỊNH GỌI MARKETPLACE VÀ HÃNG BẢO HIỂM (VN-ENG).pdf`):**
+  1. Tất cả các cuộc gọi đến **Marketplace (MKP)** hỗ trợ khách hàng, nhân viên TBR **chỉ được tham gia với tư cách Broker/Agent** (tuyệt đối không mạo danh khách hàng).
+  2. Khi cần thiết hoặc khi MKP / Carrier-Agency yêu cầu, **khách hàng bắt buộc phải có mặt trong cuộc gọi 3-way**.
+* **Cấm Support chủ động xin tài khoản ACA của khách mới (`Phong Nguyễn` 10/12):** Việc Support chủ động yêu cầu khách mới cung cấp thông tin tài khoản ACA cho TBR là **vi phạm nguyên tắc tuân thủ của CMS**. Việc kéo NPN / đổi AOR từ ngoài về TBR được giao lại cho **chính Agent và khách hàng thực hiện**. *(Trường hợp khách/Agent tự nguyện cung cấp không nằm trong quy định công khai này).*
+* **Phân biệt đổi AOR bang thường vs Bang đặc biệt (`Andy Võ` & `Wendy Võ` 10/12):**
+  * **Bang thường (FFM):** Tài khoản ACA **không cho add AOR mới** (chỉ cho xóa AOR đang có; muốn add AOR phải thao tác qua HealthSherpa).
+  * **Bang đặc biệt (Special States):** Có thể đổi AOR qua tài khoản ACA của bang; hoặc chuyển NPN trực tiếp trên cổng broker trong cùng AP agency (xem video `Transfer client special state.mp4` của Wendy Võ).
+* **Phạm vi thực tế (`Kath Võ` 11/12):** Văn bản ban hành cho giai đoạn cao điểm enroll tập trung chủ yếu vào **gọi MKP, tài khoản ACA và gọi hãng đổi AOR** (sẽ có hướng dẫn cụ thể hơn cho nghiệp vụ claim bill / check payment).
+
+### 2. Nghiệp vụ Bang Đặc Biệt, Thẻ Xanh I-797, MBI Cũ, Select Health UT & Presidio Auto-Renew (06–11/12/2026):
+* **Lỗi Medicaid Review ở Bang đặc biệt khi Auto-Renew (`Wendy Võ` 06/12):** Do app auto-renew ghi nhận ngày deny Medicaid đã quá hạn nên các thành viên bị gắn `Potentially Medicaid Eligibility` không quote/apply được:
+  1. Khi submit ERN, **KHÔNG cho phép auto-renew** các hồ sơ có deny Medicaid.
+  2. Hồ sơ có thành viên bị verify Medicaid $\rightarrow$ **tách group, chọn plan riêng** để tránh mất subsidy kéo theo cho các thành viên khác.
+* **Thẻ xanh hết hạn + Giấy gia hạn I-797 tại Georgia (`Kath Võ`, `Cristy Trịnh`, `Andy Võ` 09/12):** Bang đặc biệt (như GA) vẫn enroll được nhưng phải điền **số thẻ xanh hết hạn + nộp kèm I-797** để bang verify (bang thường như TX điền thông tin thẻ xanh hết hạn hệ thống tự cho qua).
+* **Miễn phí `$150` hãng Select Health tại Utah (`Quỳnh Ngọc Nguyễn` 08/12):** CEO Phúc Trịnh duyệt **free phí `$150`** cho hãng Select Health ở UT (có deal không thu phí khách).
+* **Tra cứu thẻ Medicare MBI cũ 10 số (`Tân Đặng`, `Quỳnh Ngọc Nguyễn`, `Tâm Phan` 10/12):** Hệ thống hiện dùng MBI 11 ký tự; nếu khách chỉ có thẻ cũ 10 số $\rightarrow$ lên **portal UHC chat xin số MBI mới** (bắt buộc phải có **SSN** của khách).
+* **Cơ chế Auto-Renew & Giá Presidio 1099 (`Tâm Phan` 11/12 & `presidiocare.com`):** Presidio là gói **Guaranteed Renewable** (tự động gia hạn liên tục như Dental, còn đóng tiền là còn chạy — không hủy đi đơn mới kẻo reset 12 tháng chờ bệnh nền và mất Balance Rollover). Giữ nguyên giá cố định trong **12 tháng đầu (12-Month Rate Guarantee)** tính từ ngày hiệu lực; sau 12 tháng giá có thể điều chỉnh theo bậc tuổi hoặc bảng giá nhóm (hãng báo trước 60 ngày).
+
+### 3. Kỷ luật Bàn giao Nghỉ việc, Tồn đọng Payment/Confirm & Lịch Lễ Giáng Sinh (06–11/12/2026):
+* **Quy định bàn giao khi nghỉ việc (`Karen Nguyen HR` 08/12, `CEO Phúc Trịnh` & `Tâm Phan` 09/12):** Ban hành 2 văn bản chuẩn (*Quy định bàn giao* & *Mẫu biên bản bàn giao*). Nhân viên tự ý nghỉ ngang không bàn giao sẽ **không được cho đăng nhập lại hệ thống**, khóa toàn bộ access ngay lập tức và **không nhận kỳ lương cuối (last paycheck)**.
+* **Chấn chỉnh Payment, Cancel Autopay & Backlog Chốt Mùa (06–11/12):**
+  * **2,200+ ticket December Payment & Cancel Autopay (`Wendy Võ` 06/12, `Phong Nguyễn` 11/12):** Hạn chót xử lý trước **`14/12/2026`** (vì `15/12` hãng bắt đầu rút autopay). Kiểm soát chặt 3 lỗi Support: chuyển Done không có proof, proof sai/đặt tên sai, không phân biệt được cần cancel hay không.
+  * **1,700+ deal `Need 1st Payment` & 662 `Waiting for Document` (`Tâm Phan` & `Phong Nguyễn` 10/12):** Portal hãng đã có dữ liệu khách $\rightarrow$ Manager đôn đốc Support đóng 1st Payment hằng ngày để plan kịp active.
+  * **Các mốc Deadline gấp giữa tháng 12 (`Phong Nguyễn` 11/12):**
+    * **`13/12/2026`:** 132 deals `Need Client to Confirm` (80% team Linda, 20% gồm Tiger Truong, Quỳnh, Tâm, Cristy, Helen, Andy) — xác nhận rõ **TBR hay Agent** chịu trách nhiệm lấy xác nhận.
+    * **`14/12/2026`:** 197 deals `Need to Quote` của TBR (chuyển RTE) và 79 deals Hà Tô (team Andy) hoàn tất Enroll + 1st Payment.
+* **Lịch nghỉ Giáng Sinh & Tiệc công ty (`Keane Duong HR` 11/12):** Nghỉ lễ hưởng lương Thứ 6 **`25/12/2026`**, làm lại **`26/12/2026`**; tiệc TP.HCM & Nha Trang ngày `25/12` (đăng ký trước **`13/12/2026`**, tự túc di chuyển).
+
+
 
 
 
