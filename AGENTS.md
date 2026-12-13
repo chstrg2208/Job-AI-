@@ -6,6 +6,11 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 > 1. **Đầu mỗi phiên làm việc / trước khi trả lời:** AI **BẮT BUỘC tự động chạy git pull --rebase origin main** để kéo toàn bộ cập nhật mới nhất từ Đám mây (Cloud) hoặc máy khác về.
 > 2. **Sau mỗi phiên làm việc / sau khi xử lý:** AI **BẮT BUỘC tự động chạy git add -A, git commit và git push origin main** toàn bộ lên GitHub repository để đẩy sang môi trường còn lại mà không cần đợi nhắc.
 
+> 📋 **QUY TẮC LÀM NHANH CONSENT & SOA TRÊN PANDADOC (Skill `.agents/skills/tbr-pandadoc-consent-soa/`):**
+> * **Consent Form (ACA):** Bắt buộc kiểm tra đủ **Tên + Số điện thoại + Email** (của khách) + **Mẫu Consent / Agent** trước khi tạo.
+> * **SOA Medicare (MED-136):** Bắt buộc kiểm tra đủ **Tên + Số điện thoại + Địa chỉ + Tên Plan (PPO/HMO/PDP...)** trước khi tạo.
+> * ⚠️ **Nếu thiếu bất kỳ thông tin nào ở trên $\rightarrow$ DỪNG LẠI NHẮC TIGER TRUONG BỔ SUNG NGAY trước khi xuất link PandaDoc.** Khi làm lại/sửa bản mới phải **Archive hủy link cũ**.
+
 
 ---
 
