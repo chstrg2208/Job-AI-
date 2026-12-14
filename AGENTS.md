@@ -968,6 +968,37 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
     * **`14/12/2026`:** 197 deals `Need to Quote` của TBR (chuyển RTE) và 79 deals Hà Tô (team Andy) hoàn tất Enroll + 1st Payment.
 * **Lịch nghỉ Giáng Sinh & Tiệc công ty (`Keane Duong HR` 11/12):** Nghỉ lễ hưởng lương Thứ 6 **`25/12/2026`**, làm lại **`26/12/2026`**; tiệc TP.HCM & Nha Trang ngày `25/12` (đăng ký trước **`13/12/2026`**, tự túc di chuyển).
 
+---
+
+## 🚨 XL. QUY ĐỊNH TẠO & BÀN GIAO ACA, GIA HẠN DEADLINE BANG ĐẶC BIỆT (IL/GA) & KỶ LUẬT 1,894 DEALS 1ST PAYMENT / 1,100+ CANCEL AUTOPAY (CHỈ ĐẠO CEO PHÚC TRỊNH, PHONG NGUYỄN, WENDY VÕ & TÂM PHAN 13–14/12/2026)
+
+### 1. Quy trình tạo, xác nhận & bàn giao tài khoản ACA cho khách hàng (`CEO Phúc Trịnh` & `Phong Nguyễn` 13/12/2026):
+* **Nguyên tắc xác nhận & lưu bằng chứng (`Phong Nguyễn` `08:32, 08:39 & 14:05 US`):**
+  * Khách hàng / Agent tự tạo ACA. Mọi việc liên quan đến hồ sơ ACA của khách (bao gồm tạo mới hoặc xử lý trên ACA) **phải được thông báo đến khách hàng và có xác nhận yêu cầu TBR hỗ trợ**, đồng thời **cập nhật bằng chứng vào WorkSpace theo hướng dẫn của Admin và IT Team**.
+  * **Linh động sát deadline Bang Đặc Biệt:** Có thể linh động xử lý trước đối với các deal Agent đã chuyển giao thông tin, nhưng **nhất định khách hàng phải được TBR thông báo và xác nhận yêu cầu hỗ trợ trước ngày `01/01/2027`**.
+  * **Bang Đặc Biệt đã có ACA (`Sean Ngo` & `Phong Nguyễn`):** Nếu khách đã có tài khoản ACA ở bang đặc biệt thì không hỗ trợ tạo lại được nữa — bắt buộc thu thập thông tin ACA từ khách hoặc nhờ khách tự chuyển AOR sang công ty.
+* **Cơ chế hỗ trợ tạo ACA & Form bàn giao (`CEO Phúc Trịnh` `11:36 & 11:46 US`):**
+  1. **Không để hồ sơ treo khi yêu cầu khách tự tạo:** Khi request khách tự tạo ACA rồi gửi thông tin, Support/Agent phải **hướng dẫn cơ bản cho khách cách tạo và đường dẫn vào đâu để tạo**; nếu khách cần hỗ trợ, khách cung cấp **email và code** khi khởi tạo cùng nhân viên.
+  2. **Căn cứ pháp lý từ Consent Form CMS (`11:46 US`):** **Mẫu Consent của CMS đã có đầy đủ điều kiện khách cho phép sử dụng thông tin hỗ trợ quá trình đăng ký**, nên TBR **có thể hỗ trợ tạo ACA ngay khi khách yêu cầu**. **Không cần tạo thêm form phụ** (vừa phức tạp quy trình vừa không được CMS công nhận).
+  3. **Bàn giao minh bạch sau khi tạo xong:** Sau khi tạo xong tài khoản ACA, công ty sẽ gửi **Form bàn giao thông tin ACA đến khách hàng** để chuyển giao toàn bộ thông tin, chứng minh TBR không giữ/quản lý account ACA mà đã trả về cho khách hàng quản lý đúng quy định CMS.
+
+### 2. Gia hạn Deadline Bang Đặc Biệt (IL & GA), 430 Deals Pending & Cập nhật `Selling State` (`CEO Phúc Trịnh`, `Wendy Võ`, `Phong Nguyễn` & `Tâm Phan` 13/12/2026):
+* **Điều chỉnh Deadline các Bang Đặc Biệt (`Wendy Võ` `15:27 US`, `Andy Võ` `11:53 US`, `Phong Nguyễn` `14:48 US`):**
+  * **Illinois (`IL`):** Gia hạn deadline đến **`31/12/2026`** *(do web MKP Illinois bảo trì/down từ thứ 6)*.
+  * **Georgia (`GA`):** Gia hạn deadline đến **`22/12/2026`**.
+  * **Các bang đặc biệt còn lại giữ nguyên deadline `15/12/2026`:** **`ID, CT, KY, ME, PA, MN, CO, NY`** *(ngoại trừ các deal có SEP)*.
+* **430 Deals chưa chuyển `RTE` ở Bang Đặc Biệt (`CEO Phúc Trịnh` `11:52 US`, `Phong Nguyễn` `11:25 & 14:05 US`):** Manager rà soát các deal pending theo tên Support + Agent + Bang Đặc Biệt để chốt chuyển Admin xử lý kịp deadline `15/12` (Manager nào làm được bang đặc biệt thì phối hợp làm cùng Team Admin).
+* **Ưu tiên dò `Selling State` cho 195 deals `no value` (`Wendy Võ` `15:27–15:28 US` & `Tâm Phan` `15:57 US`):** Có **195 deals** có enroll address ở bang đặc biệt nhưng chưa có `Selling State` (`no value`). **Của Team nào thì Team đó chủ động vào check và update `Selling State` trước luôn** (không đợi đến khi chuyển deal mới làm) để phân loại kịp deadline. *(Tồn chưa cập nhật Deal Stage theo Team: Tân 66, Cristy 34, Quỳnh 34, Kassie 26, Helen 14, Tiger 10, Linda 6, Andy 4, Tâm 1)*.
+
+### 3. Kỷ luật `1,894` Deals `Need 1st Payment` & `1,100+` Ticket `Cancel Autopay` (`CEO Phúc Trịnh`, `Phong Nguyễn` & `Wendy Võ` 13/12/2026):
+* **1,894 Deals `Need 1st Payment` (`Phong Nguyễn` `11:25 & 14:05 US`):** Support có tên trong danh sách bắt buộc xử lý hoàn tất theo yêu cầu của **CEO Phúc Trịnh** để các plan đã Enrolled kịp **Active `01/01/2027`**; không hoàn thành đúng hạn sẽ bị **xử lý kỷ luật theo yêu cầu của CEO Phúc Trịnh**.
+* **Hơn 1,100 Ticket `Cancel Autopay` & `Check Dec Payment` (`Wendy Võ` `Customer Service Team` `16:56 US`):** Support phải kiểm tra và xử lý dứt điểm trước hạn **`14/12/2026`** (đặc biệt các ticket chưa xử lý hoặc close không có note/result tại 2 status: **`Need check Dec payment + cancel autopay`** và **`Dec payment done + need Cancel autopay`**), vì ngày **`15/12`** các hãng như **Ambetter, CHC, Jefferson HP...** bắt đầu rút autopay.
+
+### 4. Lưu ý quản lý Contact Vợ chồng & Điều kiện Di trú (`CEO Phúc Trịnh` & `Wendy Võ` 13/12/2026):
+* **2 vợ chồng chung 1 Contact (`CEO Phúc Trịnh` `13:37 US`):** Trong nhóm `Support Agent– Ms Quyen Le`, CEO Phúc Trịnh nhắc: **2 vợ chồng thì để chung 1 Contact trên CRM, không tách tạo 2 Contact riêng** *(áp dụng cho hồ sơ Obamacare/gia đình chung app; phân biệt với quy tắc Medicare 2027 mỗi case mở riêng 1 Contact để clone đúng pipeline)*.
+* **Điều kiện hồ sơ bang mới (CO) chưa có SSN (`Wendy Võ` `23:18 US`):** Khách chưa có thẻ xanh, chưa có SSN thì phải bổ sung đủ thông tin di trú hợp pháp (**số I-94, Alien Number và ngày xác nhận tình trạng di trú hợp pháp**); nếu không có thì không thể enroll hoặc enroll sẽ không được trợ cấp.
+
+
 
 
 
