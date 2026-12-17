@@ -1015,6 +1015,7 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 
 ### 1. Ambetter Health — Amazon Prime miễn phí (`Hao Hua` hỏi, `Tâm Phan` xác nhận 17/12/2026; tài liệu chính thức Ambetter `AMB26-BK-C-00042`):
 * **Không phải tự nhiên được free:** Chủ hồ sơ (**primary member**) phải có plan **Active**, đăng nhập **Ambetter Member Portal → My Health Connect → ô Amazon Prime (Rewards & Perks)**, chấp nhận Terms & Conditions và **hoàn thành hoạt động sức khỏe (wellness activity)** (theo `Tâm Phan`: đi check-up / khám bệnh) thì mới nhận **link kích hoạt cá nhân**.
+* **Cơ chế "free" (`Tâm Phan` bổ sung 17/12/2026 `10:39`):** Ambetter **trả lại reward bằng đúng số tiền khách phải trả cho phí member Prime**, tức Prime không tự nhiên miễn phí mà được Ambetter bù lại qua Rewards sau khi khách hoàn thành hoạt động. Khi tư vấn không hứa "tặng Prime", chỉ nói "được hoàn lại bằng reward nếu hoàn thành hoạt động sức khỏe".
 * **Khách tự sign up bằng tài khoản Amazon của chính khách.** TBR **chỉ hướng dẫn các bước**, **không đăng nhập hộ**, không giữ mật khẩu Ambetter/Amazon của khách.
 * **Khách đã có Prime sẵn:** không cần hủy; kích hoạt bằng cùng tài khoản Amazon, Amazon **tự hoàn tiền** phần chưa dùng, lịch sử mua hàng giữ nguyên.
 * **Giới hạn:** 1 Prime / hộ (dependents không có Prime riêng, có thể chia sẻ qua Amazon Family); **không áp dụng tại CA và NY**; Prime cấp theo tháng và **mất khi hết coverage** (quay về tài khoản/phương thức thanh toán cũ nếu trước đó có).
