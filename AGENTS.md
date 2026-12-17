@@ -1007,3 +1007,32 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 
 
 
+
+
+---
+
+## 🚨 XLI. AMBETTER NO-COST AMAZON PRIME, GIA HẠN DEADLINE CMS 2027, BẢO HIỂM DU LỊCH (TME/IMG) & MINNESOTACARE RENEW (CẬP NHẬT 15–17/12/2026)
+
+### 1. Ambetter Health — Amazon Prime miễn phí (`Hao Hua` hỏi, `Tâm Phan` xác nhận 17/12/2026; tài liệu chính thức Ambetter `AMB26-BK-C-00042`):
+* **Không phải tự nhiên được free:** Chủ hồ sơ (**primary member**) phải có plan **Active**, đăng nhập **Ambetter Member Portal → My Health Connect → ô Amazon Prime (Rewards & Perks)**, chấp nhận Terms & Conditions và **hoàn thành hoạt động sức khỏe (wellness activity)** (theo `Tâm Phan`: đi check-up / khám bệnh) thì mới nhận **link kích hoạt cá nhân**.
+* **Khách tự sign up bằng tài khoản Amazon của chính khách.** TBR **chỉ hướng dẫn các bước**, **không đăng nhập hộ**, không giữ mật khẩu Ambetter/Amazon của khách.
+* **Khách đã có Prime sẵn:** không cần hủy; kích hoạt bằng cùng tài khoản Amazon, Amazon **tự hoàn tiền** phần chưa dùng, lịch sử mua hàng giữ nguyên.
+* **Giới hạn:** 1 Prime / hộ (dependents không có Prime riêng, có thể chia sẻ qua Amazon Family); **không áp dụng tại CA và NY**; Prime cấp theo tháng và **mất khi hết coverage** (quay về tài khoản/phương thức thanh toán cũ nếu trước đó có).
+* **2026 → 2027:** khách đã làm hoạt động trong 2026 và giữ plan liên tục sang 2027 thì **không phải làm lại**. Lỗi khi tạo/kích hoạt Amazon: khách gọi Amazon `1-888-280-4331` (24/7) và nói Prime qua Ambetter.
+
+### 2. CMS gia hạn deadline Open Enrollment 2027 (sàn HealthCare.gov, 16/12/2026):
+* Chọn/enroll plan **trước `22/12/2026`** (đến **5:00 AM EST ngày `23/12/2026`**) → hiệu lực **`01/01/2027`**.
+* Chọn/enroll plan **trước `31/01/2027`** (đến **5:00 AM EST ngày `01/02/2027`**) → hiệu lực **`01/02/2027`**.
+* Khách 2026 không chủ động chọn plan trước `22/12/2026` sẽ bị **tự động re-enroll** hiệu lực `01/01/2027`.
+* **Chỉ áp dụng cho các bang dùng HealthCare.gov.** Các bang sàn riêng (GA, CA, VA, PA, NY...) vẫn theo deadline riêng của từng bang (xem mục XL).
+
+### 3. Bảo hiểm du lịch Mỹ → Việt Nam (case `HUONG (CHI + PHUONG : TRAVEL INS)`, 16/12/2026):
+* **Công ty chỉ có cổng quote IMG** (Anh Phúc báo có thêm cổng TME qua chị Quyên; `Tâm Phan`: **được quote TME trước nhưng phải set up portal khi enroll**).
+* **TME Travel Insurance** (`tmetravelinsurance.polmaker.com`): chỉ bán cho **cư dân Mỹ**; form bắt buộc `Trip Cost` > $0; 3 hạng **Choice / Preferred / Elite** (hủy chuyến tối đa $10k / $50k / $100k; y tế $25k / $50k / $100k; di tản $100k / $250k / $500k).
+* **IMG** (cư dân Oregon, Mỹ → Vietnam, Trip Cost $1,000): `iTravelInsured SE` ≈ **$56.39** (Medical $250k, Evac $500k, có hủy/gián đoạn chuyến), `Choice Departure` ≈ **$28.93** (thuần y tế $100k + Evac $500k, không hủy vé). `Patriot Plus` / `Visitors` là gói **chiều ngược lại** (người nước ngoài sang Mỹ) → báo không đủ điều kiện với cư dân Mỹ.
+* **Quote theo từng người, ngày bay khác nhau thì tách đơn riêng.** Ô `Date of Initial Trip Deposit` là **ngày xuất vé**, không phải ngày sinh.
+
+### 4. MinnesotaCare (MN) — renew tháng 1/2027 (case `Duy Thanh Pham`, 15–17/12/2026):
+* Tổng đài DHS `1-800-657-3672`: bấm `1` (current case) → muốn gặp người thật bấm `3` (**DHS contact center**); lần đầu gọi 15/12 (hạn chót) bị báo **quá tải (maximum capacity)**; 17/12 gọi được và được chuyển sang **đội MinnesotaCare**.
+* Kết quả: DHS gửi **renewal packet từ tháng 10 nhưng chưa nhận lại form** → coverage **kết thúc cuối tháng 12/2026**. DHS **gửi lại renewal form qua bưu điện**; khách điền và gửi lại để xử lý cho 2027. Trang tham khảo: `mn.gov/dhs`.
+* **Luôn xin tên Rep + Reference Number** cuối mỗi cuộc gọi và ghi vào Deal/Ticket CRM.
