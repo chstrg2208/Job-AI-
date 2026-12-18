@@ -654,6 +654,7 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 3. **Quy tắc Timeline Tháng 12 (Bảo toàn Bonus mùa):**
    * ⏰ **Hồ sơ Work Permit BẮT BUỘC ĐỢI ĐẾN THÁNG 12 MỚI GHI DANH (Không enroll trong tháng 11).**
    * **Ý nghĩa:** Đảm bảo hồ sơ Active đủ trọn vẹn **3 tháng đầu năm (Tháng 1, 2, 3/2027)**. Dù sau 3 tháng nếu buộc phải Cancel plan thì **Agent và Công ty vẫn nhận đủ tiền Bonus mùa**, tránh bị thu hồi (clawback) hoa hồng.
+> ⚠️ **Cập nhật ưu tiên & rủi ro (17–18/12/2026 — Tâm Phan & Quỳnh Ngọc Nguyễn):** Tập trung xử lý hết hồ sơ **Thẻ Xanh & Quốc Tịch trước**, hồ sơ **Work Permit làm sau**. Không enroll nếu không có Subsidy; nếu có Subsidy phải upload WP cho MKP verify và follow up sát để tránh bị cắt Sub gây nợ thuế IRS (chi tiết xem mục **XLII**).
 
 ---
 
@@ -1037,3 +1038,24 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 * Tổng đài DHS `1-800-657-3672`: bấm `1` (current case) → muốn gặp người thật bấm `3` (**DHS contact center**); lần đầu gọi 15/12 (hạn chót) bị báo **quá tải (maximum capacity)**; 17/12 gọi được và được chuyển sang **đội MinnesotaCare**.
 * Kết quả: DHS gửi **renewal packet từ tháng 10 nhưng chưa nhận lại form** → coverage **kết thúc cuối tháng 12/2026**. DHS **gửi lại renewal form qua bưu điện**; khách điền và gửi lại để xử lý cho 2027. Trang tham khảo: `mn.gov/dhs`.
 * **Luôn xin tên Rep + Reference Number** cuối mỗi cuộc gọi và ghi vào Deal/Ticket CRM.
+
+---
+
+## 🚨 XLII. CẬP NHẬT NGHIỆP VỤ WORK PERMIT (WP), CHUYỂN AGENT MEDICARE & BÀN GIAO DEAL GIỮA TEAM (CHỈ ĐẠO TÂM PHAN, QUỲNH NGỌC NGUYỄN, PHONG NGUYỄN, WENDY VÕ & CEO PHÚC TRỊNH 17–18/12/2026)
+
+### 1. Thứ tự ưu tiên & Quy chuẩn xử lý Hồ sơ Work Permit (WP) OB2027 (`Tâm Phan` & `Quỳnh Ngọc Nguyễn` - `group manager support+Wendy` 17/12 `17:21–19:03 US`):
+* **Thứ tự ưu tiên bắt buộc (`Tâm Phan` `19:01 US`):** Các team **tập trung xử lý hết những case đầy đủ giấy tờ hợp lệ (Thẻ Xanh và Quốc Tịch) TRƯỚC**, các case **Work Permit (WP) làm SAU**.
+* **Điều kiện Subsidy & Quy trình theo dõi (`Tâm Phan` `17:22–17:24 & 19:03 US`, `Quỳnh Ngọc Nguyễn` `17:36 US`):**
+  1. **Không có Subsidy:** Khi đi hồ sơ mà hệ thống **không cho Subsidy** thì **KHÔNG làm được** (vì khách sẽ phải đóng full price).
+  2. **Có Subsidy:** Đi WP nếu hệ thống vẫn cho Subsidy thì **upload Work Permit cho Marketplace verify** để theo dõi kết quả (`Quỳnh Ngọc Nguyễn`), đồng thời **bắt buộc phải Follow Up sát sao** (`Tâm Phan`).
+  3. **Cảnh báo rủi ro Nợ Thuế (Clawback):** Nếu sau vài tháng không upload được giấy tờ theo yêu cầu hoặc Marketplace không chịu WP khi verify dẫn đến **cắt Subsidy**, khách buộc phải **(a) trả full price** hoặc **(b) Cancel**, đồng thời **vẫn bị Nợ Thuế (IRS truy thu subsidy) cho những tháng đã nhận trợ cấp**.
+
+### 2. Quy tắc giữ khách Medicare khi bị Agent khác nộp đè & Rà soát Deal Lost (`Tâm Phan` 17/12):
+* **Medicare KHÔNG chuyển Agent qua tổng đài hãng (`Tâm Phan` - `Support Agent– Ms Quyen Le` `14:24 & 14:59 US`):** Khách Medicare (như UHC) không thể gọi lên hãng để cập nhật/đổi lại Agent.
+  * **Phương án xử lý giữ khách (ví dụ từ UHC về lại Wellpoint → UHC Y1):** Có thể gọi **drop (hủy) UHC** để khách quay về lại **Wellpoint** với mình trong **tháng 1**, sau đó **tháng 2 enroll lại** cho khách vào plan **UHC Y1** (nếu phù hợp điều kiện chuyển đổi của khách).
+* **Rà soát Deal bị Lost (`Tâm Phan` - `group manager support+Wendy` `10:17 US`):** Các Team kiểm tra rà soát xem có khách nào của Team mình bị lost để note lại kịp thời với Agent.
+
+### 3. Quy trình chuyển giao Deal khi Agent có việc gia đình chuyển sang Team khác (`Phong Nguyễn` theo chỉ đạo `CEO Phúc Trịnh`, `Wendy Võ` & `Cristy Trịnh` - `Manager Team` 17/12 `19:16–20:02 US`):
+* Khi Agent tạm ngưng/có việc gia đình và chuyển danh sách khách sang Agent thuộc Team khác (ví dụ case Trinity Tran team Quỳnh Ngọc Nguyễn chuyển cho Ha Tu Trinh Dinh team Cristy Trịnh theo chỉ đạo của CEO Phúc Trịnh):
+  1. **Admin và Team IT** hỗ trợ chuyển quyền **`Deal Owner`** trong danh sách về Agent nhận mới để có quyền truy cập và xử lý như khách của mình.
+  2. **Kiểm tra trạng thái AUT / Quote / Enrolled** trước khi chuyển, và **Manager tiếp nhận phải làm việc thống nhất với `Wendy Võ` trước khi cho Support tiến hành data lại** (tạo contact mới / add company / move deal lost bên agent cũ).

@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-14 07:35:00*
+*Cập nhật tự động lúc: 2026-12-18 08:03:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1888,6 +1888,28 @@
 > 4. **Lưu ý Quản lý Contact Vợ chồng & Hồ sơ Di trú thiếu SSN (`CEO Phúc Trịnh` & `Wendy Võ` - 13/12/2026):**
 >    - **2 vợ chồng chung 1 Contact (`CEO Phúc Trịnh` `13:37 US`):** Trong nhóm Quyên Lê, CEO Phúc Trịnh nhắc **2 vợ chồng thì để chung 1 Contact trên CRM, không tạo 2 Contact riêng**.
 >    - **Hồ sơ chưa có SSN / Thẻ xanh (`Wendy Võ` `23:18 US`):** Cần bổ sung đủ **I-94, Alien Number và ngày xác nhận tình trạng di trú hợp pháp**; thiếu thông tin di trú hợp pháp thì không thể enroll hoặc enroll không được trợ cấp.
+
+---
+
+### 8️⃣2️⃣ CẬP NHẬT WORK PERMIT (WP) OB2027, CHUYỂN AGENT MEDICARE & QUY TRÌNH BÀN GIAO DEAL GIỮA TEAM (CHỈ ĐẠO TÂM PHAN, QUỲNH NGỌC NGUYỄN, PHONG NGUYỄN, WENDY VÕ & CEO PHÚC TRỊNH - 17 - 18/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `group manager support+Wendy` & `Support Agent– Ms Quyen Le`:**
+>
+> 1. **Thứ tự ưu tiên & Cảnh báo rủi ro Hồ sơ Work Permit (WP) OB2027 (`Tâm Phan` & `Quỳnh Ngọc Nguyễn` - `group manager support+Wendy` 17/12 `17:21–19:03 US`):**
+>    - **Ưu tiên xử lý (`Tâm Phan` `19:01 US`):** Các case **Work Permit (WP) sẽ làm sau**; toàn Team **tập trung xử lý hết các case đầy đủ giấy tờ hợp lệ (Thẻ xanh và Quốc tịch) trước**.
+>    - **Điều kiện Subsidy (`Tâm Phan` `17:22–17:24 US` & `Quỳnh Ngọc Nguyễn` `17:36 US`):**
+>      * Nếu đi hồ sơ mà hệ thống **không cho Subsidy (không có sub)** thì **không làm được** (do khách phải đóng full price).
+>      * Nếu hệ thống **vẫn cho Subsidy** (`Quỳnh Ngọc Nguyễn`: đi WP vẫn có sub và **upload WP cho Marketplace verify** để xem kết quả): bắt buộc phải **follow up sát sao**.
+>    - **Cảnh báo Nợ Thuế (`Tâm Phan` `17:24 & 19:03 US`):** Khi không upload được giấy tờ theo yêu cầu hoặc Marketplace không chịu Work Permit rồi **cắt Sub sau vài tháng**, khách buộc phải **trả full price** hoặc **Cancel**, đồng thời **bị Nợ Thuế (truy thu subsidy) cho những tháng đã nhận Sub đó**.
+>
+> 2. **Quy tắc giữ khách Medicare khi bị nộp đè & Rà soát Deal Lost (`Tâm Phan` - 17/12 `10:17 & 14:24–14:59 US`):**
+>    - **Medicare không chuyển Agent qua tổng đài (`Tâm Phan` `14:24 US`):** Khách Medicare (như UHC) không chuyển Agent được khi gọi lên hãng.
+>    - **Phương án giữ khách quay về (`Tâm Phan` `14:59 US`):** Nếu muốn giữ khách (ví dụ từ UHC về lại Wellpoint → UHC Y1), gọi **drop UHC** để khách trở về lại **Wellpoint** với mình trong **tháng 1**, rồi **tháng 2 enroll lại** cho khách vào plan **UHC Y1**.
+>    - **Rà soát Deal bị Lost (`Tâm Phan` `10:17 US`):** Các Team kiểm tra xem có khách nào của Team mình bị lost để note lại với Agent.
+>
+> 3. **Quy trình chuyển giao Deal khi Agent chuyển Team (`Phong Nguyễn` theo chỉ đạo `CEO Phúc Trịnh`, `Wendy Võ` & `Cristy Trịnh` - `Manager Team` 17/12 `19:16–20:02 US`):**
+>    - Trường hợp Agent có việc gia đình và chuyển khách sang Agent thuộc Team khác (ví dụ Trinity Tran team Quỳnh Ngọc Nguyễn chuyển cho Ha Tu Trinh Dinh team Cristy Trịnh theo chỉ đạo của CEO Phúc Trịnh):
+>      * **Team Admin & IT** hỗ trợ chuyển **`Deal Owner`** trong danh sách về cho Agent nhận mới để có quyền truy cập và giải quyết như khách của mình.
+>      * **Làm việc trước với `Wendy Võ` (`20:02 US`):** Manager tiếp nhận phải **trao đổi thống nhất với `Wendy Võ` trước khi cho Support chuyển/data lại** (tạo contact mới / add company / move deal lost bên agent cũ sau khi confirm trạng thái AUT, quote, enrolled).
 
 
 

@@ -1,10 +1,10 @@
-# 📌 BÁO CÁO TỔNG QUAN RINGCENTRAL (24H LIÊN TỤC) — 14/12/2026
+# 📌 BÁO CÁO TỔNG QUAN RINGCENTRAL (24H LIÊN TỤC) — 18/12/2026
 
 > 🕒 **Khung giờ quét 24h liên tục:**
-> - **Giờ Mỹ (CT):** `13/12/2026 08:30 → 14/12/2026 08:30 (Giờ Mỹ CT)`
-> - **Giờ Việt Nam:** `13/12/2026 20:30 → 14/12/2026 20:30 (Giờ VN)`
+> - **Giờ Mỹ (CT):** `17/12/2026 09:01 → 18/12/2026 09:01 (Giờ Mỹ CT)`
+> - **Giờ Việt Nam:** `17/12/2026 21:01 → 18/12/2026 21:01 (Giờ VN)`
 > - **Tổng số nhóm giám sát:** 19 nhóm (6 nhóm Quản lý/Chung + 13 nhóm Agent Support)
-> - **Tổng số tin nhắn mới trong 24h qua:** **303 tin nhắn**
+> - **Tổng số tin nhắn mới trong 24h qua:** **317 tin nhắn**
 
 ---
 
@@ -12,61 +12,59 @@
 
 | Nhóm | Người gửi | Giờ (US / VN) | Nội dung trọng tâm |
 | :--- | :--- | :---: | :--- |
-| **Support Agent – Mr Tri Tran (Quyen Le)** | Quyen Le | `15:39` / `03:39` | case này submit nhé @Sean Ngo @Tiger Truong note Chị final premimum của khách này nhé ---> app WA không có option bỏ Chị Thanh không cần Insurance |
-| **MAIN SUPPORT** | Sean Ngo | `16:05` / `04:05` | 4 khach nay can quote coffirm nhe chi mai deadline a |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `12:06` / `00:06` | đi giúp anh deal này @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `12:51` / `00:51` | Gửi Aut luôn em @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `13:15` / `01:15` | AUT em @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `14:38` / `02:38` | đây em @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `16:15` / `04:15` | ủa đã AUt2027 hsp anh rồi mà @Tiger Truong |
-| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `16:30` / `04:30` | @Tiger Truong check giúp anh Humana khách này okie không em |
-| **Support Agent – Mr Khanh Nguyen** | Tiger Truong | `08:20` / `20:20` | <b>Assignee</b><br/> (was Tiger Truong) |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `18:54` / `06:54` | <b>Assignee</b><br/> (was Tiger Truong, Ivy Le) |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `19:34` / `07:34` | <b>Assignee</b><br/> (was Tiger Truong, Ivy Le) |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `01:24` / `13:24` | @Tiger Truong Plan 2026 của khách là $0, số nợ (Past Due) cũng là $0, nhưng tháng 12 khách nhận bill $540.43. Em cho bạn gọi để kiểm tra có vấn đề gì không nha |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `01:27` / `13:27` | @Tiger Truong Khách đã enroll plan Ambetter 2027 với 1 agent khác, khách đã đóng 1st payment và set up auto payment với Ambetter. Anh kéo khách về và đổi plan BCBS cho khách, em cho bạn gọi để lấy lại refund cho khách và hủy auto payment ở Ambetter nha |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `01:31` / `13:31` | @Tiger Truong Ngày 11/25 khách có đến SimonMed để siêu âm, anh thấy trên account khách chỉ phải trả $23.92, nhưng hôm đó SimonMed lấy của khách $102.46. Em cho bạn gọi để hỏi lí do và đòi refund lại cho khách |
-| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `02:55` / `14:55` | @Tiger Truong Em cho bạn gọi để check lại bill $89.20, bill đó chưa thấy có bảo hiểm chi trả |
+| **Support Agent – Mr Tri Tran (Quyen Le)** | Sean Ngo | `13:43` / `01:43` | @Tiger Truong xu ly ntn Bro |
+| **Support Agent – Mr Tri Tran (Quyen Le)** | Wendy Vo | `00:34` / `12:34` | 12/15: **Enrolled Nguyen Hoang Quan Ho **- Tiger - Plan:Oscar Premier Bronze Simple MultiCondition Care $5500 $50 - Premium: $29.52 - Broker effective date:01/01/2027 - HH4A1 Income $40k **Need:** - 1st payment |
+| **Support Agent – Mr Tri Tran (Quyen Le)** | Wendy Vo | `00:35` / `12:35` | 12/15: **Renew** Chien Nguyen Ho - Tiger - Plan: Streamlined silver - Premium: $83.79 - Effective date: 01/01/2027 - HH4A1 Income $40k - Authorized portal:Tri Tran **Need:** - 1st payment: |
+| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `13:54` / `01:54` | @Tiger Truong |
+| **Support Agent – Mr Khanh Nguyen** | Anya Nguyen | `17:46` / `05:46` | dạ phải đi lại hồ sơ case này chưa có app ạ, Tiger break rồi lát e nhờ Danny đi lại |
+| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `18:34` / `06:34` | em đi hết chọ. plan này kia, sau đó edit lại tên thừ cho ko @Tiger Truong |
+| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `19:50` / `07:50` | AuT @Tiger Truong |
+| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `19:50` / `07:50` | Aut @Tiger Truong |
+| **Support Agent – Mr Khanh Nguyen** | Khanh Nguyen | `22:03` / `10:03` | +1 (832) 416-6532 @Tiger Truong |
+| **Support Agent- Mr Tri Chau** | Fiona Le | `10:27` / `22:27` | @Tiger Truong wrote: > @Fiona Le Gọi nha cc: @Jay (Tri Chau) Ly - 12/17: Called Dr. Cindy Bui's office, unavailable to reply ạ em sẽ gọi lại sau ạ |
+| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `17:37` / `05:37` | @Tiger Truong Bác sĩ Khoinguyen đã fax hết giấy tờ qua rồi. Em cho bạn gọi lại để lấy hẹn cho cô ở bác sĩ George Scott nha |
+| **Support Agent- Mr Tri Chau** | Fiona Le | `17:46` / `05:46` | @Jay (Tri Chau) Ly wrote: > @Tiger Truong Bác sĩ Khoinguyen đã fax hết giấy tờ qua rồi. Em cho bạn gọi lại để lấy hẹn cho cô ở bác sĩ George Scott nha -12/17: Dạ em vừa gọi cho văn phòng Scott thì máy unavailable to reply ạ, em sẽ gọi check lại vào ngày mai ạ |
+| **Support Agent- Mr Tri Chau** | Jay (Tri Chau) Ly | `17:59` / `05:59` | @Tiger Truong Khách có bill từ bệnh viện, nhưng giờ khách không có đi làm, thu nhập thấp, em hướng dẫn bạn gọi để xin financial assistance của bệnh viện nha em, kêu họ gửi form về email của khách để khách điền |
+| **Support Agent- Mr Tri Chau** | Tiger Truong | `18:09` / `06:09` | @Logan Tran mai Tiger hướng dẫn case này nhen |
+| **Support Agent – Ms Lan Nguyen (GA)** | Tiger Truong | `12:18` / `00:18` | Payment hết rồi chị. Sarah sẽ đợi khi nào có thông báo từ hãng là thành công sẽ chuyển 100% |
 
 ## 📌 2. CHỈ ĐẠO & THÔNG BÁO MỚI (MANAGER / HR / NIC / CS TEAM)
 
-- **[Manager Team] Phong Nguyen** (`14:05 US | 02:05 VN`): Phong Nguyen posted in @Team > @Team > 1/ Hien nay chung ta con 430 deals chua chuyen RTE o cac bang Dac Biet. Deadline cua cac deal nay la 12/15/2026 , ngoai tru cac deal co SEP. Cac Manager va Admin Team co ke hoach xu ly the nao? @Tam Phan va @Wendy Vo kiem tra va lam ro voi cac Team nhe! Danh sach Support co deal o bang dac biet nhu trong file ...
-- **[Manager Team] Tam Phan** (`14:21 US | 02:21 VN`): Theo report - Nhieu nhat la 113 deal cua Agent Nhi Nguyen
-- **[Manager Team] Tam Phan** (`14:23 US | 02:23 VN`): Hato - Duyen phan la 33 deal va Zoey la 32 deal Thao Nguyen , Lan Nguyen , Tri tran / Quyen - moi 1 agent nay khoang 10 deal
-- **[Manager Team] Phong Nguyen** (`14:24 US | 02:24 VN`): Theo danh sach nay, cac Support co tren 10 deals chua chuyen RTE o bang dac biet: Mirranda, Luna, Zach, Merce, Sean, @Andy Vo va Lionel. trong do Lionel cao nhat voi 113 deals, @Andy Vo 33 deals, Merce 32 deals
-- **[Manager Team] Andy Vo** (`14:35 US | 02:35 VN`): @Phong Nguyen 32 deal dưới tên em của Ha To toàn bộ ở IL, hiện tại không xử lý được do web IL vẫn còn down. 1 deal khách move qua FL 2027
-- **[Manager Team] Phong Nguyen** (`14:48 US | 02:48 VN`): @Team anh vua noi chuyen voi Agent Nhi Nguyen IL, hien tai mot so deal da chot RTE, @Tan Dang chu dong ra soat lai va lien he Admin ho tro neu can thiet. **Hom qua Nhi Nguyen co chuyen 2 deals yeu cau RTE nhugn Linoel chua xu ly!** Agent Nhi Nguyen IL da thong nhat voi thong bao moi cua cong ty ve cach lam viec cac ho so ACA cua khach IL. Tat ca ca...
-- **[Manager Team] Phong Nguyen** (`15:55 US | 03:55 VN`): @Tam Phan danh sách các deals chua có du thông tin này đã phản công xử lý theo nào vậy em?
-- **[Manager Team] Tam Phan** (`15:57 US | 03:57 VN`): Cua Team nao thi Team do se update selling state truoc luon anh Phong - khong doi den khi chuyen deal nua
-- **[Manager Team] Tan Dang** (`03:02 US | 15:02 VN`): @Team CRM DOWN
-- **[Manager Team] Linda Nguyen** (`03:05 US | 15:05 VN`): @Tan Dang ben em work lai binh thuong rui anh oi, anh check thu
-- **[Manager Team] Tan Dang** (`03:17 US | 15:17 VN`): @Linda Nguyen moi duoc lai em nhung onepassword down
-- **[Manager Team] Linda Nguyen** (`03:19 US | 15:19 VN`): @Tan Dang bên em vẫn dùng đc 1pass á anh
-- **[group manager support+Wendy] Wendy Vo** (`15:27 US | 03:27 VN`): Wendy Vo posted in @Team > @Team đã có 2 bang gia hạn lại deadline 1: > IL -> 12/31/26 > GA -> 12/22/26 > các bạn tập trung cho hồ sơ ở các bạn còn lại có deadline 12/15 nhé: ID - CT- KY - ME - PA - MN - CO - NY > ***Lưu ý: deal no value là chưa được xác định selling state, Cần ưu tiên dò trước để xác định số lượng cần xử lý.*** > thanks
-- **[group manager support+Wendy] Wendy Vo** (`15:28 US | 03:28 VN`): @Team nhắc support vào check trước toàn bộ các no value để update selling state nhé. 195 deal có enroll address ở bang đặc biệt nhưng selling state không có nên không phân loại đươc
-- **[group manager support+Wendy] Wendy Vo** (`15:47 US | 03:47 VN`): đây là số deal chưa được cập nhật deal stage của mỗi team:
-- **[group manager support+Wendy] Wendy Vo** (`15:48 US | 03:48 VN`): Andy :4 Cristy: 34 helen: 14 kassie: 26 Linda: 6 Quỳnh: 34 chị Tam: 1 anh Tan: 66 Tiger: 10
-- **[Customer Service Team] Phong Nguyen** (`11:25 US | 23:25 VN`): @Team 1/ Hien nay chung ta con 430 deals chua chuyen RTE o cac bang Dac Biet. Deadline cua cac deal nay la 12/15/2026 , ngoai tru cac deal co SEP. Cac Manager va Admin Team co ke hoach xu ly the nao? @Tam Phan va @Wendy Vo kiem tra va lam ro voi cac Team nhe! Danh sach Support co deal o bang dac biet nhu trong file dinh kem duoi day! **Cac Support ...
-- **[Customer Service Team] Danny Pham** (`12:40 US | 00:40 VN`): có support nào của chị Quynh Giao gửi auth đc ko?
-- **[Customer Service Team] Tam Phan** (`12:49 US | 00:49 VN`): @Danny Pham Chi khong thay support tra loi em , em giup hay chi lam cung duoc
-- **[Customer Service Team] Wendy Vo** (`15:27 US | 03:27 VN`): @Team đã có 2 bang gia hạn lại deadline 1: IL -> 12/31/26 GA -> 12/22/26 các bạn tập trung cho hồ sơ ở các bạn còn lại có deadline 12/15 nhé: ID - CT- KY - ME - PA - MN - CO - NY ***Lưu ý: deal no value là chưa được xác định selling state, Cần ưu tiên dò trước để xác định số lượng cần xử lý.*** thanks
+- **[Manager Team] Accounting Dept** (`10:51 US | 22:51 VN`): Khách Thị Thảo Phạm cần gọi ra giúp hướng dẫn ký tên. Ai phụ trách vui lòng liên lạc
+- **[Manager Team] Tam Phan** (`10:58 US | 22:58 VN`): @Tiger Truong khach cua Anh Khanh o NC nha em
+- **[Manager Team] Tiger Truong** (`10:58 US | 22:58 VN`): @Tam Phan da chi
+- **[Manager Team] Accounting Dept** (`19:06 US | 07:06 VN`): Khach cần giup dỡ sign
+- **[Manager Team] Phong Nguyen** (`19:16 US | 07:16 VN`): Phong Nguyen posted in a direct conversation > Hi @Ha Trinh Dinh day la danh sach cac deals cua Trinity Tran can xu ly, nhung khong thuoc quyen access cua em. ANh se cho Team Admin va ITY xu ly chuyen deal nay ve cho em la Deal Owner. va em se giai quyet cho khach giong nhu khach cua em nhe
+- **[Manager Team] Phong Nguyen** (`19:20 US | 07:20 VN`): @Wendy Vo @Oanh Dinh IT @Cristy Trinh @Quynh Ngoc Nguyen , @Tam Phan Trinity Tran has family issue and would like to transfer her client to Ha Tu Trinh Dinh. (from team @Quynh Ngoc Nguyen to team @Cristy Trinh Cac Em phoi hop chuyen deal trong danh sach cho Agent Ha Tu Trinh Dinh giai quyet theo chi dao cua @Phuc Trinh nhanh nhe
+- **[Manager Team] Cristy Trinh** (`19:35 US | 07:35 VN`): @Phong Nguyen em sẽ cho sp data các deal của agent này, tạo contact mới, add company - các deal bên agent cũ chị Quỳnh cho sp move deal lost nha nhưng cho em confirm là khách agent này đã làm aut và có ase nào quote hay enrolled chưa chị @Quynh Ngoc Nguyen
+- **[Manager Team] Cristy Trinh** (`19:45 US | 07:45 VN`): khách deal lost team em khỏi data nha chị @Wendy Vo anh @Phong Nguyen @Phuc Trinh
+- **[Manager Team] Wendy Vo** (`20:02 US | 08:02 VN`): @Cristy Trinh em làm việc với chị tr/hợp này trước khi chuyển sp data
+- **[group manager support+Wendy] Tam Phan** (`10:17 US | 22:17 VN`): @Team Moi nguoi check coi co khach nao cua Team minh bi lost de note voi agent
+- **[group manager support+Wendy] Cristy Trinh** (`17:21 US | 05:21 VN`): chị @Tam Phan ơi, các khách WP bây giờ làm OB cho khách luôn hả chị? agent nói em là anh Phúc nói làm đc 3 tháng xong sau 3 tháng đó rồi sao nữa, mình cancel hay sao chị
+- **[group manager support+Wendy] Tam Phan** (`17:22 US | 05:22 VN`): Khi đi ho so mà ho không cho sub là không làm được
+- **[group manager support+Wendy] Tam Phan** (`17:24 US | 05:24 VN`): Con neu ho cho sub thi phải follow up . Vi no co the sẽ mất sub khi không upload được giấy tờ hộ yeu cau hãy khi upload work permit ho không chiu . Luc do 1 phải trả full price . Hai phải cancel
+- **[group manager support+Wendy] Cristy Trinh** (`17:26 US | 05:26 VN`): e chưa có đi hử case WP nào hết, nhưng mà agent đi rồi và nói là k có sub, nên đã confirm WP k làm OB rồi. Vậy giờ sẽ làm cho khách WP rồi F/U, em k có nghe anh Phúc báo với mình sẽ làm đúng k chị
+- **[group manager support+Wendy] Quynh Ngoc Nguyen** (`17:36 US | 05:36 VN`): chi đi WP van co sub, upload WP cho mkp verify roi coi sao do em
+- **[group manager support+Wendy] Cristy Trinh** (`17:38 US | 05:38 VN`): @Quynh Ngoc Nguyen dạ vậy để e confirm agent, e cảm ơn c
+- **[group manager support+Wendy] Tam Phan** (`19:01 US | 07:01 VN`): Nhung case work permit minh se lam sau , Team minh tap trung het nhung case day du giay to hop le The xanh va Quoc tich truoc
+- **[group manager support+Wendy] Tam Phan** (`19:03 US | 07:03 VN`): Vi enroll vo ma khong co SUB thi ho se tra full price - Ma ho cho SUB sau do cat SUB khi khong co giay to upload sau vai thang thi cung se bi No Thue nhung thang do
 
 ## 📊 3. TÌNH HÌNH 13 NHÓM AGENT SUPPORT (5 TEAM)
 
 | Team Support | Tên Group Agent | Số tin nhắn (24h) | Hoạt động / Tin nhắn mới nhất |
 | :--- | :--- | :---: | :--- |
-| **SEAN NGO** | Support Agent– Ms Quyen Le | **26** | **Quyen Le**: 4 |
-| **SEAN NGO** | Support Agent – Mr Tri Tran (Quyen Le) | **39** | **Quyen Le**: khách done consent nhé @Sean Ngo |
-| **SEAN NGO** | MAIN SUPPORT | **1** | **Sean Ngo**: 4 khach nay can quote coffirm nhe chi mai deadline a |
-| **ANYA** | Support Agent – Mr Khanh Nguyen | **42** | **Tiger Truong**: <b>Assignee</b><br/> (was Tiger Truong) |
+| **SEAN NGO** | Support Agent– Ms Quyen Le | **18** | **Quyen Le**: @Sean Ngo check case này submit chưa nhé Em |
+| **SEAN NGO** | Support Agent – Mr Tri Tran (Quyen Le) | **79** | **Sean Ngo**: @Quyen Le em xin Bank Account cua khach de 1st PM luon chi nhe |
+| **SEAN NGO** | MAIN SUPPORT | **2** | **Sean Ngo**: Em muon HSP Tri Tran |
+| **ANYA** | Support Agent – Mr Khanh Nguyen | **68** | **Khanh Nguyen**: của mẹ Tuyet Anh thi bui |
 | **ANYA** | Khanh Nguyen Team (Internal) | 0 | *(Không có tin nhắn mới)* |
-| **IVY** | Support Agent- Mr Tri Chau | **57** | **Tiger Truong**: @Logan Tran |
+| **IVY** | Support Agent- Mr Tri Chau | **15** | **Jay (Tri Chau) Ly**: @Mary Truong Hãng còn nợ khách $38.08, nên sẽ trừ dần, không cần đóng 1st payment nha chị. Nhưng vẫn cần follow up |
 | **IVY** | Support Agent – Mr Hao Hua (Cali) | 0 | *(Không có tin nhắn mới)* |
-| **SARAH(TX)** | Support Agent – Ms Quyen Thuy Do Nguyen (TX) | **4** | **Tiger Truong**: Nếu thẻ xanh chụp cả 2 mặt giúp em nha chị |
+| **SARAH(TX)** | Support Agent – Ms Quyen Thuy Do Nguyen (TX) | **3** | **Tiger Truong**: follow up |
 | **SARAH(TX)** | Support Agent – Mr Long Hoang Nguyen (TX) | 0 | *(Không có tin nhắn mới)* |
-| **SARAH** | Support Agent – Ms Lan Nguyen (GA) | 0 | *(Không có tin nhắn mới)* |
+| **SARAH** | Support Agent – Ms Lan Nguyen (GA) | **14** | **Sarah Thai**: Dạ thế sáng mai em vào ca rồi em nhắn trước để chị nhắn khách nhé chị |
 | **SARAH** | Support Agent – Ms Loan T Bui (MS) | 0 | *(Không có tin nhắn mới)* |
-| **SARAH** | Support Agent – Ms Loan Thi Phi Pham (GA) | **7** | **Loan Thi Phi Pham**: hs con chị là KHANG NGUYEN nữa nhe |
+| **SARAH** | Support Agent – Ms Loan Thi Phi Pham (GA) | 0 | *(Không có tin nhắn mới)* |
 | **SARAH** | Support Agent – Mr Hau Pham (NC) | 0 | *(Không có tin nhắn mới)* |
 
 ---
@@ -75,140 +73,131 @@
 
 ### 📂 MANAGEMENT & GENERAL TEAMS
 
-#### 💬 Manager Team (23 tin nhắn)
-- `[08:32 US | 20:32 VN]` **Phong Nguyen**: Danny Pham posted in @Team > [https://app.thebestrateins.com/service/crm/deal/detail/205f107a-5bc8-415c-9406-0e34972f48a4](https://app.thebestrateins.com/service/crm/deal/detail/205f107a-5bc8-415c-9406-0e34972f48a4) > chuyển từ MO về WA nên mình cần tạo ACA. quy định mới khách/agent tự tạo ACA, muốn mình tạo thì phải xin phép khách @Belfort Truong . e báo agent xem muốn xử lý ntn, tạm thời a chuyển về wait for doc nha
-- `[08:39 US | 20:39 VN]` **Phong Nguyen**: @Tam Phan day la mot vi du Admin Team da ap dung thuc hien qui dinh moi cua cong ty, em nhac nho cac Manager thuc hien qui dinh moi cua cong ty ve viec giup khach tao ACA account. **Tat ca nhung viec lien quan den ho so ACA cua khach , khach phai duoc thong bao va xac nhan yeu cau chung ta ho tro nhe.** **Hien nay da sat ngay deadline cua MKP o bang dac biet**, chung ta co the linh dong xu ly nhung deal Agent da chuyen giao thong tin, nhung **nhat dinh khach hang phai duoc TBR thong bao va xac nhan yeu cau chung ta ho tro truoc ngay 01/01/2027**
-- `[11:36 US | 23:36 VN]` **Phuc Trinh**: @Team Van de tao ACA minh se request khach tao roi gui thong tin cho minh nhung cung can co su huong dan co ban se tao nhu the nao, vao dau de tao. Neu khach can ho tro thi se cung cap email va code khi khoi tao cung minh. Sau khi tao xong minh se chuyen giao lai toan bo thong tin de khach quan ly. Khong the de van de tao ACA la viec cua khach roi minh ko lam gi de ho so nam 1 cho nhu bay gio
-- `[11:40 US | 23:40 VN]` **Cristy Trinh**: @Phuc Trinh khi enroll xong, tạo ACA quan trọng là phần first name + last năm+ phone + địa chỉ enroll phải như app có sẵn, vì vậy việc này liệu khách có thể tự làm đc? Mình có thể hỗ trợ tạo và gửi lại cho khách đc k anh? chứ vừa hướng dẫn họ làm 1 case như vậy mất rất nhiều thời gian của sp, agent thì k biết làm Đây là bang thường. Còn bang ĐB theo thông tin ghi nhận thì bây giờ system bắt khách verify quét face ID như bang thường nên buộc khách phải tự tạo và verify identity. Việc hướng dẫn khách em nghĩ agent phải hỗ trợ khách, vì họ contact với khách
-- `[11:46 US | 23:46 VN]` **Phuc Trinh**: @Wendy Vo Mau Consent cua CMS da co day du dieu kien khach hang cho phep minh su dung thong tin ho tro qua trinh dang ki nen minh co the ho tro tao ACA ngay khi khach yeu cau. Khong can tao them form lam phuc tap van de lam ho so va cung khong duoc CMS cong nhan. Minh se co form ban giao thong tin ACA gui den khach hang sau khi da tao xong de minh bach van de minh khong quan ly account ACA ma da dua ve khach hang theo dung quy dinh.
-- `[11:46 US | 23:46 VN]` **Phuc Trinh**: @Team Mau Consent cua CMS da co day du dieu kien khach hang cho phep minh su dung thong tin ho tro qua trinh dang ki nen minh co the ho tro tao ACA ngay khi khach yeu cau. Khong can tao them form lam phuc tap van de lam ho so va cung khong duoc CMS cong nhan. Minh se co form ban giao thong tin ACA gui den khach hang sau khi da tao xong de minh bach van de minh khong quan ly account ACA ma da dua ve khach hang theo dung quy dinh.
-- `[11:52 US | 23:52 VN]` **Phuc Trinh**: @Team cac Manager ra soat lai cac deal pending tieu bang dac biet de chot Deal ca chuyen team Admin xu ly cho kip Deadline, neu Manager lam duoc o bang dac biet nao thi cung lam voi Team Admin. Chung ta co 430 deal can xu ly trong 3 ngay, tap trung xu ly cac bang co deadline la 12/15
-- `[11:53 US | 23:53 VN]` **Andy Vo**: @Phuc Trinh IL đã dời deadline 12/31, GA dời deadline 12/22
-- `[11:54 US | 23:54 VN]` **Phuc Trinh**: De em update lai, minh van tap trung giai quyet cac bang con lai
-- `[14:02 US | 02:02 VN]` **Phong Nguyen**: Phuc Trinh posted in @Team > @Phong Nguyen em can bao cao chi tiet cua 430 deals tieu bang dac biet la nhung tieu bang nao, deal thuoc Agent nao
-- `[14:05 US | 02:05 VN]` **Phong Nguyen**: @Team danh sach 430 deals da duoc phan theo ten Support. Cac Manager co the ra soat lai voi TEam cua minh de thong ke lai theo ten Agent + Bang Dac Biet. Hien nay IT khong co lam viec, anh khong lien he duoc voi @Oanh Dinh IT va @Wendy Vo chua vo lam , nen chi ra soat Manually theo tung Support, se khong co ket qua nhanh thong ke 430 deal theo ten Agent + Bang Dac Biet
-- `[14:05 US | 02:05 VN]` **Phong Nguyen**: Phong Nguyen posted in @Team > @Team > 1/ Hien nay chung ta con 430 deals chua chuyen RTE o cac bang Dac Biet. Deadline cua cac deal nay la 12/15/2026 , ngoai tru cac deal co SEP. Cac Manager va Admin Team co ke hoach xu ly the nao? @Tam Phan va @Wendy Vo kiem tra va lam ro voi cac Team nhe! Danh sach Support co deal o bang dac biet nhu trong file dinh kem duoi day! **Cac Support kiem tra danh sach nay de thay ten cua minh!** > Admin Team da ap dung thuc hien qui dinh moi cua cong ty, Cac Manager Support thuc hien qui dinh moi cua cong ty ve viec giup khach tao ACA account. **Tat ca nhung viec lien quan den ho so ACA cua khach , khach phai duoc thong bao va xac nhan yeu cau chung ta ho tro , update vao WorkSpave theo huong dan cua Admin va IT Team.** > > **Hien nay da sat ngay deadline cua MKP o bang dac biet**, chung ta co the linh dong xu ly nhung deal Agent da chuyen giao thong tin, __***nhung nhat dinh* **__**khach hang phai duoc TBR thong bao va xac nhan yeu cau chung ta ho tro truoc ngay 01/01/2027.** > > **2/ 1894 deals Need 1 St PAYMENT cua nhung Support sau day can phai giai quyet theo yeu cau cua **@Phuc Trinh , va cung se duoc xu ly ky luat theo yeu cau cua @Phuc Trinh neu khong hoan thanh dung han de plan** da Enrolled duoc Acitive 01/01/2027.**
-- `[14:21 US | 02:21 VN]` **Tam Phan**: Theo report - Nhieu nhat la 113 deal cua Agent Nhi Nguyen
-- `[14:23 US | 02:23 VN]` **Tam Phan**: Hato - Duyen phan la 33 deal va Zoey la 32 deal Thao Nguyen , Lan Nguyen , Tri tran / Quyen - moi 1 agent nay khoang 10 deal
-- `[14:24 US | 02:24 VN]` **Phong Nguyen**: Theo danh sach nay, cac Support co tren 10 deals chua chuyen RTE o bang dac biet: Mirranda, Luna, Zach, Merce, Sean, @Andy Vo va Lionel. trong do Lionel cao nhat voi 113 deals, @Andy Vo 33 deals, Merce 32 deals
-- `[14:35 US | 02:35 VN]` **Andy Vo**: @Phong Nguyen 32 deal dưới tên em của Ha To toàn bộ ở IL, hiện tại không xử lý được do web IL vẫn còn down. 1 deal khách move qua FL 2027
-- `[14:48 US | 02:48 VN]` **Phong Nguyen**: @Team anh vua noi chuyen voi Agent Nhi Nguyen IL, hien tai mot so deal da chot RTE, @Tan Dang chu dong ra soat lai va lien he Admin ho tro neu can thiet. **Hom qua Nhi Nguyen co chuyen 2 deals yeu cau RTE nhugn Linoel chua xu ly!** Agent Nhi Nguyen IL da thong nhat voi thong bao moi cua cong ty ve cach lam viec cac ho so ACA cua khach IL. Tat ca ca thong tin ve ACA va cac hoat dong cua TBR trong ACA phai duoc thong bao den Khach Hang, va hau het khach hang o IL deu da co ACA va da giao cho Agent Nhi Nguyen xu ly, can lay bang chung. Rieng website MKP Illinois dang maintenance tu thu6 nen Agent chua chuyen them thong tin ve duoc, va IL da gia han deadline den 12/31/2026.
-- `[15:55 US | 03:55 VN]` **Phong Nguyen**: @Tam Phan danh sách các deals chua có du thông tin này đã phản công xử lý theo nào vậy em?
-- `[15:57 US | 03:57 VN]` **Tam Phan**: Cua Team nao thi Team do se update selling state truoc luon anh Phong - khong doi den khi chuyen deal nua
-- `[03:02 US | 15:02 VN]` **Tan Dang**: @Team CRM DOWN
-- `[03:05 US | 15:05 VN]` **Linda Nguyen**: @Tan Dang ben em work lai binh thuong rui anh oi, anh check thu
-- `[03:17 US | 15:17 VN]` **Tan Dang**: @Linda Nguyen moi duoc lai em nhung onepassword down
-- `[03:19 US | 15:19 VN]` **Linda Nguyen**: @Tan Dang bên em vẫn dùng đc 1pass á anh
+#### 💬 Manager Team (9 tin nhắn)
+- `[10:51 US | 22:51 VN]` **Accounting Dept**: Khách Thị Thảo Phạm cần gọi ra giúp hướng dẫn ký tên. Ai phụ trách vui lòng liên lạc
+- `[10:58 US | 22:58 VN]` **Tam Phan**: @Tiger Truong khach cua Anh Khanh o NC nha em
+- `[10:58 US | 22:58 VN]` **Tiger Truong**: @Tam Phan da chi
+- `[19:06 US | 07:06 VN]` **Accounting Dept**: Khach cần giup dỡ sign
+- `[19:16 US | 07:16 VN]` **Phong Nguyen**: Phong Nguyen posted in a direct conversation > Hi @Ha Trinh Dinh day la danh sach cac deals cua Trinity Tran can xu ly, nhung khong thuoc quyen access cua em. ANh se cho Team Admin va ITY xu ly chuyen deal nay ve cho em la Deal Owner. va em se giai quyet cho khach giong nhu khach cua em nhe
+- `[19:20 US | 07:20 VN]` **Phong Nguyen**: @Wendy Vo @Oanh Dinh IT @Cristy Trinh @Quynh Ngoc Nguyen , @Tam Phan Trinity Tran has family issue and would like to transfer her client to Ha Tu Trinh Dinh. (from team @Quynh Ngoc Nguyen to team @Cristy Trinh Cac Em phoi hop chuyen deal trong danh sach cho Agent Ha Tu Trinh Dinh giai quyet theo chi dao cua @Phuc Trinh nhanh nhe
+- `[19:35 US | 07:35 VN]` **Cristy Trinh**: @Phong Nguyen em sẽ cho sp data các deal của agent này, tạo contact mới, add company - các deal bên agent cũ chị Quỳnh cho sp move deal lost nha nhưng cho em confirm là khách agent này đã làm aut và có ase nào quote hay enrolled chưa chị @Quynh Ngoc Nguyen
+- `[19:45 US | 07:45 VN]` **Cristy Trinh**: khách deal lost team em khỏi data nha chị @Wendy Vo anh @Phong Nguyen @Phuc Trinh
+- `[20:02 US | 08:02 VN]` **Wendy Vo**: @Cristy Trinh em làm việc với chị tr/hợp này trước khi chuyển sp data
 
-#### 💬 group manager support+Wendy (4 tin nhắn)
-- `[15:27 US | 03:27 VN]` **Wendy Vo**: Wendy Vo posted in @Team > @Team đã có 2 bang gia hạn lại deadline 1: > IL -> 12/31/26 > GA -> 12/22/26 > các bạn tập trung cho hồ sơ ở các bạn còn lại có deadline 12/15 nhé: ID - CT- KY - ME - PA - MN - CO - NY > ***Lưu ý: deal no value là chưa được xác định selling state, Cần ưu tiên dò trước để xác định số lượng cần xử lý.*** > thanks
-- `[15:28 US | 03:28 VN]` **Wendy Vo**: @Team nhắc support vào check trước toàn bộ các no value để update selling state nhé. 195 deal có enroll address ở bang đặc biệt nhưng selling state không có nên không phân loại đươc
-- `[15:47 US | 03:47 VN]` **Wendy Vo**: đây là số deal chưa được cập nhật deal stage của mỗi team:
-- `[15:48 US | 03:48 VN]` **Wendy Vo**: Andy :4 Cristy: 34 helen: 14 kassie: 26 Linda: 6 Quỳnh: 34 chị Tam: 1 anh Tan: 66 Tiger: 10
+#### 💬 group manager support+Wendy (9 tin nhắn)
+- `[10:17 US | 22:17 VN]` **Tam Phan**: @Team Moi nguoi check coi co khach nao cua Team minh bi lost de note voi agent
+- `[17:21 US | 05:21 VN]` **Cristy Trinh**: chị @Tam Phan ơi, các khách WP bây giờ làm OB cho khách luôn hả chị? agent nói em là anh Phúc nói làm đc 3 tháng xong sau 3 tháng đó rồi sao nữa, mình cancel hay sao chị
+- `[17:22 US | 05:22 VN]` **Tam Phan**: Khi đi ho so mà ho không cho sub là không làm được
+- `[17:24 US | 05:24 VN]` **Tam Phan**: Con neu ho cho sub thi phải follow up . Vi no co the sẽ mất sub khi không upload được giấy tờ hộ yeu cau hãy khi upload work permit ho không chiu . Luc do 1 phải trả full price . Hai phải cancel
+- `[17:26 US | 05:26 VN]` **Cristy Trinh**: e chưa có đi hử case WP nào hết, nhưng mà agent đi rồi và nói là k có sub, nên đã confirm WP k làm OB rồi. Vậy giờ sẽ làm cho khách WP rồi F/U, em k có nghe anh Phúc báo với mình sẽ làm đúng k chị
+- `[17:36 US | 05:36 VN]` **Quynh Ngoc Nguyen**: chi đi WP van co sub, upload WP cho mkp verify roi coi sao do em
+- `[17:38 US | 05:38 VN]` **Cristy Trinh**: @Quynh Ngoc Nguyen dạ vậy để e confirm agent, e cảm ơn c
+- `[19:01 US | 07:01 VN]` **Tam Phan**: Nhung case work permit minh se lam sau , Team minh tap trung het nhung case day du giay to hop le The xanh va Quoc tich truoc
+- `[19:03 US | 07:03 VN]` **Tam Phan**: Vi enroll vo ma khong co SUB thi ho se tra full price - Ma ho cho SUB sau do cat SUB khi khong co giay to upload sau vai thang thi cung se bi No Thue nhung thang do
 
 - *ACTION LOG Meeting & Notification - From HR Dept*: Không có tin nhắn mới trong 24h qua.
 - *Not In Carrier + Commission*: Không có tin nhắn mới trong 24h qua.
 #### 💬 Customer Service Team (100 tin nhắn)
-- `[11:06 US | 23:06 VN]` **Danny Pham**: @Horus Nguyen 623331
-- `[11:12 US | 23:12 VN]` **Tiger Truong**: Tiger done AQP
-- `[11:14 US | 23:14 VN]` **Zach Nguyen**: Em vẫn đang dùng PT
-- `[11:25 US | 23:25 VN]` **Phong Nguyen**: @Team 1/ Hien nay chung ta con 430 deals chua chuyen RTE o cac bang Dac Biet. Deadline cua cac deal nay la 12/15/2026 , ngoai tru cac deal co SEP. Cac Manager va Admin Team co ke hoach xu ly the nao? @Tam Phan va @Wendy Vo kiem tra va lam ro voi cac Team nhe! Danh sach Support co deal o bang dac biet nhu trong file dinh kem duoi day! **Cac Support kiem tra danh sach nay de thay ten cua minh!** Admin Team da ap dung thuc hien qui dinh moi cua cong ty, Cac Manager Support thuc hien qui dinh moi cua cong ty ve viec giup khach tao ACA account. **Tat ca nhung viec lien quan den ho so ACA cua khach , khach phai duoc thong bao va xac nhan yeu cau chung ta ho tro , update vao WorkSpave theo huong dan cua Admin va IT Team.** **Hien nay da sat ngay deadline cua MKP o bang dac biet**, chung ta co the linh dong xu ly nhung deal Agent da chuyen giao thong tin, __***nhung nhat dinh* **__**khach hang phai duoc TBR thong bao va xac nhan yeu cau chung ta ho tro truoc ngay 01/01/2027.** **2/ 1894 deals Need 1 St PAYMENT cua nhung Support sau day can phai giai quyet theo yeu cau cua **@Phuc Trinh , va cung se duoc xu ly ky luat theo yeu cau cua @Phuc Trinh neu khong hoan thanh dung han de plan** da Enrolled duoc Acitive 01/01/2027.**
-- `[11:30 US | 23:30 VN]` **Phuc Trinh**: @Phong Nguyen em can bao cao chi tiet cua 430 deals tieu bang dac biet la nhung tieu bang nao, deal thuoc Agent nao
-- `[11:50 US | 23:50 VN]` **Jena Le**: E muon ALP!
-- `[11:51 US | 23:51 VN]` **Kassie Duong**: em muon AQP
-- `[11:53 US | 23:53 VN]` **Jena Le**: @Danny Pham E integrate cổng ALP giúp chị nha, cảm ơn em
-- `[11:58 US | 23:58 VN]` **Danny Pham**: @Jena Le done chị
-- `[11:58 US | 23:58 VN]` **Zach Nguyen**: Em trả cổng PT
-- `[12:05 US | 00:05 VN]` **Jena Le**: Done ALP
-- `[12:24 US | 00:24 VN]` **Emma Tran**: em muon PT
-- `[12:26 US | 00:26 VN]` **Emma Tran**: @Kath Vo dạ intergrate PT giup em a
-- `[12:35 US | 00:35 VN]` **Danny Pham**: @Emma Tran done e
-- `[12:38 US | 00:38 VN]` **Tara Phu**: @Danny Pham em xin code BCBS ạ
-- `[12:38 US | 00:38 VN]` **Danny Pham**: @Tara Phu 99673939
-- `[12:40 US | 00:40 VN]` **Danny Pham**: có support nào của chị Quynh Giao gửi auth đc ko?
-- `[12:49 US | 00:49 VN]` **Tam Phan**: @Danny Pham Chi khong thay support tra loi em , em giup hay chi lam cung duoc
-- `[12:50 US | 00:50 VN]` **Danny Pham**: @Tam Phan dạ chị làm giùm e
-- `[12:51 US | 00:51 VN]` **Tam Phan**: Chi muon AQP
-- `[12:56 US | 00:56 VN]` **Tam Phan**: done - AQP
-- `[12:56 US | 00:56 VN]` **Tiger Truong**: Tiger dung AQP
-- `[12:58 US | 00:58 VN]` **Tiger Truong**: Tiger done AQP
-- `[13:24 US | 01:24 VN]` **Andy Vo**: A dùng AQP
-- `[13:44 US | 01:44 VN]` **William Nguyen**: em xin code
-- `[13:45 US | 01:45 VN]` **Kath Vo**: @William Nguyen 927254
-- `[13:52 US | 01:52 VN]` **Cristy Trinh**: C dùng ALP 10P
-- `[13:53 US | 01:53 VN]` **Cristy Trinh**: Intergate dùm em với chị @Kath Vo ơi
-- `[13:55 US | 01:55 VN]` **Kath Vo**: done
-- `[14:13 US | 02:13 VN]` **Andy Vo**: Done AQP
-- `[14:15 US | 02:15 VN]` **Cristy Trinh**: done ALP
-- `[14:17 US | 02:17 VN]` **Tiger Truong**: Tiger muon AQP
-- `[14:19 US | 02:19 VN]` **Tiger Truong**: Tiger done AQP
-- `[14:45 US | 02:45 VN]` **Emma Tran**: em done PT
-- `[14:48 US | 02:48 VN]` **Emma Tran**: em muon lại PT
-- `[14:48 US | 02:48 VN]` **Emma Tran**: @Kath Vo dạ intergrate PT giúp em ạ
-- `[14:51 US | 02:51 VN]` **Tam Phan**: Chi muon AQP
-- `[14:52 US | 02:52 VN]` **Kath Vo**: done
-- `[14:55 US | 02:55 VN]` **Andy Vo**: @Kath Vo chị cho em code MD PT
-- `[14:56 US | 02:56 VN]` **Kath Vo**: @Andy Vo 483278
-- `[15:22 US | 03:22 VN]` **Tam Phan**: Done - AQP
-- `[15:27 US | 03:27 VN]` **Wendy Vo**: @Team đã có 2 bang gia hạn lại deadline 1: IL -> 12/31/26 GA -> 12/22/26 các bạn tập trung cho hồ sơ ở các bạn còn lại có deadline 12/15 nhé: ID - CT- KY - ME - PA - MN - CO - NY ***Lưu ý: deal no value là chưa được xác định selling state, Cần ưu tiên dò trước để xác định số lượng cần xử lý.*** thanks
-- `[15:41 US | 03:41 VN]` **Emma Tran**: em done PT
-- `[15:42 US | 03:42 VN]` **Tam Phan**: Chi muon PT
-- `[15:56 US | 03:56 VN]` **Emma Tran**: @Team em muon AQP nha
-- `[15:57 US | 03:57 VN]` **Tam Phan**: Done- PT
-- `[15:59 US | 03:59 VN]` **Emma Tran**: @Kath Vo chị ơi intergrate AQP giúp em ạ
-- `[16:01 US | 04:01 VN]` **Kath Vo**: done
-- `[16:09 US | 04:09 VN]` **Luna Dang**: EM XIN CODE CHC A @Kath Vo
-- `[16:13 US | 04:13 VN]` **Wendy Vo**: @Luna Dang 992564
-- `[16:28 US | 04:28 VN]` **Emma Tran**: chuyển AQP cho chị @Tam Phan
-- `[16:36 US | 04:36 VN]` **Emma Tran**: @Team em dung PT
-- `[16:36 US | 04:36 VN]` **Emma Tran**: @Kath Vo dạ intergrate PT giúp em ạ
-- `[16:39 US | 04:39 VN]` **Kath Vo**: done
-- `[16:47 US | 04:47 VN]` **Tam Phan**: Done - AQP - @Kassie Duong
-- `[16:56 US | 04:56 VN]` **Wendy Vo**: @Team theo số liệu của IT gửi ra, vẫn còn hơn 1100 ticket cần kiểm tra và xử lý cancel autopay. Các ticket Chưa được xử lý , hoặc close ticket không có note/ result cần được xem lại ở 2 status: Need check Dec payment + cancel autopay Dec payment done+ need Cancel autopay. Ngày mai là hạn chót cancel autopay cho các hãng có autopay date là ngày 15 như Ambetter , CHC, Jefferson HP ... Các bạn cố gắng giải quyết nhé.
-- `[17:17 US | 05:17 VN]` **Kassie Duong**: em dung AQP
-- `[17:18 US | 05:18 VN]` **Kassie Duong**: chi @Kath Vo intergrate AQ dum em nha
-- `[17:20 US | 05:20 VN]` **Kath Vo**: done
-- `[17:28 US | 05:28 VN]` **Kassie Duong**: em done AQP
-- `[17:28 US | 05:28 VN]` **Andy Vo**: A dung AQP
-- `[18:45 US | 06:45 VN]` **Tam Phan**: @Andy Vo em xong chi muon AUT cho Agent
-- `[18:46 US | 06:46 VN]` **Andy Vo**: @Tam Phan em done AQP, chị dùng đi
-- `[18:48 US | 06:48 VN]` **Tam Phan**: ok em
-- `[18:48 US | 06:48 VN]` **Tam Phan**: Chi muon AQP
-- `[18:59 US | 06:59 VN]` **Tam Phan**: Done - AQP
-- `[19:16 US | 07:16 VN]` **Tan Dang**: anh muon AQP
-- `[19:52 US | 07:52 VN]` **Danny Pham**: danny dùng AL
-- `[20:42 US | 08:42 VN]` **Jessica Nguyen**: em xin code presidio nha anh @Danny Pham
-- `[20:43 US | 08:43 VN]` **Danny Pham**: @Jessica Nguyen 831186
-- `[20:49 US | 08:49 VN]` **Tan Dang**: anh dang dung AQP pls
-- `[21:20 US | 09:20 VN]` **Tan Dang**: done AQP
-- `[21:46 US | 09:46 VN]` **Danny Pham**: danny dùng AQ
-- `[22:34 US | 10:34 VN]` **Lucy Tran**: Em mượn ALP
-- `[23:30 US | 11:30 VN]` **Zach Nguyen**: Em mượn PT nha
-- `[23:30 US | 11:30 VN]` **Zach Nguyen**: @Danny Pham anh inter PT giup em
-- `[23:32 US | 11:32 VN]` **Lucy Tran**: @Lucy Tran wrote: > Em mượn ALP Done ALP logged out
-- `[23:32 US | 11:32 VN]` **Danny Pham**: @Zach Nguyen done e
-- `[00:38 US | 12:38 VN]` **Lucy Tran**: Em mượn ALP
-- `[00:41 US | 12:41 VN]` **Tan Dang**: anh muon AQP
-- `[00:52 US | 12:52 VN]` **Zach Nguyen**: @Danny Pham em xin code BCBS nha anh
-- `[00:53 US | 12:53 VN]` **Danny Pham**: @Zach Nguyen 97241003
-- `[00:53 US | 12:53 VN]` **Zach Nguyen**: @Danny Pham em xin Anthem luôn nha
-- `[00:54 US | 12:54 VN]` **Danny Pham**: @Zach Nguyen 807709
-- `[00:56 US | 12:56 VN]` **Zach Nguyen**: Thanks anh @Danny Pham
-- `[01:51 US | 13:51 VN]` **Zach Nguyen**: Em vẫn đang dùng PT
-- `[02:48 US | 14:48 VN]` **Lucy Tran**: @Lucy Tran wrote: > Em mượn ALP Done ALP logged out
-- `[02:51 US | 14:51 VN]` **Zach Nguyen**: Em tra cong PT
-- `[02:53 US | 14:53 VN]` **Mary Truong**: Ui giờ nầy CRM bị lỏi rùi
-- `[03:14 US | 15:14 VN]` **Tan Dang**: @Team anh dang dung AQP
-- `[03:25 US | 15:25 VN]` **Linda Nguyen**: Linda dùng AQP
-- `[04:05 US | 16:05 VN]` **Linda Nguyen**: done AQP
-- `[06:55 US | 18:55 VN]` **Zach Nguyen**: @Vanessa Nguyen chi inter PT giup em nha
-- `[06:58 US | 18:58 VN]` **Vanessa Nguyen**: @Zach Nguyen done
-- `[07:26 US | 19:26 VN]` **Linda Nguyen**: Linda dùng AQP
-- `[07:27 US | 19:27 VN]` **Linda Nguyen**: @Vanessa Nguyen integrate cổng giúp chị nha
-- `[07:30 US | 19:30 VN]` **Vanessa Nguyen**: @Linda Nguyen done chi
-- `[07:30 US | 19:30 VN]` **Linda Nguyen**: @Vanessa Nguyen thanks em
-- `[07:49 US | 19:49 VN]` **Zach Nguyen**: Em trả cổng PT
-- `[07:50 US | 19:50 VN]` **Linda Nguyen**: Done AQP
+- `[13:29 US | 01:29 VN]` **Darwin Bui**: @Danny Pham e xin mã GA, tự nhiên e bị văng ra ạ
+- `[13:31 US | 01:31 VN]` **Tiger Truong**: Tiger tra AQp
+- `[13:32 US | 01:32 VN]` **Kath Vo**: @Darwin Bui 181876
+- `[13:33 US | 01:33 VN]` **Sarah Thai**: @Kath Vo Dạ chị cho em xin code CHC PT ạ
+- `[13:35 US | 01:35 VN]` **Kath Vo**: @Sarah Thai em request về 6116
+- `[13:37 US | 01:37 VN]` **Lucy Tran**: Em mượn HSP HD
+- `[13:38 US | 01:38 VN]` **Sarah Thai**: Dạ nãy em nhập code về 6116 rồi, giờ nó bắt xác minh code qua email nữa ạ, chị @Kath Vo cho em xin code về email với ạ
+- `[13:42 US | 01:42 VN]` **Kassie Duong**: K muon AQ
+- `[13:45 US | 01:45 VN]` **Belfort Truong**: Em xin code Anthem nha chị @Kath Vo
+- `[13:45 US | 01:45 VN]` **Sarah Thai**: @Kath Vo dạ chị cho em xin code về email với ạ.
+- `[13:45 US | 01:45 VN]` **Kath Vo**: @Belfort Truong 945772
+- `[13:46 US | 01:46 VN]` **Kath Vo**: @Sarah Thai 483053
+- `[13:47 US | 01:47 VN]` **Lucy Tran**: Dạ cho em xin code NJ
+- `[13:48 US | 01:48 VN]` **Kath Vo**: @Lucy Tran 526450
+- `[13:50 US | 01:50 VN]` **Lucy Tran**: @Kath Vo wrote: > @Lucy Tran 526450 Chị cho em xin lại code
+- `[13:50 US | 01:50 VN]` **Kath Vo**: 567388
+- `[14:07 US | 02:07 VN]` **Linda Nguyen**: Done ALP
+- `[14:08 US | 02:08 VN]` **Belfort Truong**: @Kath Vo em xin code nha chị
+- `[14:11 US | 02:11 VN]` **Kath Vo**: @Belfort Truong 14588292
+- `[14:23 US | 02:23 VN]` **Zoe Nguyen**: em muon ALP
+- `[14:23 US | 02:23 VN]` **Horus Nguyen**: em vẫn đang dùng PT
+- `[14:27 US | 02:27 VN]` **Kassie Duong**: em done AQ, chuyen @Linda Nguyen , sau do la @Quynh Ngoc Nguyen
+- `[14:28 US | 02:28 VN]` **Linda Nguyen**: Linda dùng AQP
+- `[14:32 US | 02:32 VN]` **Anya Nguyen**: dạ em xin code ID với ạ chị @Kath Vo
+- `[14:33 US | 02:33 VN]` **Kath Vo**: @Anya Nguyen 686300
+- `[14:37 US | 02:37 VN]` **Horus Nguyen**: done PT
+- `[14:42 US | 02:42 VN]` **Linda Nguyen**: Done AQP, move chị @Quynh Ngoc Nguyen
+- `[14:42 US | 02:42 VN]` **Quynh Ngoc Nguyen**: Q dung AQP
+- `[14:53 US | 02:53 VN]` **Kassie Duong**: cho em code prescido nha chi @Kath Vo
+- `[14:58 US | 02:58 VN]` **Kath Vo**: @Kassie Duong 491523
+- `[14:59 US | 02:59 VN]` **Kassie Duong**: code expire roi chi cho em lai voi
+- `[15:02 US | 03:02 VN]` **Kath Vo**: 935086
+- `[15:04 US | 03:04 VN]` **Quynh Ngoc Nguyen**: done
+- `[15:12 US | 03:12 VN]` **Miranda Pham**: @Kath Vo cho em xin code GA a
+- `[15:15 US | 03:15 VN]` **Kath Vo**: @Miranda Pham 682310
+- `[15:15 US | 03:15 VN]` **Lucy Tran**: Dạ cho em xin code OR
+- `[15:15 US | 03:15 VN]` **Andy Vo**: A dùng AQP
+- `[15:15 US | 03:15 VN]` **Lucy Tran**: Done HSP HD
+- `[15:16 US | 03:16 VN]` **Kath Vo**: @Lucy Tran 806058
+- `[15:22 US | 03:22 VN]` **Zoe Nguyen**: em done ALP
+- `[15:23 US | 03:23 VN]` **Emma Tran**: em lấy ALP
+- `[15:23 US | 03:23 VN]` **Miranda Pham**: @Kath Vo cho e xin lại, no bị looiix]
+- `[15:26 US | 03:26 VN]` **Kath Vo**: 259372
+- `[15:27 US | 03:27 VN]` **Lucy Tran**: @Kath Vo chị cho lại code OR chị
+- `[15:27 US | 03:27 VN]` **Lucy Tran**: @Kath Vo Cho em xin lại code OR ạ
+- `[15:28 US | 03:28 VN]` **Kath Vo**: @Lucy Tran 141134
+- `[15:42 US | 03:42 VN]` **Lucy Tran**: Dạ cho em xin code NJ
+- `[15:52 US | 03:52 VN]` **Wendy Vo**: @Lucy Tran 800741
+- `[15:57 US | 03:57 VN]` **Miranda Pham**: @Kath Vo dạ cho em xin code CHC ạ
+- `[16:09 US | 04:09 VN]` **Wendy Vo**: @Miranda Pham 783488
+- `[16:10 US | 04:10 VN]` **Miranda Pham**: dạ cho em xin lại nó bị expire
+- `[16:18 US | 04:18 VN]` **Lucy Tran**: Dạ cho em xin code OR @Wendy Vo
+- `[16:22 US | 04:22 VN]` **Miranda Pham**: @Wendy Vo cho rm xin lại code nha
+- `[16:24 US | 04:24 VN]` **Wendy Vo**: 934298
+- `[16:50 US | 04:50 VN]` **Emily Nguyen**: e xin code penni với c @Kath Vo
+- `[16:52 US | 04:52 VN]` **Wendy Vo**: @Emily Nguyen 023359
+- `[17:09 US | 05:09 VN]` **Lucy Tran**: Dạ cho em xin code NJ
+- `[17:10 US | 05:10 VN]` **Wendy Vo**: @Lucy Tran 329683
+- `[17:10 US | 05:10 VN]` **Kassie Duong**: emma done ALP
+- `[17:16 US | 05:16 VN]` **Penny Van**: em mượn ALP ạ
+- `[17:25 US | 05:25 VN]` **Merce Tran**: Em dùng PT
+- `[17:26 US | 05:26 VN]` **Merce Tran**: Dạ chị @Wendy Vo inter cổng giúp em với ạ, em cám ơn chị
+- `[17:31 US | 05:31 VN]` **Wendy Vo**: done em
+- `[18:25 US | 06:25 VN]` **Andy Vo**: Done AQP, chuyển @Tiger Truong
+- `[18:26 US | 06:26 VN]` **Tiger Truong**: Tiger dung AQP
+- `[18:28 US | 06:28 VN]` **Merce Tran**: Done PT
+- `[18:34 US | 06:34 VN]` **Tiger Truong**: Tiger done AQP
+- `[18:47 US | 06:47 VN]` **Quynh Ngoc Nguyen**: Q dung AQP
+- `[18:59 US | 06:59 VN]` **Kassie Duong**: em muon ALP
+- `[19:00 US | 07:00 VN]` **Kassie Duong**: done ALP
+- `[19:01 US | 07:01 VN]` **Quynh Ngoc Nguyen**: done
+- `[19:32 US | 07:32 VN]` **Penny Van**: em mượn ALP ạ
+- `[19:34 US | 07:34 VN]` **Penny Van**: nhờ team integrate giúp em ạ
+- `[19:35 US | 07:35 VN]` **Rachel Ly**: em mượn AQ
+- `[19:37 US | 07:37 VN]` **Rachel Ly**: done
+- `[19:54 US | 07:54 VN]` **Rachel Ly**: done
+- `[19:54 US | 07:54 VN]` **Helen Le**: H dùng AQP
+- `[19:54 US | 07:54 VN]` **Tiger Truong**: @Helen Le tutu chi
+- `[19:55 US | 07:55 VN]` **Tiger Truong**: em mượn AUT trước cái
+- `[19:55 US | 07:55 VN]` **Helen Le**: ok e
+- `[20:01 US | 08:01 VN]` **Tiger Truong**: Move AQP @Helen Le
+- `[20:01 US | 08:01 VN]` **Helen Le**: H dùng AQP
+- `[20:27 US | 08:27 VN]` **Helen Le**: done
+- `[20:28 US | 08:28 VN]` **Danny Pham**: danny dung PT AQ
+- `[21:09 US | 09:09 VN]` **Penny Van**: Em done ALP
+- `[21:13 US | 09:13 VN]` **Rachel Ly**: em mượn AL
+- `[21:19 US | 09:19 VN]` **Rachel Ly**: done
+- `[21:47 US | 09:47 VN]` **Tiger Truong**: Tiger dung AQP
+- `[21:55 US | 09:55 VN]` **Zach Nguyen**: @Danny Pham em muon PT di ho so nha anh
+- `[22:02 US | 10:02 VN]` **Tiger Truong**: Tiger done AQP
+- `[22:03 US | 10:03 VN]` **Tiger Truong**: tiger dung lai aqp
+- `[22:14 US | 10:14 VN]` **Tiger Truong**: Tiger done AQP
+- `[22:34 US | 10:34 VN]` **Danny Pham**: Danny dung AQ
+- `[23:04 US | 11:04 VN]` **Zach Nguyen**: Em dùng PT
+- `[23:50 US | 11:50 VN]` **Zach Nguyen**: Inter lai giup em cong nha anh @Danny Pham
+- `[23:52 US | 11:52 VN]` **Danny Pham**: @Zach Nguyen done
+- `[00:20 US | 12:20 VN]` **Zach Nguyen**: done
+- `[01:27 US | 13:27 VN]` **Phuc Trinh**: Anh dung AQP
+- `[01:41 US | 13:41 VN]` **Phuc Trinh**: Done AQP, anh dung PT
+- `[01:49 US | 13:49 VN]` **Phuc Trinh**: Done PT
 
 - *The Best Rate Insurance*: Không có tin nhắn mới trong 24h qua.
 
@@ -216,126 +205,185 @@
 
 ### 📂 AGENT - SEAN NGO
 
-#### 💬 Support Agent– Ms Quyen Le (26 tin nhắn)
-- `[11:33 US | 23:33 VN]` **Sean Ngo**: @Quyen Le Em xin mail
-- `[11:37 US | 23:37 VN]` **Sean Ngo**: ACA done chi
-- `[11:46 US | 23:46 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=ab5847dca9271a80384c02db24298173eba12ba1 em gui CF
-- `[11:46 US | 23:46 VN]` **Sean Ngo**: @Quyen Le chi confirm H2A2
-- `[13:37 US | 01:37 VN]` **Phuc Trinh**: @Sean Ngo 2 vo chong thi nen de chung 1 contact chu dung tao 2 contact, anh da move deal Nghe Vo ve contact Chauthiminh Nguyen
-- `[13:37 US | 01:37 VN]` **Phuc Trinh**: Enrolled
-- `[15:23 US | 03:23 VN]` **Quyen Le**: khách done autho 2026 va 2027 NPN Quyen Done Consent nhé @Sean Ngo
-- `[15:48 US | 03:48 VN]` **Sean Ngo**: Noted lai lan 2 nhe chi @Quyen Le
-- `[15:48 US | 03:48 VN]` **Sean Ngo**: Can GC back moi di ho so duoc chi nhe
-- `[15:51 US | 03:51 VN]` **Sean Ngo**: Day AUt case nay de chuyen RTE nhe chi @Quyen Le
-- `[16:45 US | 04:45 VN]` **Quyen Le**: Khách note done autho nhé @Sean Ngo
-- `[18:21 US | 06:21 VN]` **Quyen Le**: @Quyen Le wrote: > @Sean Ngo wrote: > @Quyen Le Confirm giup em H2A2 hay H2A1 chi Quote H2A2 nhung ten Quote H2A1 a chi > final 2027 : H2A2 @Sean Ngo my mistake 2027: H2A1: - Tuyet : cần OB - Anh Tran về Việt Nam luôn - Preston: Medicaid ---> @Sean Ngo fix giúp Chị
-- `[18:23 US | 06:23 VN]` **Quyen Le**: Email: kenny.dinhnguyen@yahoo.com @Sean Ngo
-- `[18:26 US | 06:26 VN]` **Quyen Le**: @Sean Ngo
-- `[18:34 US | 06:34 VN]` **Quyen Le**: 2027 New ACA Email: lethikhanhnguyen59@gmail.com Pass: Newhome@2026
-- `[18:57 US | 06:57 VN]` **Quyen Le**: @Sean Ngo gửi link verify ACA case này nhé Cô đang ở Việt Nam nên Con gái tạo ACA để submit hồ sơ trước
-- `[18:58 US | 06:58 VN]` **Quyen Le**: 3
-- `[22:47 US | 10:47 VN]` **Wendy Vo**: [Duc Loc Huynh](https://app.thebestrateins.com/service/crm/contact/detail/9252a178-5106-4331-8e26-c81008863910) Khách mới ở Co. chị @Quyen Le anh @Tri Tran cho em xin xác nhận khách muốn mình hỗ trọ ACA để làm ghi danh nhé. Em cám ơn
-- `[23:18 US | 11:18 VN]` **Wendy Vo**: khách chưa có thẻ xanh, no SSN, và các thông tin di trú hợp pháp để điền vào hồ sơ nên không thể enroll, hoặc enroll cũng sẽ không được trợ cấp. Anh chị bổ sung thông tin giùm em với nhé, cho em xin các sô I-94 , Alien number, và ngày xác nhận tình trạng di trú hợp pháp của khách ạ.
-- `[02:21 US | 14:21 VN]` **Sean Ngo**: Done
-- `[08:01 US | 20:01 VN]` **Quyen Le**: @Sean Ngo check case này có ACA. account không Em, khách đang ở VN
-- `[08:04 US | 20:04 VN]` **Quyen Le**: case này công ty submit luôn nhé @Sean Ngo --> Em fix lại nhé
-- `[08:17 US | 20:17 VN]` **Quyen Le**: khách done consent @Sean Ngo
-- `[08:21 US | 20:21 VN]` **Quyen Le**: @Sean Ngo submit plan này $0 tị nạn nhé Em
-- `[08:24 US | 20:24 VN]` **Quyen Le**: 3
-- `[08:25 US | 20:25 VN]` **Quyen Le**: 4
+#### 💬 Support Agent– Ms Quyen Le (18 tin nhắn)
+- `[10:35 US | 22:35 VN]` **Sean Ngo**: Da end cover 2027 o TX nhe chi
+- `[12:40 US | 00:40 VN]` **Sean Ngo**: @Quyen Le Xin code gui ve phoen khach giup em nhe chi
+- `[12:55 US | 00:55 VN]` **Quyen Le**: Khách không thấy @Sean Ngo
+- `[12:59 US | 00:59 VN]` **Sean Ngo**: da resent roi chi
+- `[13:00 US | 01:00 VN]` **Quyen Le**: @Sean Ngo
+- `[13:03 US | 01:03 VN]` **Quyen Le**: 920891
+- `[14:20 US | 02:20 VN]` **Quyen Le**: @Tam Phan cho Quyên xin phone UHC nhé --> Chú Toàn sẽ gọi lên UHC update Agent Quyen Le
+- `[14:24 US | 02:24 VN]` **Tam Phan**: Medicare Khong chuyen Agent duoc khi gọi lên do Quyen
+- `[14:57 US | 02:57 VN]` **Quyen Le**: Vậy bây giời hướng dẫn Chú làm gì hả @Tam Phan
+- `[14:58 US | 02:58 VN]` **Tam Phan**: Chu van thich UHC ma nguoi agent kia da lam hay sao Quyen
+- `[14:59 US | 02:59 VN]` **Tam Phan**: neu muon giu chu nay , thi Quyen co the goi de drop UHC de chu tro ve lai wellpoint voi minh thang 1 , roi thang 2 enroll lai cho cho vo plan Y1 nay
+- `[15:18 US | 03:18 VN]` **Quyen Le**: case này không liên hệ được với khách nên deal lost nhé @Sean Ngo
+- `[15:19 US | 03:19 VN]` **Quyen Le**: Khách vẫn chưa quết địmh health Insurance. ----> deal lost nhé @Sean Ngo
+- `[15:20 US | 03:20 VN]` **Quyen Le**: khách vẫn còn suy nghĩ thêm --> deal lost nhé @Sean Ngo
+- `[16:57 US | 04:57 VN]` **Quyen Le**: Khách done consent --> @Sean Ngo process case này bằng ACA nhé Em
+- `[17:42 US | 05:42 VN]` **Quyen Le**: @Sean Ngo và @Tiger Truong khoan submit case này nhé --> khách có thay đổi
+- `[21:39 US | 09:39 VN]` **Quyen Le**: Done Authorize ---> @Sean Ngo process case này nhé Em
+- `[22:07 US | 10:07 VN]` **Quyen Le**: @Sean Ngo check case này submit chưa nhé Em
 
-#### 💬 Support Agent – Mr Tri Tran (Quyen Le) (39 tin nhắn)
-- `[10:57 US | 22:57 VN]` **Sean Ngo**: enroll plan bị tăng phí $375.98, need review quote @Quyen Le
-- `[11:06 US | 23:06 VN]` **Sean Ngo**: @Quyen Le em xin mail khach
-- `[11:08 US | 23:08 VN]` **Sean Ngo**: done enrolled
-- `[11:20 US | 23:20 VN]` **Sean Ngo**: @Quyen Le Khach nay can AUT moi chuyen RTE di ho so duoc chi nhe
-- `[13:01 US | 01:01 VN]` **Quyen Le**: case này process nhé @Sean Ngo Em gửi Autho case này luôn nhé khách đang chờ
-- `[13:14 US | 01:14 VN]` **Tri Tran**: @Sean Ngo Em submit Plan 2027-$671.15 Monthly-H5A2-$90k
-- `[13:14 US | 01:14 VN]` **Tri Tran**: @Sean Ngo Thong tin thanh toan: Quoc Nguyen Routing #: 291370918 Acct #: 5248521
-- `[13:17 US | 01:17 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=a9c2d2c4a1f1ae1d1d425020655eafa5ef8657fd em gui Cf
-- `[13:21 US | 01:21 VN]` **Sean Ngo**: Khach nay tu tao hay nho cty tao thi cho em bang chung neu khach nho Cty tao ACA giup nhe anh @Tri Tran
-- `[13:22 US | 01:22 VN]` **Sean Ngo**: con neu khach co ACA roi thi collect giup em nha anh @Tri Tran
-- `[13:22 US | 01:22 VN]` **Sean Ngo**: https://app.thebestrateins.com/service/crm/contact/detail/3d05464e-7fa4-44cd-92a3-0e169dcfe9ad Contact
-- `[13:25 US | 01:25 VN]` **Sean Ngo**: Case nay pending @Tri Tran em can collect day du tinh trang di tru cua khach nhe anh
-- `[14:20 US | 02:20 VN]` **Sean Ngo**: em gui roi nha chi @Quyen Le bao khach AUT giup em nhe
-- `[15:18 US | 03:18 VN]` **Quyen Le**: khách done consent nhé @Sean Ngo
-- `[15:39 US | 03:39 VN]` **Quyen Le**: case này submit nhé @Sean Ngo @Tiger Truong note Chị final premimum của khách này nhé ---> app WA không có option bỏ Chị Thanh không cần Insurance
-- `[15:54 US | 03:54 VN]` **Quyen Le**: case này xong chưa @Sean Ngo --> khách hỏi
-- `[15:56 US | 03:56 VN]` **Sean Ngo**: Done chi
-- `[16:00 US | 04:00 VN]` **Sean Ngo**: Ngoc Quynh Done
-- `[16:01 US | 04:01 VN]` **Sean Ngo**: Ngoc Lan Done
-- `[16:04 US | 04:04 VN]` **Quyen Le**: khách done consent nhé @Sean Ngo
-- `[16:24 US | 04:24 VN]` **Sean Ngo**: @Quyen Le Khach nay van giu State VA phai khong chi
-- `[16:25 US | 04:25 VN]` **Sean Ngo**: Case nay khach van giu State CO phai khong chi
-- `[16:26 US | 04:26 VN]` **Sean Ngo**: Vay Nhu Chu van o CO Quynh Tram Chu chuyen sang NV
-- `[16:26 US | 04:26 VN]` **Sean Ngo**: confirm giup em nhe chi @Quyen Le
-- `[16:27 US | 04:27 VN]` **Sean Ngo**: @Quyen Le cawse nay Xuan Nguyen van o CA phai khong chi
-- `[16:28 US | 04:28 VN]` **Quyen Le**: @Quyen Le wrote: > 10Dec2026: > - Tram move NV: dịa chỉ của Tram: 9375 S Tenaya Way Lv, Nv 89178 > - Ba và Mẹ move FL: dịa chỉ cua bame Tram: 2848 whistlewood Dr orlando, FL 32810 khách move nhé @Sean Ngo , Em xem note
-- `[16:31 US | 04:31 VN]` **Quyen Le**: hiện tại website NV bị crash nên dùng HSP ---> final premimum sẽ báo khách sau
-- `[16:34 US | 04:34 VN]` **Tri Tran**: @Sean Ngo Anh upload US Passport cả Gia Dinh luôn rôi Em. Copy cua SS thi chưa có, đang kiếm. Em process luôn nhe Em. Con ACA thi người Khách không nhớ vi trước đó Agent Mỹ lảm cho người khách. Em cần Anh text cho người ta là Khách đồng ý cho mỉnh Agent tao ACA ah?
-- `[16:37 US | 04:37 VN]` **Sean Ngo**: @Tri Tran minh can ACA cua khach nua nhe anh
-- `[16:38 US | 04:38 VN]` **Sean Ngo**: neu khach da co ACA roi minh phai nho khach chuyen AOR sang phia AOR cong ty, neu khach chua co ACA minh can collect bang chung khach yeu cau cong ty ho tro tao ACA cho khach anh nhe
-- `[16:40 US | 04:40 VN]` **Sean Ngo**: @Tri Tran ACA bang dac biet neu co roi thi minh khong ho tro tao duoc nua anh nhe, can khach collect ACA account nhe anh
-- `[16:49 US | 04:49 VN]` **Quyen Le**: case này process nhé @Sean Ngo
-- `[17:00 US | 05:00 VN]` **Quyen Le**: update authorize phone: (281) 827-7510: **TUYET HANG PHAM**
-- `[19:08 US | 07:08 VN]` **Tri Tran**: @Quyen Le Plan 2027-H2A1-$55k
-- `[19:11 US | 07:11 VN]` **Quyen Le**: @Sean Ngo check case này có ACA account không nhé Em --> mính submit ACA trước --> cuối tháng Dec2026 Cô về Authorize sau
-- `[21:01 US | 09:01 VN]` **Quyen Le**: 2027 : update receiving address 6674 Garden Woods Avenue , APT A, Brownsville, Texas 78526
-- `[21:01 US | 09:01 VN]` **Quyen Le**: @Sean Ngo
-- `[08:02 US | 20:02 VN]` **Quyen Le**: @Sean Ngo thấy case này không Em
-- `[08:17 US | 20:17 VN]` **Quyen Le**: khách done consent nhé @Sean Ngo
+#### 💬 Support Agent – Mr Tri Tran (Quyen Le) (79 tin nhắn)
+- `[10:24 US | 22:24 VN]` **Tiger Truong**: Không chị nếu chỉ có ACA mình không assign được agent ở bang thường
+- `[10:24 US | 22:24 VN]` **Quyen Le**: Vậy @Sean Ngo làm ACA cho khách trước nhé Em
+- `[10:25 US | 22:25 VN]` **Tiger Truong**: @Sean Ngo lên HSP check tạo ACA cho giống thông tin để kéo được app nha
+- `[10:27 US | 22:27 VN]` **Quyen Le**: @Tiger Truong 720-305-1966 Nam Namdoan4768@gmail.com Khách chưa có account ACA tại WA Mình không cần autho —> @Sean Ngo gửi consent đễ process luôn nhé
+- `[10:27 US | 22:27 VN]` **Quyen Le**: Final khách chọn Kaiser
+- `[10:32 US | 22:32 VN]` **Quyen Le**: Gọi Chi nhé @Tiger Truong
+- `[10:46 US | 22:46 VN]` **Quyen Le**: @Sean Ngo tạo deal case nay nhé. ——> @Tiger Truong chuyển hồ sơ Anh The Đang —-> Quyen nho khách autho
+- `[10:47 US | 22:47 VN]` **Tiger Truong**: @Sean Ngo nhớ data account ACA nha
+- `[10:57 US | 22:57 VN]` **Sean Ngo**: https://app.pandadoc.com/document/v2?token=a029f1630fef3e8af69fd5d4701f19011b519dc7 em gui CF
+- `[11:03 US | 23:03 VN]` **Sean Ngo**: collect proof Khach nho tao ACA nhe chi
+- `[11:10 US | 23:10 VN]` **Quyen Le**: Khách ký consent roi nhé @Sean Ngo
+- `[11:11 US | 23:11 VN]` **Sean Ngo**: Case nay can ACA Proof CF da ky la chuyen RTE @Tiger Truong
+- `[11:13 US | 23:13 VN]` **Sean Ngo**: @Tiger Truong Done Deal
+- `[11:20 US | 23:20 VN]` **Sean Ngo**: @Quyen Le Collect tinh trang di Tru Kim Ba luon chi nhe
+- `[11:28 US | 23:28 VN]` **Quyen Le**: khách verify rồi nhé @Sean Ngo
+- `[11:29 US | 23:29 VN]` **Sean Ngo**: @Quyen Le Khach chon Plan nao chi
+- `[11:30 US | 23:30 VN]` **Quyen Le**: khách đang ready @Tiger Truong gửi autho lại giú Chị nhé
+- `[11:34 US | 23:34 VN]` **Tiger Truong**: em đang vào
+- `[11:37 US | 23:37 VN]` **Tiger Truong**: Gửi rồi nhé chị
+- `[11:39 US | 23:39 VN]` **Quyen Le**: Khách đã làm xong hết 2027 trong ACA rồi @Sean Ngo --> Mình đang kéo về làm Agent lấy commission nhé Em
+- `[11:40 US | 23:40 VN]` **Tiger Truong**: @Sean Ngo tạo deal need agent contact đi để đi ACA đổi chủ hồ sơ đưa khách AUT rồi tính, cho The Dang Pham là chủ hồ sơ
+- `[11:51 US | 23:51 VN]` **Sean Ngo**: @Quyen Le Chua thay ho so duoc di chi nhe
+- `[11:54 US | 23:54 VN]` **Tiger Truong**: link quá hạn chưa thấy khách làm em vừa gửi lại
+- `[11:55 US | 23:55 VN]` **Sean Ngo**: @Tiger Truong Done
+- `[11:56 US | 23:56 VN]` **Quyen Le**: @Tiger Truong check khach done Autho nhé Em
+- `[11:57 US | 23:57 VN]` **Tiger Truong**: em thấy rồi chị tí em đi cho khách luôn
+- `[12:01 US | 00:01 VN]` **Sean Ngo**: @Tiger Truong Tao ACA giong voi DOB sai kuon phai khong
+- `[12:01 US | 00:01 VN]` **Sean Ngo**: de keo ve phai khong @Tiger Truong
+- `[12:03 US | 00:03 VN]` **Quyen Le**: Em note ưu tiên nhé @Sean Ngo
+- `[12:03 US | 00:03 VN]` **Sean Ngo**: @Quyen Le KHONG SAO CHI wa BAN DAC BIET BEN MANAGER SE DI SOM
+- `[12:04 US | 00:04 VN]` **Quyen Le**: ACA create proof
+- `[12:05 US | 00:05 VN]` **Tiger Truong**: để thông tin chủ hồ sơ aca rùi kéo về
+- `[12:07 US | 00:07 VN]` **Sean Ngo**: em gui chi bao khach Verify nhe chi
+- `[12:08 US | 00:08 VN]` **Sean Ngo**: 2 ACA lan chi nhe
+- `[12:12 US | 00:12 VN]` **Tiger Truong**: @Quyen Le chi ơi nhờ kháhc làm lại lần nữa nha em k biết sao nó lại hiện chưa AUT
+- `[12:15 US | 00:15 VN]` **Tiger Truong**: Dduowcj r nha chi gio em di ho so
+- `[12:42 US | 00:42 VN]` **Tiger Truong**: 12/17:**Enrolled (or) Renew** - Tiger - Plan: Streamlined Silver - Premium: $12.49 - Effective date: 01/01/2027 - HH4A2 Income $40k - Authorized portal:ALP **Need:** - 1st payment:
+- `[13:00 US | 01:00 VN]` **Tiger Truong**: @Quyen Le Em đã đi lại và gửi AUT cho khách qua (318) 250-7222 chị nhiowf khach AUT nha
+- `[13:33 US | 01:33 VN]` **Quyen Le**: @Tiger Truong xem giúp Chị khách Autho thành công chưa Em
+- `[13:34 US | 01:34 VN]` **Tiger Truong**: @Sean Ngo vao alp check giup nha
+- `[13:42 US | 01:42 VN]` **Quyen Le**: @Sean Ngo gửi link khách thanh toán 02 hồ sơ này nhé Em Khách muốn trực tiếp thanh toán
+- `[13:43 US | 01:43 VN]` **Sean Ngo**: @Tiger Truong xu ly ntn Bro
+- `[13:44 US | 01:44 VN]` **Sean Ngo**: khon gui link duoc chi khahc gui thanh toan minh pay thoi chi
+- `[13:47 US | 01:47 VN]` **Quyen Le**: Vậy @Sean Ngo xin Zelle công ty nhé --> Khách Zelle Công ty trước và mình thanh toán luôn cho khách Em có extra 01 ngày đi và 1 ngày về cho khách phải không @Sean Ngo
+- `[13:59 US | 01:59 VN]` **Quyen Le**: @Tam Phan cho Quyên xen Zelle công ty nhé
+- `[14:02 US | 02:02 VN]` **Sean Ngo**: ngay bay 01/02 ngay ve 01/17 vay em lui ngay ve xuong 1 ngay la 01/18 nhe chi cho khach Nguyen Lien Thi Phuong ngayf bay 12/21 ngay ve 01/17 em lui them mot ngay ve 01/18 nhe chi @Quyen Le Confimr em gui lai quote
+- `[14:02 US | 02:02 VN]` **Sean Ngo**: quote voi chipcost 1k nhe chi
+- `[14:03 US | 02:03 VN]` **Tam Phan**: payment@thebestrateins.com
+- `[14:07 US | 02:07 VN]` **Sean Ngo**: Nguyen Lien Thi Phuong
+- `[14:07 US | 02:07 VN]` **Quyen Le**: @Quyen Le wrote: > Case này khách final rồi nhé @Rosy Pham, em gửi consent nhé : > - Dental và Vision: Hieu Le DVH112625_choose monthly 186.45 > - Health: CHC monthly $o @Sean Ngo check dental và vision case này vẫn bình thường phải không Em ? commision đang là 70/30 ?
+- `[14:08 US | 02:08 VN]` **Sean Ngo**: Nguyen Van Chi
+- `[14:09 US | 02:09 VN]` **Sean Ngo**: Done Author ALP
+- `[14:12 US | 02:12 VN]` **Quyen Le**: khách đang chọn plan nào --> print info 2027 nhé @Sean Ngo
+- `[14:14 US | 02:14 VN]` **Quyen Le**: got them
+- `[14:30 US | 02:30 VN]` **Sean Ngo**: 12/17 Call UHOne Plan Dental Active Case Number: 204254387 - khach cu thanh toan hang thang thi se lien tuc duoc Active chi nhe
+- `[16:58 US | 04:58 VN]` **Quyen Le**: Em check commisson case này chưa @Sean Ngo
+- `[16:59 US | 04:59 VN]` **Sean Ngo**: Partial á chị
+- `[17:01 US | 05:01 VN]` **Quyen Le**: case này khách không trả lời ---> deal lost nhé @Sean Ngo
+- `[17:10 US | 05:10 VN]` **Quyen Le**: gửi plan lại khách hàng 17Dec2026
+- `[17:13 US | 05:13 VN]` **Quyen Le**: case này deal lost nhé @Sean Ngo --> khách không trả lời
+- `[17:17 US | 05:17 VN]` **Quyen Le**: case nà y khách không trả lời nên deal lost nhé @Sean Ngo
+- `[21:33 US | 09:33 VN]` **Quyen Le**: Người Chị verify ACA luôn nhé @Sean Ngo
+- `[21:51 US | 09:51 VN]` **Quyen Le**: case này khách muốn lấy plan $0 tị nạn ---> mình submit nhé @Sean Ngo
+- `[22:22 US | 10:22 VN]` **Quyen Le**: 02 case này process nhé @Sean Ngo , Khách note done Autho rồi, support noted too
+- `[22:29 US | 10:29 VN]` **Quyen Le**: check gửi suucess cho khách nhé Em @Sean Ngo
+- `[23:01 US | 11:01 VN]` **Quyen Le**: Case này process nhé @Sean Ngo Done autho NPN Tri
+- `[23:23 US | 11:23 VN]` **Wendy Vo**: Khách Quoc Nguyen đãng có nhiều app ở MKP nên cần gọi MKP để check current app và đổi AOR Anh Pham 20011862
+- `[23:29 US | 11:29 VN]` **Tri Tran**: @Wendy Vo A se noi voi Khach ngày mai gọi MKP ma xin chuyen AOR qua Anh Pham
+- `[23:32 US | 11:32 VN]` **Wendy Vo**: Dạ em thấy ACA của khách chưa có app nào hết, nhưng khách đang trong 1 app khác nữa
+- `[23:32 US | 11:32 VN]` **Wendy Vo**: để em try apply H5A2, nếu system báo pending thì nhờ khách gọi anh nhé
+- `[23:56 US | 11:56 VN]` **Wendy Vo**: anh @Tri Tran em đã apply được cho 2 người lớn, 3 bé đã có medicaid. Do Vikkie Le Vo đang là potential Medicaid nên em tách plan thành 2 group để thuận tiện f/u hồ sơ
+- `[23:59 US | 11:59 VN]` **Wendy Vo**: enrolled Eff 01/01/27 - split 2 groups - No upload Quoc Nguyen - $343.20 Vikkie Vo - $327.95 need 1st payment
+- `[00:07 US | 12:07 VN]` **Quyen Le**: @Sean Ngo process case này và gửi thông tin cho khách qua email nhé Em
+- `[00:34 US | 12:34 VN]` **Wendy Vo**: 12/15: **Enrolled Nguyen Hoang Quan Ho **- Tiger - Plan:Oscar Premier Bronze Simple MultiCondition Care $5500 $50 - Premium: $29.52 - Broker effective date:01/01/2027 - HH4A1 Income $40k **Need:** - 1st payment
+- `[00:35 US | 12:35 VN]` **Wendy Vo**: 12/15: **Renew** Chien Nguyen Ho - Tiger - Plan: Streamlined silver - Premium: $83.79 - Effective date: 01/01/2027 - HH4A1 Income $40k - Authorized portal:Tri Tran **Need:** - 1st payment:
+- `[00:49 US | 12:49 VN]` **Tri Tran**: @Wendy Vo Thong tin thanh toan: Quoc Nguyen Routing #: 291370918 Acct #: 5248521
+- `[03:32 US | 15:32 VN]` **Tiger Truong**: cần SSN ANH HUY TRAN nha anh chị @Quyen Le @Tri Tran
+- `[06:42 US | 18:42 VN]` **Sean Ngo**: @Quyen Le em xin Bacnk Account cua khach nhe chi Oscsar not Accept Debit Card chi nhe
+- `[07:09 US | 19:09 VN]` **Sean Ngo**: @Quyen Le em xin Bank Account cua khach de 1st PM luon chi nhe
 
-#### 💬 MAIN SUPPORT (1 tin nhắn)
-- `[16:05 US | 04:05 VN]` **Sean Ngo**: 4 khach nay can quote coffirm nhe chi mai deadline a
+#### 💬 MAIN SUPPORT (2 tin nhắn)
+- `[10:17 US | 22:17 VN]` **Sean Ngo**: em muon HSP Quyen Le
+- `[12:11 US | 00:11 VN]` **Sean Ngo**: Em muon HSP Tri Tran
 
 
 ---
 
 ### 📂 AGENT - ANYA
 
-#### 💬 Support Agent – Mr Khanh Nguyen (42 tin nhắn)
-- `[10:12 US | 22:12 VN]` **Tiger Truong**: Khách mới chưa APP dk a
-- `[10:22 US | 22:22 VN]` **Tiger Truong**: Đi được anh nhưng đi new app k có NPN
-- `[10:52 US | 22:52 VN]` **Tiger Truong**: Vẫn chưa verify
-- `[10:56 US | 22:56 VN]` **Tiger Truong**: Khách này em chưa đi ACA mà thấy có app 2027 rồi á anh. Anh AUT để check nha
-- `[10:57 US | 22:57 VN]` **Tiger Truong**: Ok thì em đi app 2027 nha
-- `[10:59 US | 22:59 VN]` **Tiger Truong**: case này em cũng thấy có App 2027 và không kéo app được anh thử AUT 2027 nha
-- `[11:20 US | 23:20 VN]` **Khanh Nguyen**: em đi Aca nha, app này chung với ba mẹ
-- `[11:21 US | 23:21 VN]` **Khanh Nguyen**: đi app mới aca 2027 đi em, vẫn còn dưới ba mẹ
-- `[12:06 US | 00:06 VN]` **Khanh Nguyen**: đi giúp anh deal này @Tiger Truong
-- `[12:06 US | 00:06 VN]` **Tiger Truong**: <b>Assignee</b><br/> (was Sarah Thai)
-- `[12:50 US | 00:50 VN]` **Tiger Truong**: Application ID: 8723508186 submitted 12/13/2026 Upload:Then, by Mar 18, submit documents to confirm Linh Bich‘s citizenship.
-- `[12:51 US | 00:51 VN]` **Khanh Nguyen**: @Sarah Thai
-- `[12:51 US | 00:51 VN]` **Khanh Nguyen**: Gửi Aut luôn em @Tiger Truong
-- `[12:52 US | 00:52 VN]` **Tiger Truong**: 10p nua nha a
-- `[12:55 US | 00:55 VN]` **Tiger Truong**: Application ID: 8723784341 submitted 12/13/2026 Upload:Then, by Mar 18, submit documents to confirm Phuong Hoang Thai Tri‘s immigration status for coverage and financial help.
-- `[12:57 US | 00:57 VN]` **Tiger Truong**: @Khanh Nguyen done anh
-- `[13:03 US | 01:03 VN]` **Tiger Truong**: Application ID: 8724053042 submitted 12/13/2026
-- `[13:15 US | 01:15 VN]` **Khanh Nguyen**: AUT em @Tiger Truong
-- `[13:18 US | 01:18 VN]` **Khanh Nguyen**: <b>Assignees</b><br/> (was Sarah Thai)
-- `[14:01 US | 02:01 VN]` **Tiger Truong**: Chưa AUT cần ACA trc dkd a
-- `[14:02 US | 02:02 VN]` **Khanh Nguyen**: đúng rồi e
-- `[14:03 US | 02:03 VN]` **Khanh Nguyen**: mấy khách này dính app 2027 với ba me
-- `[14:17 US | 02:17 VN]` **Tiger Truong**: Upload:Then, by Mar 18, submit documents to confirm Phuong Hoang Truong‘s immigration status for coverage and financial help.
-- `[14:19 US | 02:19 VN]` **Tiger Truong**: Em muon cong 10p nha
-- `[14:19 US | 02:19 VN]` **Khanh Nguyen**: no
-- `[14:19 US | 02:19 VN]` **Khanh Nguyen**: cho anh 5p
-- `[14:20 US | 02:20 VN]` **Tiger Truong**: oki a zi anh sai i em ăn cơm tí
-- `[14:22 US | 02:22 VN]` **Khanh Nguyen**: AUT done
-- `[14:38 US | 02:38 VN]` **Khanh Nguyen**: đây em @Tiger Truong
-- `[14:42 US | 02:42 VN]` **Tiger Truong**: Em sai nha
-- `[16:12 US | 04:12 VN]` **Tiger Truong**: https://app.pandadoc.com/document/v2?token=aa210f756d9a00b088d3f32d417bae53dc6e6a19
-- `[16:15 US | 04:15 VN]` **Khanh Nguyen**: ủa đã AUt2027 hsp anh rồi mà @Tiger Truong
-- `[16:16 US | 04:16 VN]` **Tiger Truong**: để tí em check lại thử
-- `[16:17 US | 04:17 VN]` **Khanh Nguyen**: đang nhắn khach làm AUT2026 cho em luon
-- `[16:20 US | 04:20 VN]` **Tiger Truong**: H2A1 done
-- `[16:30 US | 04:30 VN]` **Khanh Nguyen**: @Tiger Truong check giúp anh Humana khách này okie không em
-- `[16:32 US | 04:32 VN]` **Tiger Truong**: @Khanh Nguyen Anh lấy được link khách k gửi em với sao em kiếm k ra ta
-- `[16:33 US | 04:33 VN]` **Khanh Nguyen**: https://app.thebestrateins.com/service/crm/deal/detail/85faa3a3-c73b-4c92-bd63-4b19135571a4
-- `[16:47 US | 04:47 VN]` **Tiger Truong**: Status Active/Future Active
-- `[17:12 US | 05:12 VN]` **Tiger Truong**: Application ID: 8724764496 submitted 12/13/2026
-- `[08:20 US | 20:20 VN]` **Tiger Truong**: @Anya Nguyen Gọi giúp em
-- `[08:20 US | 20:20 VN]` **Tiger Truong**: <b>Assignee</b><br/> (was Tiger Truong)
+#### 💬 Support Agent – Mr Khanh Nguyen (68 tin nhắn)
+- `[13:48 US | 01:48 VN]` **Sarah Thai**: Dạ chưa hiện trong portal nhé anh
+- `[13:50 US | 01:50 VN]` **Khanh Nguyen**: anh cần gọi hãng. Vì hiện tại không có proof để chứng minh anh phúc đã enrolled
+- `[13:53 US | 01:53 VN]` **Anya Nguyen**: dạ anh nhắn khách 3w với e được ko ạ
+- `[13:54 US | 01:54 VN]` **Khanh Nguyen**: khách đi học rồi em
+- `[13:54 US | 01:54 VN]` **Khanh Nguyen**: @Tiger Truong
+- `[13:54 US | 01:54 VN]` **Khanh Nguyen**: help a
+- `[13:55 US | 01:55 VN]` **Anya Nguyen**: ah em quên mkp làm 24/7 khách về vẫn gọi được ạ
+- `[13:55 US | 01:55 VN]` **Tiger Truong**: Van Dat Pham còn active 2026 cancel cuối năm 2026 hả a
+- `[13:57 US | 01:57 VN]` **Khanh Nguyen**: oke để anh take
+- `[13:59 US | 01:59 VN]` **Anya Nguyen**: dạ anh nhắn khách giúp em nào khách về e sẽ 3w ạ
+- `[14:00 US | 02:00 VN]` **Khanh Nguyen**: để anh xủ case này cho @Anya Nguyen
+- `[14:00 US | 02:00 VN]` **Anya Nguyen**: dạ anh
+- `[14:15 US | 02:15 VN]` **Sarah Thai**: Dạ em call hãng thì họ bảo khách vẫn chưa đăng ký cho năm 2027 nhé anh, no ref, rep: Jose/SR
+- `[14:18 US | 02:18 VN]` **Anya Nguyen**: 12.17 dạ em đã make payment full year cho khách rồi ạ, total amount 334.8 - AN
+- `[14:20 US | 02:20 VN]` **Khanh Nguyen**: @Phuc Trinh
+- `[14:42 US | 02:42 VN]` **Khanh Nguyen**: @Anya Nguyen gọi khách hỗ trợ AUt + CF nha, khách đợi
+- `[14:43 US | 02:43 VN]` **Anya Nguyen**: https://app.thebestrateins.com/service/crm/contact/detail/06088e7d-d02f-4270-92e3-3956803ab762 dạ Tien Dung Nguyen + Thi Tu Trinh Nguyen trên portal ID ko có plan cho 2027 ạ
+- `[14:46 US | 02:46 VN]` **Sarah Thai**: Dạ em data lên CRM rồi ạ
+- `[14:50 US | 02:50 VN]` **Sarah Thai**: Dạ em đã cancel autopay + Autorenew ạ
+- `[14:53 US | 02:53 VN]` **Sarah Thai**: Dạ em đã cancel autopay + Autorenew
+- `[14:53 US | 02:53 VN]` **Anya Nguyen**: dạ khách ký CF rồi ạ, e đang nhờ gửi aut
+- `[14:58 US | 02:58 VN]` **Anya Nguyen**: [https://app.thebestrateins.com/service/crm/contact/detail/1be44c22-3adc-41a9-8e81-8823fc56fd5f](https://app.thebestrateins.com/service/crm/contact/detail/1be44c22-3adc-41a9-8e81-8823fc56fd5f) Van Dat Pham + Thi Thuy Linh Nguyen trên portal ko có plan 2027 ạ
+- `[15:04 US | 03:04 VN]` **Khanh Nguyen**: @Sarah Thai em gọi lại hãng cũ của khách Wellpoint xem 2027 hãng auto renew she đi plan nào
+- `[15:04 US | 03:04 VN]` **Anya Nguyen**: https://app.thebestrateins.com/service/crm/contact/detail/89bfe044-dca5-477a-85bf-521d919fede0 Minh Phu Dang ko có plan năm 2027 ạ
+- `[15:09 US | 03:09 VN]` **Anya Nguyen**: https://app.thebestrateins.com/service/crm/contact/detail/413bd8f1-ae58-4ace-a372-a024dab6ba54 Thi Phuong Hoa Nguyen + Viet Hung Dang ko có plan 2027 trên portal ạ
+- `[15:12 US | 03:12 VN]` **Anya Nguyen**: [https://app.thebestrateins.com/service/crm/contact/detail/ae566c41-2cd8-4896-99dd-4fb61adbdee6](https://app.thebestrateins.com/service/crm/contact/detail/ae566c41-2cd8-4896-99dd-4fb61adbdee6) Anh Hai Nguyen + Thi Ngoc Hoang trên portal ko show plan 2027 ạ
+- `[15:22 US | 03:22 VN]` **Khanh Nguyen**: em gọi thử ID health deal Anh Hai Nguyen thử xem có bị autorerew không, anh lo
+- `[16:06 US | 04:06 VN]` **Sarah Thai**: Dạ em call (833) 713-1304 wellpoint thì họ nói thấy khách đi 2027 là CHC - plan: Community DualCare Access No ref; rep: Monica/SR
+- `[16:07 US | 04:07 VN]` **Khanh Nguyen**: wwhat
+- `[16:07 US | 04:07 VN]` **Khanh Nguyen**: anh đau dầu luon
+- `[16:07 US | 04:07 VN]` **Sarah Thai**: Nãy em gọi cho CHC thì họ bảo ko có plan nào cho 2027, gọi cho wellpoint thì họ bảo thấy khách có plan CHC
+- `[16:08 US | 04:08 VN]` **Anya Nguyen**: 12.17 dạ em gọi case Anh Hai Nguyen plan khách đang active tới 12/31/2026 trên hệ thống ko thấy có enroll cho năm 2027 ạ, rep: Ben - AN
+- `[16:08 US | 04:08 VN]` **Sarah Thai**: Giờ cần gọi lại CHC không anh
+- `[16:08 US | 04:08 VN]` **Khanh Nguyen**: gọi lại CHC đi em
+- `[16:08 US | 04:08 VN]` **Khanh Nguyen**: tụi CHC làm việc chán
+- `[16:08 US | 04:08 VN]` **Khanh Nguyen**: nhưng em lo case IL ik
+- `[16:08 US | 04:08 VN]` **Khanh Nguyen**: nhừ Anya hỗ trợ gọi case nay
+- `[16:09 US | 04:09 VN]` **Khanh Nguyen**: @Anya Nguyen giúp nha
+- `[16:09 US | 04:09 VN]` **Anya Nguyen**: dạ anh
+- `[16:43 US | 04:43 VN]` **Anya Nguyen**: 12.17 dạ em gọi hỏi hồ sơ của khách đang show pending trên system, active vào 01.01.2027, thẻ cứng đã được gửi ra khách sẽ nhận được trong 10-14 ngày làm việc, ref: 41379746 - AN
+- `[17:27 US | 05:27 VN]` **Khanh Nguyen**: dã AUT chưa em
+- `[17:32 US | 05:32 VN]` **Anya Nguyen**: dạ chưa ạ em đang nhờ lại manager đang giữ cổng gửi
+- `[17:34 US | 05:34 VN]` **Khanh Nguyen**: Anya gọi vp này hỏi bsi 2027 có nhận bh Harbor Health (sử dụng First Health Network) không? Trên website thì có show him in network
+- `[17:46 US | 05:46 VN]` **Anya Nguyen**: dạ phải đi lại hồ sơ case này chưa có app ạ, Tiger break rồi lát e nhờ Danny đi lại
+- `[17:50 US | 05:50 VN]` **Anya Nguyen**: @Khanh Nguyen dạ e gọi rep ở vp Dr Ninh Nguyen nói chưa xác định được list hãng bảo hiểm nào cho năm 2027, Dr Ninh Nguyen vẫn đang xử lý nhưng hiện tại thì Harbor bác ko nhận ạ
+- `[17:50 US | 05:50 VN]` **Khanh Nguyen**: okie em
+- `[18:32 US | 06:32 VN]` **Tiger Truong**: @Khanh Nguyen em gửi rồi nha a
+- `[18:34 US | 06:34 VN]` **Khanh Nguyen**: em đi hết chọ. plan này kia, sau đó edit lại tên thừ cho ko @Tiger Truong
+- `[18:34 US | 06:34 VN]` **Tiger Truong**: em nghĩ được anh để em thử
+- `[19:49 US | 07:49 VN]` **Khanh Nguyen**: em check deal này ok chưa
+- `[19:50 US | 07:50 VN]` **Khanh Nguyen**: AuT @Tiger Truong
+- `[19:50 US | 07:50 VN]` **Khanh Nguyen**: Aut @Tiger Truong
+- `[19:57 US | 07:57 VN]` **Tiger Truong**: chưa anh resend lại rồi nha
+- `[19:59 US | 07:59 VN]` **Tiger Truong**: send
+- `[20:00 US | 08:00 VN]` **Tiger Truong**: Send
+- `[21:50 US | 09:50 VN]` **Tiger Truong**: chưa được a
+- `[21:50 US | 09:50 VN]` **Tiger Truong**: resend **Last known step –** Persona ID verification
+- `[21:50 US | 09:50 VN]` **Khanh Nguyen**: gửi lại
+- `[21:52 US | 09:52 VN]` **Tiger Truong**: Done anh để em đi luôn
+- `[21:52 US | 09:52 VN]` **Tiger Truong**: **Last known step –** Persona ID verification
+- `[22:03 US | 10:03 VN]` **Khanh Nguyen**: +1 (832) 416-6532 @Tiger Truong
+- `[22:04 US | 10:04 VN]` **Khanh Nguyen**: gửi lại
+- `[22:04 US | 10:04 VN]` **Tiger Truong**: done AUT em tiện đi lun
+- `[22:04 US | 10:04 VN]` **Khanh Nguyen**: ủa
+- `[22:14 US | 10:14 VN]` **Tiger Truong**: Con 1 cai nay thoi nha a
+- `[22:17 US | 10:17 VN]` **Khanh Nguyen**: .
+- `[22:18 US | 10:18 VN]` **Khanh Nguyen**: .
+- `[22:19 US | 10:19 VN]` **Khanh Nguyen**: của mẹ Tuyet Anh thi bui
 
 - *Khanh Nguyen Team (Internal)*: Không có tin nhắn mới trong 24h qua.
 
@@ -343,64 +391,22 @@
 
 ### 📂 AGENT - IVY
 
-#### 💬 Support Agent- Mr Tri Chau (57 tin nhắn)
-- `[18:42 US | 06:42 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[18:50 US | 06:50 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[18:50 US | 06:50 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/>
-- `[18:51 US | 06:51 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/>
-- `[18:52 US | 06:52 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/>
-- `[18:52 US | 06:52 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[18:54 US | 06:54 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Tiger Truong, Ivy Le)
-- `[18:57 US | 06:57 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[18:58 US | 06:58 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[18:59 US | 06:59 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[19:02 US | 07:02 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Cheryl To)
-- `[19:10 US | 07:10 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[19:34 US | 07:34 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Tiger Truong, Ivy Le)
-- `[20:05 US | 08:05 VN]` **Jay (Tri Chau) Ly**: @Mary Truong Thẻ mới nha chị
-- `[23:12 US | 11:12 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:13 US | 11:13 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:13 US | 11:13 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:13 US | 11:13 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:14 US | 11:14 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:15 US | 11:15 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:15 US | 11:15 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:16 US | 11:16 VN]` **Jay (Tri Chau) Ly**: @Mary Truong Trong CRM có rồi nha chị
-- `[23:16 US | 11:16 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:17 US | 11:17 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:17 US | 11:17 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:18 US | 11:18 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:58 US | 11:58 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:59 US | 11:59 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:59 US | 11:59 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[23:59 US | 11:59 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:00 US | 12:00 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:00 US | 12:00 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:00 US | 12:00 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:01 US | 12:01 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:01 US | 12:01 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:02 US | 12:02 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:03 US | 12:03 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:06 US | 12:06 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:06 US | 12:06 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:08 US | 12:08 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:08 US | 12:08 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:09 US | 12:09 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:10 US | 12:10 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:10 US | 12:10 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:10 US | 12:10 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[00:30 US | 12:30 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[01:15 US | 13:15 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[01:16 US | 13:16 VN]` **Jay (Tri Chau) Ly**: <b>Assignee</b><br/> (was Ivy Le)
-- `[01:24 US | 13:24 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Plan 2026 của khách là $0, số nợ (Past Due) cũng là $0, nhưng tháng 12 khách nhận bill $540.43. Em cho bạn gọi để kiểm tra có vấn đề gì không nha
-- `[01:27 US | 13:27 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Khách đã enroll plan Ambetter 2027 với 1 agent khác, khách đã đóng 1st payment và set up auto payment với Ambetter. Anh kéo khách về và đổi plan BCBS cho khách, em cho bạn gọi để lấy lại refund cho khách và hủy auto payment ở Ambetter nha
-- `[01:31 US | 13:31 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Ngày 11/25 khách có đến SimonMed để siêu âm, anh thấy trên account khách chỉ phải trả $23.92, nhưng hôm đó SimonMed lấy của khách $102.46. Em cho bạn gọi để hỏi lí do và đòi refund lại cho khách
-- `[02:52 US | 14:52 VN]` **Jay (Tri Chau) Ly**: @Anya Nguyen Sáng em nhớ check dùm anh xem bên specialist đã nhận được referral chưa nhé
-- `[02:55 US | 14:55 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Em cho bạn gọi để check lại bill $89.20, bill đó chưa thấy có bảo hiểm chi trả
-- `[08:14 US | 20:14 VN]` **Tiger Truong**: @Fiona LeXử lý task này giúp mình thắc mắc gì nhắn hỏi nha.
-- `[08:16 US | 20:16 VN]` **Tiger Truong**: @Anni Le Xử lí task này nha mình thắc mắc gì nhắn hỏi nha.
-- `[08:17 US | 20:17 VN]` **Tiger Truong**: @Logan Tran xử lý task này giúp mình nha thắc mắc gì nhắn hỏi
-- `[08:18 US | 20:18 VN]` **Tiger Truong**: @Logan Tran
+#### 💬 Support Agent- Mr Tri Chau (15 tin nhắn)
+- `[10:18 US | 22:18 VN]` **Tiger Truong**: @Fiona Le Gọi nha
+- `[10:27 US | 22:27 VN]` **Fiona Le**: @Tiger Truong wrote: > @Fiona Le Gọi nha cc: @Jay (Tri Chau) Ly - 12/17: Called Dr. Cindy Bui's office, unavailable to reply ạ em sẽ gọi lại sau ạ
+- `[13:24 US | 01:24 VN]` **Mary Truong**: 12/17 Thẻ khách ko pay được em @Jay (Tri Chau) Ly
+- `[14:57 US | 02:57 VN]` **Mary Truong**: 12/17 thẻ ko pay được em @Jay (Tri Chau) Ly
+- `[17:29 US | 05:29 VN]` **Fiona Le**: @Jay (Tri Chau) Ly -12/17: Em vừa gọi lại được văn phòng bác sĩ Dr. Cindy Bui tuy nhiên thì họ nói là thẻ của khác đang ineligible, thẻ của khách có hiệu lực tự 01/01/27 nên hiện tại thẻ BH của khách chưa đc active để tạo lịch hẹn khám bác sĩ được ạ
+- `[17:34 US | 05:34 VN]` **Jay (Tri Chau) Ly**: @Fiona Le Họ cho lấy hẹn trước không em, cứ để vào hồ sơ trước. Rồi lúc 01/01/27 bảo hiểm active rồi họ gọi lại để confirm với khách thôi
+- `[17:35 US | 05:35 VN]` **Jay (Tri Chau) Ly**: @Mary Truong Chị vào trả lại nha, do 3 số CVV của khách thay đổi. Khách vừa cập nhật lại, em có note trong deal
+- `[17:37 US | 05:37 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Bác sĩ Khoinguyen đã fax hết giấy tờ qua rồi. Em cho bạn gọi lại để lấy hẹn cho cô ở bác sĩ George Scott nha
+- `[17:42 US | 05:42 VN]` **Fiona Le**: @Jay (Tri Chau) Ly wrote: > @Fiona Le Họ cho lấy hẹn trước không em, cứ để vào hồ sơ trước. Rồi lúc 01/01/27 bảo hiểm active rồi họ gọi lại để confirm với khách thôi dạ em có hỏi rồi họ bảo không ạ
+- `[17:46 US | 05:46 VN]` **Fiona Le**: @Jay (Tri Chau) Ly wrote: > @Tiger Truong Bác sĩ Khoinguyen đã fax hết giấy tờ qua rồi. Em cho bạn gọi lại để lấy hẹn cho cô ở bác sĩ George Scott nha -12/17: Dạ em vừa gọi cho văn phòng Scott thì máy unavailable to reply ạ, em sẽ gọi check lại vào ngày mai ạ
+- `[17:48 US | 05:48 VN]` **Jay (Tri Chau) Ly**: @Mary Truong Em đóng rồi nha chị
+- `[17:59 US | 05:59 VN]` **Jay (Tri Chau) Ly**: @Tiger Truong Khách có bill từ bệnh viện, nhưng giờ khách không có đi làm, thu nhập thấp, em hướng dẫn bạn gọi để xin financial assistance của bệnh viện nha em, kêu họ gửi form về email của khách để khách điền
+- `[18:09 US | 06:09 VN]` **Tiger Truong**: @Logan Tran mai Tiger hướng dẫn case này nhen
+- `[20:30 US | 08:30 VN]` **Mary Truong**: 12/17 thể ko rút được tiền dù có set autopay 15th @Jay (Tri Chau) Ly
+- `[02:26 US | 14:26 VN]` **Jay (Tri Chau) Ly**: @Mary Truong Hãng còn nợ khách $38.08, nên sẽ trừ dần, không cần đóng 1st payment nha chị. Nhưng vẫn cần follow up
 
 - *Support Agent – Mr Hao Hua (Cali)*: Không có tin nhắn mới trong 24h qua.
 
@@ -408,11 +414,10 @@
 
 ### 📂 AGENT - SARAH(TX)
 
-#### 💬 Support Agent – Ms Quyen Thuy Do Nguyen (TX) (4 tin nhắn)
-- `[13:58 US | 01:58 VN]` **Quyen Nguyen**: là xong cho bên hồ sơ này r pk e
-- `[14:00 US | 02:00 VN]` **Tiger Truong**: Chị collect giấy tờ di trú của khách giúp em
-- `[14:03 US | 02:03 VN]` **Quyen Nguyen**: ok e. để c nhắn khách
-- `[14:07 US | 02:07 VN]` **Tiger Truong**: Nếu thẻ xanh chụp cả 2 mặt giúp em nha chị
+#### 💬 Support Agent – Ms Quyen Thuy Do Nguyen (TX) (3 tin nhắn)
+- `[12:43 US | 00:43 VN]` **Quyen Nguyen**: Mình set auto pay cho khách lun pk e
+- `[12:44 US | 00:44 VN]` **Sarah Thai**: dạ nếu khách muốn nhé chị
+- `[12:56 US | 00:56 VN]` **Tiger Truong**: follow up
 
 - *Support Agent – Mr Long Hoang Nguyen (TX)*: Không có tin nhắn mới trong 24h qua.
 
@@ -420,15 +425,22 @@
 
 ### 📂 AGENT - SARAH
 
-- *Support Agent – Ms Lan Nguyen (GA)*: Không có tin nhắn mới trong 24h qua.
-- *Support Agent – Ms Loan T Bui (MS)*: Không có tin nhắn mới trong 24h qua.
-#### 💬 Support Agent – Ms Loan Thi Phi Pham (GA) (7 tin nhắn)
-- `[20:33 US | 08:33 VN]` **Loan Thi Phi Pham**: Khách chọn plan $26.37
-- `[20:45 US | 08:45 VN]` **Loan Thi Phi Pham**: Em cần gì nữa không?
-- `[20:47 US | 08:47 VN]` **Loan Thi Phi Pham**: Chị là người mới vào. Em chỉ đừng vắn tắt quá chị không hiểu đâu
-- `[20:48 US | 08:48 VN]` **Loan Thi Phi Pham**: Khi cần chị làm gid nhớ viết vài chữ đừng gởi link hay gì đó mà không note vào chị không hiểu. Ít ra cũng hoàn thành 1 hs
-- `[20:51 US | 08:51 VN]` **Loan Thi Phi Pham**: hs nầy của chị đã xong chưa. Thán g 1-2027 là sử dụng plan nầy pk?
-- `[20:51 US | 08:51 VN]` **Loan Thi Phi Pham**: Tiếp theo là làm gì thì ghi rõ dùm chị
-- `[20:52 US | 08:52 VN]` **Loan Thi Phi Pham**: hs con chị là KHANG NGUYEN nữa nhe
+#### 💬 Support Agent – Ms Lan Nguyen (GA) (14 tin nhắn)
+- `[12:17 US | 00:17 VN]` **Lan Nguyen (GA)**: Case này 100% chưa team?
+- `[12:18 US | 00:18 VN]` **Tiger Truong**: Payment hết rồi chị. Sarah sẽ đợi khi nào có thông báo từ hãng là thành công sẽ chuyển 100%
+- `[12:19 US | 00:19 VN]` **Lan Nguyen (GA)**: Thường bao lâu là có confirm từ insurance company em? Để chị biết follow up.
+- `[12:20 US | 00:20 VN]` **Tiger Truong**: kaiser khoản 4 5 ngày chị @Sarah Thai follow up quickpay or tạo account check nhen
+- `[12:21 US | 00:21 VN]` **Lan Nguyen (GA)**: Cái này done chưa em?
+- `[12:21 US | 00:21 VN]` **Lan Nguyen (GA)**: Case này done chua em ?
+- `[12:22 US | 00:22 VN]` **Lan Nguyen (GA)**: Check dùm c done chưa?
+- `[12:22 US | 00:22 VN]` **Lan Nguyen (GA)**: Case này nua nha, done chưa em?
+- `[12:23 US | 00:23 VN]` **Sarah Thai**: Dạ chị, mấy case cần tạo acc thì hô qua em chưa tạo được, hôm nay em thử tạo lại nhé chị
+- `[16:17 US | 04:17 VN]` **Sarah Thai**: Dạ chị ơi @Lan Nguyen (GA) nhờ chị nhắn khách cho em xin code với ạ, em cảm ơn chị
+- `[18:06 US | 06:06 VN]` **Lan Nguyen (GA)**: C missed message e rồi.
+- `[18:13 US | 06:13 VN]` **Sarah Thai**: @Lan Nguyen (GA) mấy case tạo account thì chị liên hệ được khách nào không để giờ em tạo rồi xin code luôn ạ
+- `[18:14 US | 06:14 VN]` **Lan Nguyen (GA)**: Mai đi em
+- `[18:14 US | 06:14 VN]` **Sarah Thai**: Dạ thế sáng mai em vào ca rồi em nhắn trước để chị nhắn khách nhé chị
 
+- *Support Agent – Ms Loan T Bui (MS)*: Không có tin nhắn mới trong 24h qua.
+- *Support Agent – Ms Loan Thi Phi Pham (GA)*: Không có tin nhắn mới trong 24h qua.
 - *Support Agent – Mr Hau Pham (NC)*: Không có tin nhắn mới trong 24h qua.
