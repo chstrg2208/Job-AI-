@@ -1096,3 +1096,9 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
   * Phải báo cho hãng (vd: **AARP/UHC**) trong vòng **90 ngày** kể từ ngày có hiệu lực Medi-Cal kèm **thư duyệt Full Medi-Cal (Approval Letter / Notice of Action)**.
   * Nếu mất Medi-Cal trong vòng 24 tháng → báo hãng trong vòng **90 ngày** sẽ được **khôi phục lại (Reinstate) đúng gói Plan G cũ mà KHÔNG bị medical underwriting**.
 * **Quy trình thực hiện:** Agent/Support **không tự gọi một mình** để cancel/suspend thay khách được; bắt buộc gọi **3 bên (3-way call)** cùng khách lên **AARP/UHC Medicare Supplement (`1-800-523-5800` hoặc số mặt sau thẻ)** và nhấn mạnh yêu cầu **`Suspend policy due to Full Medi-Cal approval (up to 24 months)`** (tránh để tổng đài viên bấm nhầm Cancel/Terminate), đồng thời gửi đơn có chữ ký khách + thư duyệt Medi-Cal nếu hãng yêu cầu và xác nhận dừng Autopay.
+
+### 7. Quy chuẩn xử lý case mới bang Kentucky (`KY` - Kynect) (`Wendy Võ` - `21/12/2026 17:16 US`):
+* Với các case **`KY` mới đưa vào**, Support bắt buộc xác định rõ với Agent: **khách đã từng apply healthcare ở KY chưa?**
+  1. **Đã từng apply và đã có Medicaid:** $\rightarrow$ **Không thể enroll OB**.
+  2. **Đã từng apply và Medicaid deny trên 30 ngày:** $\rightarrow$ **Cần đổi AOR**.
+  3. **Chưa từng apply:** $\rightarrow$ Sẽ **pending chờ verify**, **có thể không apply được eff `01/01/2027`**.
