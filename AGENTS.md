@@ -1083,3 +1083,16 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 
 ### 4. Phương án tách hồ sơ Gia đình khai thuế chung khi có thành viên không eligible (`Wendy Võ` - `Support Agent – Mr Tri Tran (Quyen Le)` 21/12 `02:19 US`):
 * Khi hồ sơ gia đình khai thuế chung (ví dụ `H5`) có thành viên (ví dụ con 21 tuổi) không eligible / không submit được: cập nhật lại xin **MKP review**; nếu vẫn không apply được thì **tách hồ sơ gia đình thành `H4A3` và `H1A1`**, xin lại income và quote mới để xử lý.
+
+### 5. Luật Marketplace 2027 — Điều kiện Di trú nhận Subsidy (APTC/CSR) từ `01/01/2027` (Case `THI NGUYEN` & `Thanh P Nguyen`, App ID `8618643024` - 21/12/2026):
+* **Nguyên tắc luật mới 2027 (EDN Eligibility Guide trang 2):** Từ `01/01/2027`, chỉ **Công dân Mỹ (U.S. Citizen/National)**, **Thẻ Xanh (LPR / Green Card I-551)**, **Cuban/Haitian Entrant**, hoặc **COFA migrant** mới đủ điều kiện nhận **Subsidy (APTC & CSR)**. Các diện di trú hợp pháp khác (Work Permit/EAD, Visa, I-797 thường...) vẫn có thể mua bảo hiểm Marketplace nhưng **KHÔNG được nhận subsidy (`$0`)** — phải đóng full giá.
+* **Cách bắt bệnh nhanh khi Quote ra full sub nhưng đi đơn thật bị tụt 1 nửa (vd: Quote `$3,026/tháng` → EDN còn `$1,522/tháng`):**
+  * Kiểm tra bảng **Results** trang 1 EDN: nếu thấy thành viên nào bị báo **`Not eligible for a premium tax credit because of your immigration status`** nghĩa là chỉ người còn lại được tính subsidy.
+  * **Kiểm tra lại giấy tờ di trú của người bị loại:** Nếu thực tế họ **đã có Thẻ Xanh / Temporary I-551 / Quốc tịch** nhưng lúc điền đơn chọn nhầm loại giấy tờ khác → bấm **`Edit application`** sửa lại đúng `I-551` / `U.S. Citizen` thì subsidy sẽ nhảy lại đủ. Nếu thực tế chưa có Thẻ Xanh → số subsidy bị giảm là đúng theo luật 2027.
+
+### 6. Medicare Supplement (Medigap Plan G) khi khách mới được duyệt Full Medi-Cal tại California (Case `Hao Hua` - 21/12/2026):
+* **Nên yêu cầu `SUSPEND` (Tạm ngưng), KHÔNG nên Cancel hẳn:** Theo luật Liên bang (`Social Security Act §1882(q)(5)(A)`) & California, khách có Medigap mà mới được duyệt **Full Medi-Cal** được quyền **Suspend tối đa 24 tháng** (không phải đóng phí hàng tháng trong thời gian tạm ngưng).
+* **Thời hạn & Quyền lợi:**
+  * Phải báo cho hãng (vd: **AARP/UHC**) trong vòng **90 ngày** kể từ ngày có hiệu lực Medi-Cal kèm **thư duyệt Full Medi-Cal (Approval Letter / Notice of Action)**.
+  * Nếu mất Medi-Cal trong vòng 24 tháng → báo hãng trong vòng **90 ngày** sẽ được **khôi phục lại (Reinstate) đúng gói Plan G cũ mà KHÔNG bị medical underwriting**.
+* **Quy trình thực hiện:** Agent/Support **không tự gọi một mình** để cancel/suspend thay khách được; bắt buộc gọi **3 bên (3-way call)** cùng khách lên **AARP/UHC Medicare Supplement (`1-800-523-5800` hoặc số mặt sau thẻ)** và nhấn mạnh yêu cầu **`Suspend policy due to Full Medi-Cal approval (up to 24 months)`** (tránh để tổng đài viên bấm nhầm Cancel/Terminate), đồng thời gửi đơn có chữ ký khách + thư duyệt Medi-Cal nếu hãng yêu cầu và xác nhận dừng Autopay.
