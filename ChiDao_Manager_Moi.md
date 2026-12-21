@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-18 08:03:00*
+*Cập nhật tự động lúc: 2026-12-21 08:36:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1910,6 +1910,28 @@
 >    - Trường hợp Agent có việc gia đình và chuyển khách sang Agent thuộc Team khác (ví dụ Trinity Tran team Quỳnh Ngọc Nguyễn chuyển cho Ha Tu Trinh Dinh team Cristy Trịnh theo chỉ đạo của CEO Phúc Trịnh):
 >      * **Team Admin & IT** hỗ trợ chuyển **`Deal Owner`** trong danh sách về cho Agent nhận mới để có quyền truy cập và giải quyết như khách của mình.
 >      * **Làm việc trước với `Wendy Võ` (`20:02 US`):** Manager tiếp nhận phải **trao đổi thống nhất với `Wendy Võ` trước khi cho Support chuyển/data lại** (tạo contact mới / add company / move deal lost bên agent cũ sau khi confirm trạng thái AUT, quote, enrolled).
+
+---
+
+### 8️⃣3️⃣ QUY ĐỊNH `ENROLLED NPN` MANAGER, TỔNG LỰC ENROLL `RTE` (21/12), DEADLINE `GA-KY-PA-MN` & KỶ LUẬT `10 1ST PAYMENT/NGÀY` (CHỈ ĐẠO CEO PHÚC TRỊNH, PHONG NGUYỄN & WENDY VÕ - 20 - 21/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `Customer Service Team` & `Support Agent – Mr Tri Tran (Quyen Le)`:**
+>
+> 1. **Quy định `Enrolled NPN` & Ghi danh Deal không `AUT` được / `ACA under Manager` (`CEO Phúc Trịnh` & `Oanh Đinh IT` - `Manager Team` 20/12 `18:43 & 19:36 US`):**
+>    - **Cập nhật CRM (`Obamacare 2027 Deal`):** Trường **`Enrolled NPN`** đã được IT add thêm **tên và NPN của các Manager**.
+>    - **Quy tắc xử lý:** Một số Deal **không `AUT` được** và **`ACA under Manager`** thì tiến hành **làm ghi danh luôn và note lại để biết**.
+>    - **Contract `RTS` của Manager:** Các Manager đều đã có **contract `RTS`** với **`Oscar`** và **`Harbor`**; cần lấy thêm **`Ambetter` ở `TX`** (giao `Kath Võ`).
+>
+> 2. **Tổng lực Enroll `RTE` ngày `21/12/2026`, `Presidio RTE` & Deadline Bang Đặc Biệt (`CEO Phúc Trịnh` & `Wendy Võ` - 20/12 `16:04–23:52 US`):**
+>    - **Deadline `eff 01/01/2027` tại 4 Bang Đặc Biệt (`Wendy Võ` `16:04 & 16:06 US`):** Còn **2 ngày** là hết hạn ghi danh hiệu lực `01/01/2027` ở **`GA - KY - PA - MN`** → Làm việc với Agent để **chuyển `RTE` gấp**.
+>    - **`Presidio RTE` (`CEO Phúc Trịnh` `22:23–22:53 US`):** CEO Phúc Trịnh trực tiếp xử lý toàn bộ khách `Presidio RTE`, Team không làm để tránh bị **duplicate** *(case renew Presidio sẽ được CEO check lại cho chắc)*.
+>    - **Phân công Manager phụ trách Enroll `RTE` (`23:38–23:52 US`):** `Quỳnh Ngọc Nguyễn` (Tin Huynh), `Andy Võ` (Ha To), `Tiger Truong` (Tri Tran & Quyen Le), `Helen Le` (Myhanh Tran), `Tan Dang` (Trang Le), `Cristy Trinh` (Thao Phan), `Kassie Duong` (Bella & Anh Nguyen), `Linda Nguyen` (Trang Tran & Mindy), `CEO Phúc Trịnh` (Kim Vu & một số Agent nhỏ khác); **`Wendy Võ` & Team Admin** tập trung enroll **toàn bộ case ở Special State**. Các Manager điều phối Support làm Enroll trong team xử lý các Agent còn lại; `Oanh Đinh IT` làm báo cáo cuối ngày cho CEO.
+>
+> 3. **Kỷ luật `1st Payment` (`> 2,042` hồ sơ tồn) & Chỉ tiêu `10 1st payment/ngày` (`Phong Nguyễn` - `Manager Team` & `Customer Service Team` 20/12 `15:31–16:57 US`):**
+>    - Toàn công ty còn trên **`2,042` hồ sơ `1st payment` chưa thanh toán** (một số Support tồn trên `100` case).
+>    - **Chỉ tiêu bắt buộc:** Đạt tối thiểu **`10 1st payment/ngày`** (được xin thêm thời gian **OT** để giải quyết). Các **Manager phải kiểm tra công việc Support mỗi ngày** và nắm rõ nguyên nhân đối với Support không đạt chỉ tiêu.
+>
+> 4. **Phương án tách hồ sơ Gia đình khai thuế chung khi có thành viên không eligible (`Wendy Võ` - `Support Agent – Mr Tri Tran (Quyen Le)` 21/12 `02:19 US`):**
+>    - Nếu hồ sơ gia đình khai thuế chung (VD `H5`) có thành viên (VD con 21 tuổi) không eligible sau khi xin MKP review $\rightarrow$ **Tách hồ sơ gia đình thành `H4A3` và `H1A1`**, xin lại income và quote mới để xử lý.
 
 
 
