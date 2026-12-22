@@ -194,6 +194,7 @@ def build_consent(args):
     phone_fmt = format_phone(args.phone, include_country_code=True)
     email = args.email.strip()
     name = args.name.strip()
+    date_str = args.date.strip() if args.date else datetime.date.today().strftime("%m/%d/%Y")
 
     page_widgets = []
     font_ref = None
@@ -209,13 +210,13 @@ def build_consent(args):
             (298.0, y_name + 2.7, 11, name),
             (298.0, y_phone + 2.7, 11, phone_fmt),
             (298.0, y_email + 2.7, 11, email),
+            (298.0, y_date + 2.7, 11, date_str),
         ]
         append_content_stream(page, writer, make_text_stream(items))
 
         page_ref = page.indirect_reference
         sig_ref = writer._add_object(make_sig_widget(f"Signature{idx + 1}", [297, y_sig - 0.5, 475, y_sig + 21.5], page_ref))
-        date_ref = writer._add_object(make_date_widget(f"Date{idx + 1}", [297, y_date - 1.0, 415, y_date + 12.0], page_ref))
-        page_widgets.append((page, [sig_ref, date_ref]))
+        page_widgets.append((page, [sig_ref]))
 
     attach_acroform(writer, page_widgets, font_ref)
     out_path = Path(args.out)
@@ -329,6 +330,7 @@ def main():
     p_c.add_argument("--name", required=True)
     p_c.add_argument("--phone", required=True)
     p_c.add_argument("--email", required=True)
+    p_c.add_argument("--date", default="", help="Override printed date (default: today MM/DD/YYYY)")
     p_c.add_argument("--out", required=True)
     src_grp = p_c.add_mutually_exclusive_group(required=True)
     src_grp.add_argument("--blank-pdf", help="Path to uploaded blank Consent PDF")

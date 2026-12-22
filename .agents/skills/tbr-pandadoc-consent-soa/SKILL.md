@@ -51,7 +51,7 @@ Call `read_file` on the generated PDF to confirm zero text overlap and clean ali
    - Pass `file_name` (`.pdf`), exact byte size `content_length`, `content_type: "application/pdf"`.
 2. HTTP `PUT` the raw bytes via Node `fetch` with exact matching `Content-Type: application/pdf` and `Content-Length` headers (`200 OK`).
 3. Create document via `pandadoc_pandadoc / documents_create` with `source: "file"`, `parse_form_fields: true`:
-   - **Consent:** `recipients: [{"email": ..., "first_name": ..., "last_name": ..., "phone": "+1...", "role": "Client"}]` and `fields` mapping all 4 PDF widgets: `Signature1`, `Date1`, `Signature2`, `Date2` (`{"role": "Client", "value": ""}`).
+   - **Consent:** `recipients: [{"email": ..., "first_name": ..., "last_name": ..., "phone": "+1...", "role": "Client"}]` and `fields` mapping the 2 signature widgets: `Signature1`, `Signature2` (`{"role": "Client", "value": ""}`). *(Today's date `MM/DD/YYYY` is automatically printed onto the `Date:` lines of Page 1 & Page 2 by `generate_form.py` so clients cannot forget or mistype the date.)*
    - **SOA:** `recipients: [{"first_name": ..., "last_name": ..., "phone": "+1...", "role": "Client"}]` and `fields` mapping `Signature1`, `SignatureDate` (`{"role": "Client", "value": ""}`).
 4. Poll `documents_status_get` until `Draft`, then verify all fields show `"recipient_type": "signer"` via `documents_details_get`.
 
