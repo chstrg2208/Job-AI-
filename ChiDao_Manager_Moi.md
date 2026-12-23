@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-21 08:36:00*
+*Cập nhật tự động lúc: 2026-12-23 07:35:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1932,6 +1932,32 @@
 >
 > 4. **Phương án tách hồ sơ Gia đình khai thuế chung khi có thành viên không eligible (`Wendy Võ` - `Support Agent – Mr Tri Tran (Quyen Le)` 21/12 `02:19 US`):**
 >    - Nếu hồ sơ gia đình khai thuế chung (VD `H5`) có thành viên (VD con 21 tuổi) không eligible sau khi xin MKP review $\rightarrow$ **Tách hồ sơ gia đình thành `H4A3` và `H1A1`**, xin lại income và quote mới để xử lý.
+
+---
+
+### 8️⃣4️⃣ CHỈ ĐẠO `SEP` HIỆU LỰC `01/01/2027` (3 LOẠI `SEP` CHUẨN & NGOẠI LỆ `DENY MEDICAID` NGƯỜI LỚN), `KY` UPLOAD PROOF `SEP`, TĂNG TỐC `1ST PAYMENT` & ĐIỀU PHỐI NHÂN SỰ (CHỈ ĐẠO CEO PHÚC TRỊNH, WENDY VÕ, TÂM PHAN & PHONG NGUYỄN - 21 - 23/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `Customer Service Team` & các nhóm Agent Support:**
+>
+> 1. **Chỉ đạo `SEP` hiệu lực `01/01/2027` & 3 loại `SEP` chuẩn sau deadline OEP (`CEO Phúc Trịnh` - `Manager Team` & `Customer Service Team` 23/12 `00:17 & 07:03–08:05 US`):**
+>    - **Mốc chuyển sang `SEP` (`00:17 US`):** Sau `4:00 AM CT` (`5:00 AM EST`) ngày `23/12/2026` mới cần dùng đến `SEP`; **`SEP` vẫn đưa khách vào hiệu lực `01/01/2027` được như mọi năm** để khách kịp nhận thẻ và sử dụng đầu tháng 1.
+>    - **3 loại `SEP` chuẩn (`07:07, 07:22 & 07:50 US`):**
+>      * **Gia đình có con dưới 18 tuổi hoặc ở các tiểu bang cần Deny Medicaid:** Dùng **`SEP Deny Medicaid`** *(với trẻ em không cần làm thêm SEP khác)*.
+>      * ⚠️ **Ngoại lệ người lớn tuổi (`08:01–08:05 US`):** Thực tế hệ thống chỉ tính `SEP Deny Medicaid` để active `01/01/2027` cho **con nít (dưới 18 tuổi)**. Với **người lớn tuổi**, nếu chỉ bỏ `Deny Medicaid` hệ thống sẽ đẩy hiệu lực sang **tháng 2 (`02/01/2027`)** $\rightarrow$ **Bắt buộc bỏ thêm `SEP` khác** (`SEP Gain Immigration Status` hoặc `SEP Move`).
+>      * **Khách có Thẻ Xanh:** Dùng **`SEP Gain Immigration Status` (`SEP Immigration`)**.
+>      * **Các trường hợp còn lại:** Dùng **`SEP Move`**.
+>    - **Tăng tốc `1st Payment` 9 ngày cuối tháng (`07:03 US`):** Chỉ còn **9 ngày** là hết tháng 12 (`23–31/12/2026`), Support phải **tăng tốc đóng tiền đầy đủ** cho toàn bộ hồ sơ.
+>
+> 2. **Quy chuẩn bang Kentucky (`KY` - Kynect) & Bắt buộc Upload Proof `SEP` (`Wendy Võ` - 21/12 `17:16 US` & `Manager Team` 22/12 `16:44 US`):**
+>    - **Case `KY` mới đưa vào (`21/12`):** Xác định rõ khách đã từng apply healthcare ở `KY` chưa: (1) Đã có Medicaid $\rightarrow$ không thể enroll OB; (2) Medicaid deny trên 30 ngày $\rightarrow$ cần đổi AOR; (3) Chưa từng apply $\rightarrow$ pending chờ verify, có thể không kịp eff `01/01/2027`.
+>    - **`KY` đã list vào `SEP` (`22/12 16:44 US`):** Hiện tại `KY` đã bị list vào diện **`SEP`**, nên muốn apply hiệu lực **`01/01/2027`** bắt buộc **phải upload proof `SEP`**.
+>
+> 3. **Luật Marketplace 2027 về Di trú nhận Subsidy & Tạm ngưng Medigap Plan G khi có Full Medi-Cal (`21–22/12/2026`):**
+>    - **Di trú nhận APTC/CSR từ `01/01/2027`:** Chỉ **U.S. Citizen/National**, **Thẻ Xanh (I-551)**, **Cuban/Haitian Entrant**, hoặc **COFA migrant** được nhận subsidy; các diện khác (Work Permit/EAD, Visa, I-797 thường...) không được nhận `$0` subsidy (kiểm tra lại nếu nhập nhầm loại giấy tờ trên EDN thì bấm `Edit application` sửa về đúng `I-551` / `U.S. Citizen`).
+>    - **Medigap Plan G (CA) khi khách mới duyệt Full Medi-Cal (`Tiger Trương` & `Hào Hua` 22/12 `10:48 US`):** Yêu cầu **`Suspend policy due to Full Medi-Cal approval`** (tối đa **24 tháng**, báo trong **90 ngày**), **không Cancel hẳn**, để giữ quyền Reinstate không cần medical underwriting nếu mất Medi-Cal trong 24 tháng.
+>
+> 4. **Điều phối nhân sự & Rà soát tồn đọng cuối mùa GA (`Saphia Phạm`, `Tâm Phan`, `Phong Nguyễn` & `Andy Võ` - `Manager Team` 22/12 `10:24–12:58 US`):**
+>    - **Rà soát 23 deal `GA` & Sheet cụm Agent lớn:** `Tâm Phan` (`10:56 US`) yêu cầu Manager double check 23 deal `GA` ngày cuối để chuyển `RTE`; `Saphia Phạm` (`10:24 US`) lập sheet rà soát các agent còn nhiều hồ sơ đã chốt nhưng Support chưa chuyển enroll (Lành Nguyễn, Kim Vũ ~70 cases, Huy Chương...).
+>    - **Điều động nhân sự & Chấn chỉnh lỗi Consent Form (`12:44–12:58 US`):** Do Sarah (team Tiger) vắng mặt trong ngày cuối `GA`, `Phong Nguyễn` & `Tâm Phan` điều động tạm 1 nhân viên mới từ team Andy hỗ trợ team Tiger; đồng thời `Andy Võ` phản ánh 3 nhân viên mới còn sai data entry & **làm nhầm Consent Form** (deal NPN Hà Tô làm nhầm sang AQP và ngược lại) $\rightarrow$ Ban Quản Lý kiểm tra, phân bổ lại và hướng dẫn sát việc trước khi giao việc phức tạp.
 
 
 
