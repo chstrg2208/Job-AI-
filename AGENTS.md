@@ -920,8 +920,18 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 
 ## 🚨 XXXVIII. KỶ LUẬT CẬP NHẬT TRẠNG THÁI TASK (10/30/50/80%) & DEADLINE NIC THÁNG 12/2026 (CHỈ ĐẠO CEO PHÚC TRỊNH, WENDY VÕ & ADMIN NIC 05–06/12/2026)
 
-### 1. Kỷ luật cập nhật trạng thái Task trong các Group Support (`CEO Phúc Trịnh` - `Customer Service Team` 05/12 `17:46 US | 05:46 VN`):
-* **Yêu cầu bắt buộc:** Toàn bộ đội ngũ **Support** phải kiểm tra lại toàn bộ task của mình trong các Group Support và **chuyển về các trạng thái `10%, 30%, 50%, 80%`** theo hướng dẫn trong cuộc họp (tuyệt đối không để trống trạng thái task).
+### 1. Kỷ luật cập nhật trạng thái Task trong các Group Support (`CEO Phúc Trịnh` - `Customer Service Team` 04–05/12/2026):
+* **Yêu cầu bắt buộc:** Toàn bộ đội ngũ **Support** phải nâng cao tinh thần trách nhiệm, chủ động check Task, cập nhật đầy đủ thông tin từ Task lên CRM mỗi ngày, và **cập nhật tiến độ Task chính xác trên RingCentral** (tuyệt đối không để trống trạng thái task).
+* **Bảng quy định `%` tiến độ Task trên RingCentral (`MEETING MINUTES - Dec 04, 2026 - Anh Phúc`):**
+  * **`10%`** — Tạo Contact CRM, lấy thông tin khách hàng
+  * **`30%`** — Thu thập đủ thông tin để Quote
+  * **`50%`** — Gửi Plan cho Agent confirm với khách
+  * **`80%`** — `RTE` (`Ready to Enroll`)
+  * **`90%`** — `Enrolled`
+  * **`100%`** — `Done Data + 1 Payment`
+* **Nhân sự hỗ trợ & Đánh giá:** Chuyển **6 nhân viên mới** về dưới sự quản lý của **Saphia** để phân bổ công việc hỗ trợ Support. Sau mùa, **Manager và Saphia** sẽ gửi **anh Phúc** báo cáo đánh giá hiệu quả làm việc của các Support.
+* **Chính sách Bonus 2027:** Mục tiêu công ty giữ được **9,000 Deals**. **Không xét thâm niên** để thưởng Bonus như các năm trước — Bonus dựa trên **hiệu quả và mức độ đóng góp thực tế**.
+* **Chính sách Review lương:** Định kỳ **mỗi năm**; **Agent và Manager** trực tiếp đánh giá hiệu quả, năng lực và mức độ đóng góp của từng nhân viên.
 * **Lý do & Trách nhiệm:** Nếu không note trạng thái task thì không thể kiểm soát được việc check task hàng ngày trong trách nhiệm của mình, dẫn đến **miss task** và ảnh hưởng trực tiếp đến khách hàng. Support cần dành **1 buổi** để chỉnh lại toàn bộ task và duy trì kiểm soát tốt về sau.
 * **Deadline hoàn tất chỉnh sửa toàn bộ task:** **Thứ 4 tuần sau (`09/12/2026`)**.
 
