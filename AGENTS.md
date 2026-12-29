@@ -1122,3 +1122,31 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
   2. **Khách có Thẻ Xanh:** Dùng **`SEP Gain Immigration Status` (`SEP Immigration`)**.
   3. **Các trường hợp còn lại:** Dùng **`SEP Move`**.
 * **Tăng tốc `1st Payment`:** Chỉ còn **9 ngày cuối tháng 12** (`23–31/12/2026`) $\rightarrow$ Support tăng tốc đóng tiền đầy đủ cho toàn bộ hồ sơ.
+
+---
+
+## 🚨 XLIV. RÀ SOÁT 1,566 DEAL LOST & CANCEL AUTO-RENEW TRƯỚC 31/12, VERIFY INCOME VIRGINIA (VA), KỶ LUẬT 1,308 TICKET 1ST PAYMENT & SỔ TAY ĐÁNH GIÁ SUPPORT (CHỈ ĐẠO CEO PHÚC TRỊNH, WENDY VÕ & PHONG NGUYỄN 28–29/12/2026)
+
+### 1. Rà soát `1,566` Deal Lost (`>15%`), Xóa Lost Ảo & Cancel Auto-Renew trước `31/12/2026` (`Wendy Võ` - `Manager Team` & `group manager support+Wendy` Meeting Note `28/12/2026` `16:28–17:58 US`):
+* **Cancel Auto-Renew trước `31/12/2026` (`16:28 & 17:58 US`):** Các team phải dò lại toàn bộ danh sách **deal lost** có yêu cầu **không renew 2027** để xử lý **cancel auto-renew trước ngày `31/12`**, tránh phát sinh bị rút phí hoặc plan active tháng `01/2027` *(qua ngày `01/01` thì chỉ cancel được vào ngày `30/01`)*.
+* **Xử lý `1,566` Deal Lost (`> 15%` yêu cầu mùa) & Loại bỏ Lost Ảo (`16:34 & 17:58 US`):** Phân biệt rõ **deal lost thực sự** và **lost ảo**:
+  1. **Chuyển qua Agent khác (trong TBR) hoặc nhập lại vào family:** $\rightarrow$ **KHÔNG phải lost** $\rightarrow$ bắt buộc **associate vào contact mới**, hoặc **xóa deal ở contact cũ**.
+  2. **Deal dư / deal ảo (tạo dư deal, tách/nhập hồ sơ...):** $\rightarrow$ **Cần xóa**.
+  3. **Khách chuyển qua `Other health plan`:** $\rightarrow$ **Xóa deal OB**, hoặc **đổi pipeline từ OB về `Other health plan`**.
+  4. **Kế hoạch tháng `01/2027`:** Tiếp tục dò lại toàn bộ để **xóa các deal lost ảo**.
+* **Kỷ luật ghi Lý do Lost:** Phát hiện `6` hồ sơ Support **không để lý do lost** (sai quy định) $\rightarrow$ **Thống nhất các mẫu note cho lý do lost** để tăng độ chính xác của report.
+
+### 2. Quy định mới Verify Income tại Virginia (`VA Marketplace`) (`CEO Phúc Trịnh` - `The Best Rate Insurance` `28/12/2026` `15:59 US`):
+* Các khách hàng ở **Virginia (VA)** cần **verify income** sẽ yêu cầu khách **điền và ký form xác nhận** theo hướng dẫn của VA Marketplace.
+* TBR cung cấp cho khách **Application ID** và **mức income đã khai trong hồ sơ** $\rightarrow$ khách ký và gửi lại form cho Support/Agent để nộp lên Marketplace.
+* **Lưu ý:** Theo hướng dẫn của VA Marketplace, **KHÔNG cần nộp thuế (tax return) hay pay stub**.
+
+### 3. Kỷ luật `1,308` Ticket `1st Payment` (Chia theo Carriers), `Presidio` chờ ký trước `31/12` & `Need Agent Contact` (`CEO Phúc Trịnh`, `Phong Nguyễn`, `Cristy Trịnh`, `Oanh Đinh IT` & `Saphia Phạm` `28/12/2026` `16:16–20:42 US`):
+* **Tồn đọng `1,308` Ticket `1st Payment` & Chia theo Carriers (`Phong Nguyễn` `19:54 US`, `Oanh Đinh IT` `16:56 US`, `CEO Phúc Trịnh` `20:03 US`):** Tính đến `7:00 PM` ngày `28/12`, toàn công ty mới giải quyết được **`166` ticket `1st payment`** (`166 / 35 Support` = chưa đến **5 tickets/người**), vẫn còn **`1,308` ticket**. `Oanh Đinh IT` đã **phân chia lại danh sách ticket `1st payment` theo từng Carriers** để mọi người dễ thực hiện và hỗ trợ lẫn nhau trên report. **CEO Phúc Trịnh** yêu cầu các bạn **tăng ca (OT) giải quyết đủ Goal ticket ngay**.
+* **Thứ tự ưu tiên Ticket Payment (`Cristy Trịnh` `20:34 US`):** Support ưu tiên **clear các ticket bên team mình trước**, rồi mới xử lý các ticket payment do **IT round qua**; **case nào không có thông tin payment thì Support trả ngược lại**.
+* **Hồ sơ `Presidio` chờ ký trước `31/12` (`CEO Phúc Trịnh` `16:16 US`):** Một số plan **Presidio** vẫn đang chờ khách hàng **ký tên trước `12/31`** để plan có hiệu lực $\rightarrow$ Support phụ trách các case này phải **gọi ra gấp để hướng dẫn khách ký tên hoàn tất hồ sơ**.
+* **Tập trung move `Need Agent Contact` & `Quoted need client confirm` (`CEO Phúc Trịnh` `20:42 US` & `Saphia Phạm` `16:50 US`):** Tập trung xử lý **`Need Agent Contact`** và **`Quoted need client confirm`** để move Deal đi. Phần `Need Agent Contact` còn **`97` case nhỏ lẻ** (3 agent còn >10 case: `Nhung Le`, `Trang Phuong Nguyen` nhóm Cristy Trinh; `TungKim` nhóm Kassie Duong $\rightarrow$ Manager siết kỹ; các agent còn `1–2` deal giao Support tự check với Agent để rà và chuyển).
+* **Phân công `ALP` & `RTE` từ CEO Phúc Trịnh (`18:47 & 18:55 US`):** CEO dùng **ALP** để enroll (ai cần gửi AUT báo CEO) và trực tiếp take care **`Ready to enroll` (`RTE`)** cho các Agent: `Trang Tran, Bao Uyen, Trang Phuong Le, Quynh Le, Ngan Chau, Minh Nguyen`.
+
+### 4. Sổ tay ghi nhận lỗi Support để đánh giá cuối mùa (`Phong Nguyễn` - `Manager Team` `28/12/2026` `12:57 US`):
+* Khi Manager kiểm tra lại các hồ sơ, nếu phát hiện **Support nhập data không đúng** hoặc **làm ẩu, thiếu trách nhiệm**, Manager phải **ghi note lại những trường hợp đó vào một sổ tay** để làm căn cứ **đánh giá bộ phận / nhân viên vào cuối mùa**, tránh để đến cuối mùa không nhớ được ai làm sai chuyện gì.
