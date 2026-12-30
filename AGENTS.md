@@ -1150,3 +1150,27 @@ Bạn là trợ lý AI chuyên gia nghiệp vụ bảo hiểm y tế của **The
 
 ### 4. Sổ tay ghi nhận lỗi Support để đánh giá cuối mùa (`Phong Nguyễn` - `Manager Team` `28/12/2026` `12:57 US`):
 * Khi Manager kiểm tra lại các hồ sơ, nếu phát hiện **Support nhập data không đúng** hoặc **làm ẩu, thiếu trách nhiệm**, Manager phải **ghi note lại những trường hợp đó vào một sổ tay** để làm căn cứ **đánh giá bộ phận / nhân viên vào cuối mùa**, tránh để đến cuối mùa không nhớ được ai làm sai chuyện gì.
+
+---
+
+## 🚨 XLV. ĐIỀU CHỈNH CHIA ĐỀU TICKET `1ST PAYMENT`, QUY TRÌNH ĐỔI PHONE/EMAIL `PRESIDIO`, `DO NOT CONTACT` (`NON COMMISSION`) & XỬ LÝ SỰ CỐ `KAISER` 2027 (CHỈ ĐẠO CEO PHÚC TRỊNH, PHONG NGUYỄN, WENDY VÕ, TÂM PHAN & QUỲNH NGỌC NGUYỄN 29–30/12/2026)
+
+### 1. Chủ trương chia đều Ticket `1st Payment` & Cách đo lường PTD (`CEO Phúc Trịnh`, `Phong Nguyễn`, `Cristy Trịnh` & `Oanh Đinh IT` - `Manager Team` 29–30/12/2026):
+* **Mục tiêu chia đều ticket (`CEO Phúc Trịnh` `00:25 US`):** Việc chia đều ticket `1st payment` là để **giảm tải cho các bạn Support có nhiều payment**, **không phải phân thêm ticket cho nhóm đang hỗ trợ enroll & clear payment riêng** (`Cristy Trịnh` `00:24 & 00:28 US`: các bạn hỗ trợ enroll như `Urban`, `Will` ưu tiên hoàn thành enroll & payment agent của team trước, chỉ làm phụ khi đã clear xong ticket của mình).
+* **Phân biệt số lượng đã làm vs. `Payment done` (`Phong Nguyễn` `13:06 US`):** Thống kê hằng ngày là số lượng Support **đã thực hiện `1st payment`** (chuyển stage từ `Make Payment` sang các stage còn lại), **không phải số lượng `Payment done`** đã có kết quả, bằng chứng và PTD (vì thông thường phải chờ **2–3 ngày** mới cập nhật PTD/done).
+* **Giám sát 2 chỉ số & Trả ticket thiếu thông tin (`Phong Nguyễn` `10:49 US`, `Cristy Trịnh` `11:01 & 00:28 US`, `Oanh Đinh IT` `12:09 US`):**
+  1. Manager kiểm tra xem Support được phân công có nắm được kết quả số lượng mình được phân công hay không và có bao nhiêu payment bị kẹt do **thiếu thông tin thanh toán** (ticket thiếu thông tin payment được **trả ngược về**).
+  2. **Support chính vẫn phải check lại ticket `1st payment` của mình hằng ngày bên `MỤC DEAL`** để clear tiếp nếu đã done phần của mình; xem tình trạng `Make payment` / `Check payment` trên **Report Dashboard** cá nhân.
+
+### 2. Quy trình Update Phone/Email hồ sơ `Presidio` & `MNSure` (`Tâm Phan`, `Quỳnh Ngọc Nguyễn` & `Kath Võ` - `group manager support+Wendy` 29/12/2026):
+* **Đổi số phone / email cho hồ sơ `Presidio` (`Tâm Phan` `10:49 US` & `Kath Võ` `11:05 US`):** Khi cần update số phone / email (như các trường hợp liên hệ khách không lấy được số khác), ngoài cách vào application hoặc gọi trực tiếp Presidio, **các Manager chuyển thông tin case về nhóm `group manager support+Wendy`** để **Admin (`U` / `Kath Võ`) gửi email cho Presidio hỗ trợ update**.
+* **Cập nhật `MNSure` (`Kath Võ` `15:16 US`):** Đã cập nhật **MNSure new QR Code**.
+
+### 3. Chuyển `Do not Contact` (`Non commission`), Xử lý sự cố `Kaiser` bị đổi ACA/Cancel 2027 & Thanh toán `HealthPartners` (`Wendy Võ` & `Sean Ngo` - 29–30/12/2026):
+* **Deal Agent tự Enroll (`Wendy Võ` - `Support Agent – Mr Khanh Nguyen` `21:49 US`):** Nếu Agent xác nhận tự enroll cho khách (không dùng Support), chuyển deal về stage **`Do not Contact`**; về sau nếu phát sinh cần Support xử lý thì **phải thu phí và chuyển sang pipeline `Non commission`**.
+* **Sự cố `Kaiser` bị đổi ACA login & Cancel plan 2027 (`Wendy Võ` - `Support Agent- Mr Tri Chau` `23:34 & 00:18 US`):** Khi kiểm tra thấy **Kaiser portal báo plan canceled / MKP portal báo no plan 2027** (do ACA bị đổi login và có người cancel plan 2027, dẫn đến không thanh toán được theo số tiền cũ):
+  1. Làm lại plan mới trên MKP.
+  2. Chờ đến **thứ 5 gọi hãng xin làm payment đúng với số tiền premium mới** của khách để plan được submit.
+  3. **Tháng sau làm manual pay**, và **chỉ set autopay sau khi balance về `$0`**.
+  * *Lưu ý:* Với app kiểm tra báo **`no action needed`** (`no active needed`) $\rightarrow$ **follow up hồ sơ lần cuối vào cuối tháng 1**.
+* **Thanh toán hãng `HealthPartners` (`Sean Ngo` - `Support Agent – Mr Tri Tran (Quyen Le)` `13:14 US`):** Hiện tại **HealthPartners chỉ hỗ trợ thanh toán bằng `Bank Account`** (Account number + Routing number), không thanh toán bằng thẻ.

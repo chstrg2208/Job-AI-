@@ -1,5 +1,5 @@
 # 🛡️ KHO TRI THỨC ĐỘNG: CẬP NHẬT TỪ 2 GROUP MANAGER, TIN NHẮN RIÊNG & NGHIỆP VỤ
-*Cập nhật tự động lúc: 2026-12-29 07:35:00*
+*Cập nhật tự động lúc: 2026-12-30 07:35:00*
 
 ---
 ## ⚡ CÁC CHỈ ĐẠO ĐẶC BIỆT MỚI NHẤT ĐÃ ĐƯỢC XÁC NHẬN:
@@ -1987,6 +1987,25 @@
 >
 > 4. **Sổ tay ghi nhận sai sót Support để đánh giá cuối mùa (`Phong Nguyễn` - `Manager Team` `28/12` `12:57 US`):**
 >    - Khi Manager kiểm tra lại tất cả hồ sơ, nếu phát hiện **Support data không đúng** hoặc **làm ẩu, thiếu trách nhiệm**, cần **ghi note lại những trường hợp đó vào một sổ tay** để **đánh giá bộ phận/nhân viên vào cuối mùa**, tránh đến lúc đó không nhớ được ai làm sai chuyện gì.
+
+---
+
+### 8️⃣6️⃣ CHỦ TRƯƠNG CHIA ĐỀU TICKET `1ST PAYMENT` & ĐO LƯỜNG PTD, UPDATE PHONE/EMAIL `PRESIDIO`, `DO NOT CONTACT` (`NON COMMISSION`) & XỬ LÝ SỰ CỐ `KAISER` 2027 (CHỈ ĐẠO CEO PHÚC TRỊNH, PHONG NGUYỄN, WENDY VÕ, TÂM PHAN & QUỲNH NGỌC NGUYỄN - 29 - 30/12/2026):
+> 📌 **Tổng hợp từ nhóm `Manager Team`, `group manager support+Wendy` & các nhóm Agent Support:**
+>
+> 1. **Chủ trương chia đều Ticket `1st Payment` & Cách đo lường PTD (`CEO Phúc Trịnh`, `Phong Nguyễn`, `Cristy Trịnh` & `Oanh Đinh IT` - `Manager Team` `29–30/12`):**
+>    - **Mục tiêu giảm tải (`CEO Phúc Trịnh` `00:25 US`):** Việc chia đều ticket `1st payment` là để **giảm tải cho các bạn Support có nhiều payment**, **không phải phân thêm ticket cho nhóm đang hỗ trợ enroll & clear payment riêng** (`Cristy Trịnh` `00:24 & 00:28 US`: `Urban`, `Will` ưu tiên enroll & payment agent nhỏ của team trước, làm phụ sau khi xong).
+>    - **Phân biệt số đã làm vs. `Payment done` (`Phong Nguyễn` `13:06 US`):** Thống kê hằng ngày là số lượng Support **đã làm `1st payment`** (`Make Payment` $\rightarrow$ stage khác), **không phải số lượng `Payment done`** đã có kết quả, bằng chứng và PTD (thường phải chờ **2–3 ngày**!).
+>    - **Kiểm tra 2 chỉ số & Trả ticket thiếu thông tin (`Phong Nguyễn` `10:49 US`, `Cristy Trịnh` `11:01 & 00:28 US`, `Oanh Đinh IT` `12:09 US`):** Manager kiểm tra Support có biết kết quả số lượng được phân công không và có bao nhiêu payment không làm được vì thiếu thông tin (ticket thiếu thông tin payment trả ngược về). **Support chính vẫn phải check lại ticket `1st payment` của mình hằng ngày bên `MỤC DEAL`** để clear tiếp nếu đã done phần mình; xem `Make payment` / `Check payment` trên **Report Dashboard**.
+>
+> 2. **Quy trình Update Phone/Email hồ sơ `Presidio` & `MNSure new QR Code` (`Tâm Phan`, `Quỳnh Ngọc Nguyễn` & `Kath Võ` - `group manager support+Wendy` `29/12` `10:49–15:16 US`):**
+>    - Hồ sơ **Presidio** cần đổi phone / email (khi không tự liên hệ lấy số mới được): ngoài vào application hoặc gọi Presidio, **các Manager chuyển thông tin về `group manager support+Wendy` để Admin (`U` / `Kath Võ`) gửi email cho Presidio update giúp**.
+>    - `Kath Võ` cập nhật **MNSure new QR Code**.
+>
+> 3. **Chuyển `Do not Contact` (`Non commission`), Xử lý sự cố `Kaiser` bị đổi ACA/Cancel 2027 & Thanh toán `HealthPartners` (`Wendy Võ` & `Sean Ngo` - `29–30/12`):**
+>    - **Deal Agent tự Enroll (`Wendy Võ` `21:49 US`):** Chuyển tạm về **`Do not Contact`** — nếu về sau cần Support xử lý thì **thu phí và chuyển sang pipeline `Non commission`**.
+>    - **Hồ sơ `Kaiser` bị đổi ACA login & Cancel plan 2027 (`Wendy Võ` `23:34 & 00:18 US`):** Khi Kaiser portal báo plan canceled / MKP báo no plan 2027 khiến không pay được theo số tiền cũ $\rightarrow$ làm lại plan, chờ **thứ 5 gọi hãng xin làm payment đúng với số tiền premium mới** để plan được submit; **tháng sau làm manual pay**, và **chỉ set autopay sau khi balance về `$0`**. Với app báo `no action needed` (`no active needed`) $\rightarrow$ **follow up lần cuối vào cuối tháng 1**.
+>    - **Thanh toán `HealthPartners` (`Sean Ngo` `13:14 US`):** Hiện **chỉ cho thanh toán bằng `Bank Account`** (Account number + Routing number).
 
 
 
